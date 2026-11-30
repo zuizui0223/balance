@@ -13,7 +13,12 @@ from scripts.audit_larceny_stage_direction_robustness import holm
 
 # Previously source-audited anomalies. No silent recoding, no alteration of archive.
 HOLD={'56','79','81','83','84','87','88','178'}
-ALIASES={'collaeaspeciosa':'collaeacipoensis','pitcairniaaugustifolia':'pitcairniaangustifolia','jacarandarugosa':'jacarandacaroba','salviagesnerifolia':'salviagesneriflora'}
+# Corrections only for primary-study identities previously adjudicated, not taxonomic synonyms.
+CORRECTIONS={('Gelvez-Zuningaetal2016','collaeaspeciosa'):'collaeacipoensis',
+             ('Fumero-Caban&Melendez-Ackerman_2013','pitcairniaaugustifolia'):'pitcairniaangustifolia',
+             ('Souzaetal_2019','jacarandarugosa'):'jacarandacaroba',
+             ('Cuevas&Guerrero_2016','salviagesnerifolia'):'salviagesneriflora'}
+def primary_taxon(study,species):return CORRECTIONS.get((study,taxon(species)),taxon(species))
 KNOWN_OVERLAP={'Gelvez-Zuningaetal2016','Fumero-Caban&Melendez-Ackerman_2013','Cuevas&Guerrero_2016'}
 PAIRS=(('nectar','visitation'),('visitation','female'),('nectar','female'))
 def acquire_leal(out):
@@ -31,10 +36,10 @@ def acquire_leal(out):
     p=out/'leal.zip';p.write_bytes(b);return p
 def taxon(s):return sciname(s)
 def author(s):
-    p=paperkey(s)
+    p='temeles2002' if s=='Tameles&Pan_2022' else paperkey(s)
     return p[:-4] if p else None
 def year(s):
-    p=paperkey(s)
+    p='temeles2002' if s=='Tameles&Pan_2022' else paperkey(s)
     return int(p[-4:]) if p else None
 def screen(Z,L):
     # Study-level conservative exclusion if ANY row gives an overlap signal.
@@ -51,7 +56,7 @@ def screen(Z,L):
         if not a or not y:reasons.append('unresolved_author_year')
         if a in za and any(abs(y-k)<=1 for k in za[a]):reasons.append('author_year_within_one_year')
         if p in KNOWN_OVERLAP:reasons.append('previous_primary_source_link')
-        if any(x in ztax or ALIASES.get(x,x) in ztax for x in taxa):reasons.append('shared_or_candidate_alias_taxon')
+        if any(x in ztax or CORRECTIONS.get((p,x),x) in ztax for x in taxa):reasons.append('shared_or_candidate_alias_taxon')
         # Avoid declaring unknown studies independent even after screening.
         result[p]={'species':sorted({r['sp_plant'] for r in rows}),'screen_reasons':reasons,'eligible_author_year_disjoint':not any(x!='shared_or_candidate_alias_taxon' for x in reasons),'eligible_taxon_and_author_year_disjoint':not reasons,'n_rows':len(rows)}
     return result
@@ -85,7 +90,7 @@ def components(items):
     by=collections.defaultdict(set)
     for p,x in items.items():
         for s in x['species']:
-            z=taxon(s);by[ALIASES.get(z,z)].add(p)
+            by[primary_taxon(p,s)].add(p)
     for ps in by.values():
         ps=sorted(ps)
         for p in ps[1:]:pa[root(p)]=root(ps[0])
@@ -114,7 +119,8 @@ def run(Z,L):
             p={k:v[grain]['nominal_sign_p'] if v[grain]['nominal_sign_p'] is not None else 1. for k,v in z['pairs'].items()}
             for k,v in holm(p).items():z['pairs'][k][grain]['holm_sign_p_three']=v
         results[scope]=z
-    return {'source_sha256':{'Zhong':SOURCE_SHA256,'Leal':LZIP},'source_counts':{'Zhong':len(Z),'Leal':len(L)},'leal_columns':list(L[0]),'leal_metric_counts':dict(collections.Counter(r['Type_of_metric'] for r in L)),
+    targeted={'temeles_2002_candidate':{'doi':'10.1086/342033','zhong_rows':[r for r in Z if 'temeles' in str(r['reference']).lower() or 'phase duration' in str(r['title']).lower()],'leal_rows':[r for r in L if r['study']=='Tameles&Pan_2022'],'ceiling':'Publisher article authors Temeles/Pan, year 2002; compare titles and endpoint values before identity promotion.'},'primula_secundiflora':{'zhong_rows':[r for r in Z if taxon(r['species'])=='primulasecundiflora'],'leal_rows':[r for r in L if taxon(r['sp_plant'])=='primulasecundiflora'],'ceiling':'Original morphology study DOI 10.1098/rsbl.2010.0345; archived species rows are not automatically same publication or experiment.'}}
+    return {'targeted_identity_audit':targeted,'source_sha256':{'Zhong':SOURCE_SHA256,'Leal':LZIP},'source_counts':{'Zhong':len(Z),'Leal':len(L)},'leal_columns':list(L[0]),'leal_metric_counts':dict(collections.Counter(r['Type_of_metric'] for r in L)),
         'hold_sample_ids':sorted(HOLD),'screen':s,'results':results,
         'scope':'All original Leal robber effects, broad female outcomes (not synonymous with fruit set or seed set), same paper/taxon only, no matched intervention or visitor guild certification. Known source-anomaly samples excluded only in named sensitivities. Candidate independence screen excludes shared author within ±1 year and additionally shared taxa/known aliases; false nonmatches remain possible. Do not add these candidates to Zhong or claim independent confirmation until primary article identities and measures verified. Paper and shared-species component summaries, no phylogeny; exploratory sign and working random effects, no causal mediation.'}
 def main():
