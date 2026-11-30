@@ -1,0 +1,3818 @@
+{
+  "provenance": {
+    "run": 46445158216,
+    "job": 141940521565,
+    "head": "b139b6e6dff7916819a3beaef9071b4cdab3a979",
+    "artifact_id": 15389863980,
+    "artifact_digest": "sha256:2d49df6d607dea573e33f01fd95e6cca5af5fca9c8b917405e41e7a7cda256c0"
+  },
+  "targeted_identity_audit": {
+    "temeles_2002_candidate": {
+      "doi": "10.1086/342033",
+      "zhong_rows": [
+        {
+          "ID": 615,
+          "ref-ID": 62,
+          "title": "Effect of nectar robbery on phase duration, nectar volume, and pollination in a protandrous plant",
+          "reference": "Temeles et al., 2002",
+          "country": "USA",
+          "longitude": -72.481111,
+          "latitude": 42.311667,
+          "altitude": null,
+          "climate": "non-tropical",
+          "species": "Impatiens_capensis",
+          "rob_location": "spur",
+          "nectar_production": 3.5,
+          "sugar_concentration": 43.1,
+          "flower_lifespan": 2,
+          "growth_form": "annual_herb",
+          "autonomous": "no",
+          "self_compatible": "yes",
+          "pollen_limitation": null,
+          "origin": "native",
+          "damage": "no",
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.35,
+          "experiment_level": "individual-flower success",
+          "response_variable": "flower traits",
+          "sub_response_variable": "nectar volume",
+          "yi": -1.61608245515277,
+          "vi": 0.0446875677474557
+        },
+        {
+          "ID": 616,
+          "ref-ID": 62,
+          "title": "Effect of nectar robbery on phase duration, nectar volume, and pollination in a protandrous plant",
+          "reference": "Temeles et al., 2002",
+          "country": "USA",
+          "longitude": -72.481111,
+          "latitude": 42.311667,
+          "altitude": null,
+          "climate": "non-tropical",
+          "species": "Impatiens_capensis",
+          "rob_location": "spur",
+          "nectar_production": 3.5,
+          "sugar_concentration": 43.1,
+          "flower_lifespan": 2,
+          "growth_form": "annual_herb",
+          "autonomous": "no",
+          "self_compatible": "yes",
+          "pollen_limitation": null,
+          "origin": "native",
+          "damage": "no",
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.35,
+          "experiment_level": "individual-flower success",
+          "response_variable": "flower traits",
+          "sub_response_variable": "nectar volume",
+          "yi": -1.46929128069086,
+          "vi": 0.0401021110514354
+        },
+        {
+          "ID": 617,
+          "ref-ID": 62,
+          "title": "Effect of nectar robbery on phase duration, nectar volume, and pollination in a protandrous plant",
+          "reference": "Temeles et al., 2002",
+          "country": "USA",
+          "longitude": -72.481111,
+          "latitude": 42.311667,
+          "altitude": null,
+          "climate": "non-tropical",
+          "species": "Impatiens_capensis",
+          "rob_location": "spur",
+          "nectar_production": 3.5,
+          "sugar_concentration": 43.1,
+          "flower_lifespan": 2,
+          "growth_form": "annual_herb",
+          "autonomous": "no",
+          "self_compatible": "yes",
+          "pollen_limitation": null,
+          "origin": "native",
+          "damage": "no",
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.35,
+          "experiment_level": "individual-flower success",
+          "response_variable": "flower traits",
+          "sub_response_variable": "nectar volume",
+          "yi": -0.394291807510039,
+          "vi": 0.0288448486676299
+        },
+        {
+          "ID": 618,
+          "ref-ID": 62,
+          "title": "Effect of nectar robbery on phase duration, nectar volume, and pollination in a protandrous plant",
+          "reference": "Temeles et al., 2002",
+          "country": "USA",
+          "longitude": -72.481111,
+          "latitude": 42.311667,
+          "altitude": null,
+          "climate": "non-tropical",
+          "species": "Impatiens_capensis",
+          "rob_location": "spur",
+          "nectar_production": 3.5,
+          "sugar_concentration": 43.1,
+          "flower_lifespan": 2,
+          "growth_form": "annual_herb",
+          "autonomous": "no",
+          "self_compatible": "yes",
+          "pollen_limitation": null,
+          "origin": "native",
+          "damage": "no",
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.35,
+          "experiment_level": "individual-flower success",
+          "response_variable": "male fitness",
+          "sub_response_variable": "pollen donation",
+          "yi": -0.0949345543920642,
+          "vi": 0.00690233887261323
+        },
+        {
+          "ID": 619,
+          "ref-ID": 62,
+          "title": "Effect of nectar robbery on phase duration, nectar volume, and pollination in a protandrous plant",
+          "reference": "Temeles et al., 2002",
+          "country": "USA",
+          "longitude": -72.481111,
+          "latitude": 42.311667,
+          "altitude": null,
+          "climate": "non-tropical",
+          "species": "Impatiens_capensis",
+          "rob_location": "spur",
+          "nectar_production": 3.5,
+          "sugar_concentration": 43.1,
+          "flower_lifespan": 2,
+          "growth_form": "annual_herb",
+          "autonomous": "no",
+          "self_compatible": "yes",
+          "pollen_limitation": null,
+          "origin": "native",
+          "damage": "no",
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.35,
+          "experiment_level": "individual-flower success",
+          "response_variable": "female fitness",
+          "sub_response_variable": "pollen deposition",
+          "yi": -0.0291991546922624,
+          "vi": 0.0451699026821916
+        }
+      ],
+      "leal_rows": [
+        {
+          "study": "Tameles&Pan_2022",
+          "sample": "181",
+          "Larcenist_type": "Robbers",
+          "type_study": "Non-Experimental",
+          "Larcenist_behavior": "Experimental",
+          "tips_phylo": "Impatiens_capensis",
+          "sp_plant": "Impatiens_capensis",
+          "sp_genus": "Impatiens",
+          "plant_family": "Balsaminaceae",
+          "self_compatible": "yes",
+          "players": "insect-insect",
+          "Type_of_metric": "nectar",
+          "n_larcenist": "30",
+          "mean_larcenist": "0.3",
+          "sd_larcenist": "0.328633535",
+          "n_control": "89",
+          "mean_control": "1.51",
+          "sd_control": "0.943398113",
+          "yi": "-1.616082455",
+          "vi": "0.044385773"
+        },
+        {
+          "study": "Tameles&Pan_2022",
+          "sample": "182",
+          "Larcenist_type": "Robbers",
+          "type_study": "Non-Experimental",
+          "Larcenist_behavior": "Experimental",
+          "tips_phylo": "Impatiens_capensis",
+          "sp_plant": "Impatiens_capensis",
+          "sp_genus": "Impatiens",
+          "plant_family": "Balsaminaceae",
+          "self_compatible": "yes",
+          "players": "insect-insect",
+          "Type_of_metric": "nectar",
+          "n_larcenist": "50",
+          "mean_larcenist": "0.26",
+          "sd_larcenist": "0.353553391",
+          "n_control": "78",
+          "mean_control": "1.13",
+          "sd_control": "0.618223261",
+          "yi": "-1.469291281",
+          "vi": "0.040819667"
+        },
+        {
+          "study": "Tameles&Pan_2022",
+          "sample": "183",
+          "Larcenist_type": "Robbers",
+          "type_study": "Non-Experimental",
+          "Larcenist_behavior": "Experimental",
+          "tips_phylo": "Impatiens_capensis",
+          "sp_plant": "Impatiens_capensis",
+          "sp_genus": "Impatiens",
+          "plant_family": "Balsaminaceae",
+          "self_compatible": "yes",
+          "players": "insect-insect",
+          "Type_of_metric": "nectar",
+          "n_larcenist": "54",
+          "mean_larcenist": "0.6",
+          "sd_larcenist": "0.514392846",
+          "n_control": "40",
+          "mean_control": "0.89",
+          "sd_control": "0.695701085",
+          "yi": "-0.394291808",
+          "vi": "0.02888696"
+        },
+        {
+          "study": "Tameles&Pan_2022",
+          "sample": "184",
+          "Larcenist_type": "Robbers",
+          "type_study": "Experimental",
+          "Larcenist_behavior": "Experimental",
+          "tips_phylo": "Impatiens_capensis",
+          "sp_plant": "Impatiens_capensis",
+          "sp_genus": "Impatiens",
+          "plant_family": "Balsaminaceae",
+          "self_compatible": "yes",
+          "players": "insect-insect",
+          "Type_of_metric": "female",
+          "n_larcenist": "44",
+          "mean_larcenist": "135",
+          "sd_larcenist": "119.3984925",
+          "n_control": "35",
+          "mean_control": "139",
+          "sd_control": "136.069835",
+          "yi": "-0.029199155",
+          "vi": "0.045157313"
+        },
+        {
+          "study": "Tameles&Pan_2022",
+          "sample": "185",
+          "Larcenist_type": "Robbers",
+          "type_study": "Experimental",
+          "Larcenist_behavior": "Experimental",
+          "tips_phylo": "Impatiens_capensis",
+          "sp_plant": "Impatiens_capensis",
+          "sp_genus": "Impatiens",
+          "plant_family": "Balsaminaceae",
+          "self_compatible": "yes",
+          "players": "insect-insect",
+          "Type_of_metric": "male",
+          "n_larcenist": "37",
+          "mean_larcenist": "58784",
+          "sd_larcenist": "257.4225103",
+          "n_control": "23",
+          "mean_control": "5900",
+          "sd_control": "63.30497611",
+          "yi": "2.298917358",
+          "vi": "5.52E-06"
+        }
+      ],
+      "ceiling": "Publisher article authors Temeles/Pan, year 2002; compare titles and endpoint values before identity promotion."
+    },
+    "primula_secundiflora": {
+      "zhong_rows": [
+        {
+          "ID": 470,
+          "ref-ID": 128,
+          "title": "The relative strength of different floral visitors driving floral evolution within a Primula secundiflora population",
+          "reference": "Wu et al., 2018",
+          "country": "China",
+          "longitude": 99.910927,
+          "latitude": 27.813517,
+          "altitude": 3424,
+          "climate": "non-tropical",
+          "species": "Primula_secundiflora",
+          "rob_location": "corolla",
+          "nectar_production": null,
+          "sugar_concentration": null,
+          "flower_lifespan": null,
+          "growth_form": "perennial_herb",
+          "autonomous": "no",
+          "self_compatible": "no",
+          "pollen_limitation": "yes",
+          "origin": "native",
+          "damage": null,
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.8,
+          "experiment_level": "whole-plant fitness",
+          "response_variable": "female fitness",
+          "sub_response_variable": "fruit set",
+          "yi": 0.111225635110224,
+          "vi": 0.00897980508302622
+        },
+        {
+          "ID": 471,
+          "ref-ID": 128,
+          "title": "The relative strength of different floral visitors driving floral evolution within a Primula secundiflora population",
+          "reference": "Wu et al., 2018",
+          "country": "China",
+          "longitude": 99.910927,
+          "latitude": 27.813517,
+          "altitude": 3424,
+          "climate": "non-tropical",
+          "species": "Primula_secundiflora",
+          "rob_location": "corolla",
+          "nectar_production": null,
+          "sugar_concentration": null,
+          "flower_lifespan": null,
+          "growth_form": "perennial_herb",
+          "autonomous": "no",
+          "self_compatible": "no",
+          "pollen_limitation": "yes",
+          "origin": "native",
+          "damage": null,
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.8,
+          "experiment_level": "whole-plant fitness",
+          "response_variable": "female fitness",
+          "sub_response_variable": "seed set",
+          "yi": -0.0212773984472849,
+          "vi": 0.00167769369706839
+        },
+        {
+          "ID": 472,
+          "ref-ID": 128,
+          "title": "The relative strength of different floral visitors driving floral evolution within a Primula secundiflora population",
+          "reference": "Wu et al., 2018",
+          "country": "China",
+          "longitude": 99.910927,
+          "latitude": 27.813517,
+          "altitude": 3424,
+          "climate": "non-tropical",
+          "species": "Primula_secundiflora",
+          "rob_location": "corolla",
+          "nectar_production": null,
+          "sugar_concentration": null,
+          "flower_lifespan": null,
+          "growth_form": "perennial_herb",
+          "autonomous": "no",
+          "self_compatible": "no",
+          "pollen_limitation": "yes",
+          "origin": "native",
+          "damage": null,
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.8,
+          "experiment_level": "whole-plant fitness",
+          "response_variable": "female fitness",
+          "sub_response_variable": "seed set",
+          "yi": 0.0450189466263527,
+          "vi": 0.013227909008272
+        },
+        {
+          "ID": 473,
+          "ref-ID": 128,
+          "title": "The relative strength of different floral visitors driving floral evolution within a Primula secundiflora population",
+          "reference": "Wu et al., 2018",
+          "country": "China",
+          "longitude": 99.910927,
+          "latitude": 27.813517,
+          "altitude": 3424,
+          "climate": "non-tropical",
+          "species": "Primula_secundiflora",
+          "rob_location": "corolla",
+          "nectar_production": null,
+          "sugar_concentration": null,
+          "flower_lifespan": null,
+          "growth_form": "perennial_herb",
+          "autonomous": "no",
+          "self_compatible": "no",
+          "pollen_limitation": "yes",
+          "origin": "native",
+          "damage": null,
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.8,
+          "experiment_level": "whole-plant fitness",
+          "response_variable": "female fitness",
+          "sub_response_variable": "fruit set",
+          "yi": -0.157903029445809,
+          "vi": 0.00989347103908627
+        },
+        {
+          "ID": 474,
+          "ref-ID": 128,
+          "title": "The relative strength of different floral visitors driving floral evolution within a Primula secundiflora population",
+          "reference": "Wu et al., 2018",
+          "country": "China",
+          "longitude": 99.910927,
+          "latitude": 27.813517,
+          "altitude": 3424,
+          "climate": "non-tropical",
+          "species": "Primula_secundiflora",
+          "rob_location": "corolla",
+          "nectar_production": null,
+          "sugar_concentration": null,
+          "flower_lifespan": null,
+          "growth_form": "perennial_herb",
+          "autonomous": "no",
+          "self_compatible": "no",
+          "pollen_limitation": "yes",
+          "origin": "native",
+          "damage": null,
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.8,
+          "experiment_level": "whole-plant fitness",
+          "response_variable": "female fitness",
+          "sub_response_variable": "seed set",
+          "yi": -0.11196769510272,
+          "vi": 0.00223250333845623
+        },
+        {
+          "ID": 475,
+          "ref-ID": 128,
+          "title": "The relative strength of different floral visitors driving floral evolution within a Primula secundiflora population",
+          "reference": "Wu et al., 2018",
+          "country": "China",
+          "longitude": 99.910927,
+          "latitude": 27.813517,
+          "altitude": 3424,
+          "climate": "non-tropical",
+          "species": "Primula_secundiflora",
+          "rob_location": "corolla",
+          "nectar_production": null,
+          "sugar_concentration": null,
+          "flower_lifespan": null,
+          "growth_form": "perennial_herb",
+          "autonomous": "no",
+          "self_compatible": "no",
+          "pollen_limitation": "yes",
+          "origin": "native",
+          "damage": null,
+          "larcenist_type": "insect",
+          "larceny_type": "robber",
+          "secondary_robber": "yes",
+          "pollinator_type": "insect",
+          "larceny_rate": 0.8,
+          "experiment_level": "whole-plant fitness",
+          "response_variable": "female fitness",
+          "sub_response_variable": "seed set",
+          "yi": -0.175161462855173,
+          "vi": 0.0157227437567861
+        }
+      ],
+      "leal_rows": [],
+      "ceiling": "Original morphology study DOI 10.1098/rsbl.2010.0345; archived species rows are not automatically same publication or experiment."
+    }
+  },
+  "source_sha256": {
+    "Zhong": "6554409f22b09156ee1c2a35ee2547eb5ae28c4a25934b9c639d8a19ea7fe9b4",
+    "Leal": "3f6e9b5b55ad8090f41f62faeb2f306c6700a9beb274ac6467106ebab9573c2d"
+  },
+  "source_counts": {
+    "Zhong": 776,
+    "Leal": 267
+  },
+  "leal_columns": [
+    "study",
+    "sample",
+    "Larcenist_type",
+    "type_study",
+    "Larcenist_behavior",
+    "tips_phylo",
+    "sp_plant",
+    "sp_genus",
+    "plant_family",
+    "self_compatible",
+    "players",
+    "Type_of_metric",
+    "n_larcenist",
+    "mean_larcenist",
+    "sd_larcenist",
+    "n_control",
+    "mean_control",
+    "sd_control",
+    "yi",
+    "vi"
+  ],
+  "leal_metric_counts": {
+    "female": 140,
+    "nectar": 52,
+    "visitation": 58,
+    "male": 17
+  },
+  "hold_sample_ids": [
+    "178",
+    "56",
+    "79",
+    "81",
+    "83",
+    "84",
+    "87",
+    "88"
+  ],
+  "screen": {
+    "Carrio&Guemes2019": {
+      "species": [
+        "Antirrhinum_valentinum"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 6
+    },
+    "Colwell_1995": {
+      "species": [
+        "Hamelia_patens"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 1
+    },
+    "Cruzetal_2007": {
+      "species": [
+        "Heliconia_laneana",
+        "Heliconia_spathocircinata"
+      ],
+      "screen_reasons": [],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": true,
+      "n_rows": 4
+    },
+    "Cuevas-Garciaetal2013": {
+      "species": [
+        "Salvia_gesnerifolia"
+      ],
+      "screen_reasons": [],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": true,
+      "n_rows": 10
+    },
+    "Elyiahuetak2015": {
+      "species": [
+        "Arctostaphylos_pungens"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 5
+    },
+    "Gallen&Butchart2003": {
+      "species": [
+        "Polemonium_viscosum"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 2
+    },
+    "Gonzalez-Gomez&Valdivia_2005": {
+      "species": [
+        "Puya_coerulea"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 1
+    },
+    "Hansen&Muller2009": {
+      "species": [
+        "Roussea_simplex"
+      ],
+      "screen_reasons": [],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": true,
+      "n_rows": 1
+    },
+    "Kaczorowskietal_2014": {
+      "species": [
+        "Nicotiana_glauca"
+      ],
+      "screen_reasons": [],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": true,
+      "n_rows": 2
+    },
+    "MacDade&Weeks2004": {
+      "species": [
+        "Aphelandra_sinclairiana"
+      ],
+      "screen_reasons": [],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": true,
+      "n_rows": 1
+    },
+    "Milet-Pinheiro&Schlindwein_2009": {
+      "species": [
+        "Jacaranda_rugosa"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 1
+    },
+    "Missagia&Alves2017": {
+      "species": [
+        "Heliconia_spathocircinata"
+      ],
+      "screen_reasons": [],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": true,
+      "n_rows": 4
+    },
+    "Pollato&Alves-Junior_2022": {
+      "species": [
+        "Pyrostegia_venusta"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 2
+    },
+    "Rojas-Nossaetal2016": {
+      "species": [
+        "Lonicera_etrusca"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 3
+    },
+    "Saezetal_2017": {
+      "species": [
+        "Rubus_idaeus"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 1
+    },
+    "Santosetal2020": {
+      "species": [
+        "Tecoma_stans"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 4
+    },
+    "Souzaetal_2019": {
+      "species": [
+        "Jacaranda_rugosa"
+      ],
+      "screen_reasons": [
+        "shared_or_candidate_alias_taxon"
+      ],
+      "eligible_author_year_disjoint": true,
+      "eligible_taxon_and_author_year_disjoint": false,
+      "n_rows": 1
+    }
+  },
+  "results": {
+    "full_as_archived": {
+      "n_rows": 227,
+      "n_study_labels": 56,
+      "n_taxon_labels": 48,
+      "pairs": {
+        "visitation minus nectar": {
+          "study": {
+            "n": 8,
+            "negative": 4,
+            "positive": 4,
+            "ties": 0,
+            "mean_equal_unit": 0.5165734487604167,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 8,
+                "mu": 0.5216626500225112,
+                "ci95": [
+                  -0.7696428877485642,
+                  1.8129681877935866
+                ],
+                "se_mkh": 0.5460933325458649,
+                "p_two_sided_nominal": 0.3712619967804528,
+                "tau2_DL": 2.2867606635375792,
+                "I2_percent": 97.99646778482818,
+                "equal_paper_mean": 0.5165734487604167,
+                "positive_papers": 4,
+                "negative_papers": 4
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 8,
+                "mu": 0.5309091706420319,
+                "ci95": [
+                  -0.773131658090757,
+                  1.8349499993748208
+                ],
+                "se_mkh": 0.5514790892694269,
+                "p_two_sided_nominal": 0.36776668422339154,
+                "tau2_DL": 2.2793936107136665,
+                "I2_percent": 96.9693120908674,
+                "equal_paper_mean": 0.5165734487604167,
+                "positive_papers": 4,
+                "negative_papers": 4
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 8,
+                "mu": 0.5388445651937765,
+                "ci95": [
+                  -0.773103759035304,
+                  1.8507928894228571
+                ],
+                "se_mkh": 0.5548231704658222,
+                "p_two_sided_nominal": 0.36380289389440224,
+                "tau2_DL": 2.258063110450079,
+                "I2_percent": 95.98115858952798,
+                "equal_paper_mean": 0.5165734487604167,
+                "positive_papers": 4,
+                "negative_papers": 4
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 7,
+            "negative": 3,
+            "positive": 4,
+            "ties": 0,
+            "mean_equal_unit": 0.632521989202381,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 7,
+                "mu": 0.627297544596207,
+                "ci95": [
+                  -0.8109078305816626,
+                  2.065502919774077
+                ],
+                "se_mkh": 0.5877634596869105,
+                "p_two_sided_nominal": 0.326902125593283,
+                "tau2_DL": 2.3470954570619678,
+                "I2_percent": 98.28253790570533,
+                "equal_paper_mean": 0.632521989202381,
+                "positive_papers": 4,
+                "negative_papers": 3
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 7,
+                "mu": 0.6346469263349256,
+                "ci95": [
+                  -0.8334042612419968,
+                  2.102698113911848
+                ],
+                "se_mkh": 0.5999607982976525,
+                "p_two_sided_nominal": 0.33085755729112337,
+                "tau2_DL": 2.401162214455615,
+                "I2_percent": 97.401381291198,
+                "equal_paper_mean": 0.632521989202381,
+                "positive_papers": 4,
+                "negative_papers": 3
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 7,
+                "mu": 0.640726554062299,
+                "ci95": [
+                  -0.834748542224299,
+                  2.1162016503488967
+                ],
+                "se_mkh": 0.602994789369379,
+                "p_two_sided_nominal": 0.32885989453999265,
+                "tau2_DL": 2.3822975998488154,
+                "I2_percent": 96.55183504176377,
+                "equal_paper_mean": 0.632521989202381,
+                "positive_papers": 4,
+                "negative_papers": 3
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {
+            "Caballeroetal_2013": {
+              "y": -0.013244487999999999,
+              "v_ind": 0.026643450000000003,
+              "v_upper": 0.04339543079096028,
+              "species": [
+                "Tristerix_aphyllus"
+              ],
+              "rows": [
+                {
+                  "id": "26",
+                  "metric": "nectar",
+                  "yi": -0.083847972,
+                  "vi": 0.001037907
+                },
+                {
+                  "id": "25",
+                  "metric": "visitation",
+                  "yi": -0.110751364,
+                  "vi": 0.001154083
+                },
+                {
+                  "id": "27",
+                  "metric": "visitation",
+                  "yi": -0.083433556,
+                  "vi": 0.101268089
+                }
+              ]
+            },
+            "Cuevas&Guerrero_2016": {
+              "y": 2.88311933225,
+              "v_ind": 0.0595768565625,
+              "v_upper": 0.09628071415901908,
+              "species": [
+                "Salvia_gesnerifolia"
+              ],
+              "rows": [
+                {
+                  "id": "52",
+                  "metric": "nectar",
+                  "yi": -2.129437912,
+                  "vi": 0.007258083
+                },
+                {
+                  "id": "53",
+                  "metric": "nectar",
+                  "yi": -2.011233292,
+                  "vi": 0.007353554
+                },
+                {
+                  "id": "54",
+                  "metric": "nectar",
+                  "yi": -1.698073985,
+                  "vi": 0.003958782
+                },
+                {
+                  "id": "55",
+                  "metric": "nectar",
+                  "yi": -1.299282984,
+                  "vi": 0.001714678
+                },
+                {
+                  "id": "56",
+                  "metric": "visitation",
+                  "yi": 1.098612289,
+                  "vi": 0.058309038
+                }
+              ]
+            },
+            "Fumero-Caban&Melendez-Ackerman_2013": {
+              "y": -1.134805157,
+              "v_ind": 0.006927704,
+              "v_upper": 0.02215360357824873,
+              "species": [
+                "Pitcairnia_augustifolia"
+              ],
+              "rows": [
+                {
+                  "id": "80",
+                  "metric": "nectar",
+                  "yi": -0.000567537,
+                  "vi": 0.004176615
+                },
+                {
+                  "id": "82",
+                  "metric": "nectar",
+                  "yi": 0.046520016,
+                  "vi": 0.005783997
+                },
+                {
+                  "id": "77",
+                  "metric": "visitation",
+                  "yi": -1.860752341,
+                  "vi": 0.000697909
+                },
+                {
+                  "id": "78",
+                  "metric": "visitation",
+                  "yi": -0.362905494,
+                  "vi": 0.017052295
+                }
+              ]
+            },
+            "Mallof_2001": {
+              "y": 1.873465794,
+              "v_ind": 0.078283247,
+              "v_upper": 0.13562366822727107,
+              "species": [
+                "Corydalis_caseana"
+              ],
+              "rows": [
+                {
+                  "id": "126",
+                  "metric": "nectar",
+                  "yi": -1.452252329,
+                  "vi": 0.022403771
+                },
+                {
+                  "id": "255",
+                  "metric": "nectar",
+                  "yi": -1.452252329,
+                  "vi": 0.288229917
+                },
+                {
+                  "id": "258",
+                  "metric": "visitation",
+                  "yi": 0.421213465,
+                  "vi": 0.000624825
+                }
+              ]
+            },
+            "Singhetal_2014": {
+              "y": 0.5138955510000001,
+              "v_ind": 0.15858906744444445,
+              "v_upper": 0.22871241674091505,
+              "species": [
+                "Tecomella_undulata"
+              ],
+              "rows": [
+                {
+                  "id": "175",
+                  "metric": "nectar",
+                  "yi": -0.936093359,
+                  "vi": 0.156287005
+                },
+                {
+                  "id": "174",
+                  "metric": "visitation",
+                  "yi": -1.501676435,
+                  "vi": 0.006441551
+                },
+                {
+                  "id": "176",
+                  "metric": "visitation",
+                  "yi": -0.881547783,
+                  "vi": 0.008250576
+                },
+                {
+                  "id": "177",
+                  "metric": "visitation",
+                  "yi": 1.116630794,
+                  "vi": 0.006026435
+                }
+              ]
+            },
+            "Yeetal_2017": {
+              "y": 0.6002892265,
+              "v_ind": 0.070240251,
+              "v_upper": 0.15123338274398515,
+              "species": [
+                "Salvia_przewalskii"
+              ],
+              "rows": [
+                {
+                  "id": "199",
+                  "metric": "nectar",
+                  "yi": -0.218879153,
+                  "vi": 0.006506204
+                },
+                {
+                  "id": "200",
+                  "metric": "visitation",
+                  "yi": 0.053211689,
+                  "vi": 0.016396005
+                },
+                {
+                  "id": "201",
+                  "metric": "visitation",
+                  "yi": 0.709608458,
+                  "vi": 0.238540183
+                }
+              ]
+            },
+            "Zhangetal_2009b": {
+              "y": -0.26666326616666663,
+              "v_ind": 0.11420753613888888,
+              "v_upper": 0.28192026256199565,
+              "species": [
+                "Glechoma_longituba"
+              ],
+              "rows": [
+                {
+                  "id": "207",
+                  "metric": "nectar",
+                  "yi": 0.166408403,
+                  "vi": 0.103064937
+                },
+                {
+                  "id": "202",
+                  "metric": "visitation",
+                  "yi": -0.332938664,
+                  "vi": 0.062791017
+                },
+                {
+                  "id": "203",
+                  "metric": "visitation",
+                  "yi": -0.325767406,
+                  "vi": 0.038111699
+                },
+                {
+                  "id": "204",
+                  "metric": "visitation",
+                  "yi": -0.252436133,
+                  "vi": 0.02030783
+                },
+                {
+                  "id": "205",
+                  "metric": "visitation",
+                  "yi": -0.090672708,
+                  "vi": 0.008506817
+                },
+                {
+                  "id": "206",
+                  "metric": "visitation",
+                  "yi": 0.05110146,
+                  "vi": 0.003806184
+                },
+                {
+                  "id": "208",
+                  "metric": "visitation",
+                  "yi": 0.349184272,
+                  "vi": 0.267610022
+                }
+              ]
+            },
+            "Zhangetal_2010a": {
+              "y": -0.3234694025,
+              "v_ind": 0.302017199,
+              "v_upper": 0.8466038851713767,
+              "species": [
+                "Glechoma_longituba"
+              ],
+              "rows": [
+                {
+                  "id": "211",
+                  "metric": "nectar",
+                  "yi": -1.139434283,
+                  "vi": 0.549350533
+                },
+                {
+                  "id": "212",
+                  "metric": "nectar",
+                  "yi": -1.021651248,
+                  "vi": 0.60663757
+                },
+                {
+                  "id": "209",
+                  "metric": "visitation",
+                  "yi": -1.430544919,
+                  "vi": 0.032547652
+                },
+                {
+                  "id": "210",
+                  "metric": "visitation",
+                  "yi": -1.377479417,
+                  "vi": 0.019533041
+                }
+              ]
+            }
+          }
+        },
+        "female minus visitation": {
+          "study": {
+            "n": 10,
+            "negative": 5,
+            "positive": 5,
+            "ties": 0,
+            "mean_equal_unit": 0.1459369253022619,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 10,
+                "mu": 0.15133442982385203,
+                "ci95": [
+                  -0.36590482875217656,
+                  0.6685736883998806
+                ],
+                "se_mkh": 0.22864868412742928,
+                "p_two_sided_nominal": 0.5246405883984525,
+                "tau2_DL": 0.4412357388026758,
+                "I2_percent": 97.54482806420116,
+                "equal_paper_mean": 0.1459369253022619,
+                "positive_papers": 5,
+                "negative_papers": 5
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 10,
+                "mu": 0.13099450954343417,
+                "ci95": [
+                  -0.3737798240932283,
+                  0.6357688431800966
+                ],
+                "se_mkh": 0.22313849007723366,
+                "p_two_sided_nominal": 0.5715976246463956,
+                "tau2_DL": 0.3898049349575991,
+                "I2_percent": 93.59774057393747,
+                "equal_paper_mean": 0.1459369253022619,
+                "positive_papers": 5,
+                "negative_papers": 5
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 10,
+                "mu": 0.11513855958393975,
+                "ci95": [
+                  -0.39207918967004013,
+                  0.6223563088379196
+                ],
+                "se_mkh": 0.22421861645281874,
+                "p_two_sided_nominal": 0.619962314092545,
+                "tau2_DL": 0.3586518370162457,
+                "I2_percent": 90.057529314892,
+                "equal_paper_mean": 0.1459369253022619,
+                "positive_papers": 5,
+                "negative_papers": 5
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 8,
+            "negative": 4,
+            "positive": 4,
+            "ties": 0,
+            "mean_equal_unit": 0.1654533453439732,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 8,
+                "mu": 0.18104932799247145,
+                "ci95": [
+                  -0.46778221166663736,
+                  0.8298808676515802
+                ],
+                "se_mkh": 0.2743909689761759,
+                "p_two_sided_nominal": 0.530470475183248,
+                "tau2_DL": 0.39670138693122375,
+                "I2_percent": 95.89244636947073,
+                "equal_paper_mean": 0.1654533453439732,
+                "positive_papers": 4,
+                "negative_papers": 4
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 8,
+                "mu": 0.1561793693239842,
+                "ci95": [
+                  -0.4821684911040224,
+                  0.7945272297519909
+                ],
+                "se_mkh": 0.2699574192381824,
+                "p_two_sided_nominal": 0.5810322394883847,
+                "tau2_DL": 0.4119671724043351,
+                "I2_percent": 88.00526922661669,
+                "equal_paper_mean": 0.1654533453439732,
+                "positive_papers": 4,
+                "negative_papers": 4
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 8,
+                "mu": 0.13663948098387313,
+                "ci95": [
+                  -0.49177711188092477,
+                  0.765056073848671
+                ],
+                "se_mkh": 0.2657574844889219,
+                "p_two_sided_nominal": 0.622975223036095,
+                "tau2_DL": 0.38877382323391313,
+                "I2_percent": 81.15902388438232,
+                "equal_paper_mean": 0.1654533453439732,
+                "positive_papers": 4,
+                "negative_papers": 4
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {
+            "Fumero-Caban&Melendez-Ackerman_2013": {
+              "y": 1.0372914130000002,
+              "v_ind": 0.08101728,
+              "v_upper": 0.1746338844393101,
+              "species": [
+                "Pitcairnia_augustifolia"
+              ],
+              "rows": [
+                {
+                  "id": "77",
+                  "metric": "visitation",
+                  "yi": -1.860752341,
+                  "vi": 0.000697909
+                },
+                {
+                  "id": "78",
+                  "metric": "visitation",
+                  "yi": -0.362905494,
+                  "vi": 0.017052295
+                },
+                {
+                  "id": "79",
+                  "metric": "female",
+                  "yi": -0.241816817,
+                  "vi": 0.285431781
+                },
+                {
+                  "id": "83",
+                  "metric": "female",
+                  "yi": 0.092741808,
+                  "vi": 0.020887135
+                }
+              ]
+            },
+            "Gelvez-Zuningaetal2016": {
+              "y": -1.0576479109999999,
+              "v_ind": 0.210955117,
+              "v_upper": 0.42040127762697616,
+              "species": [
+                "Collaea_speciosa"
+              ],
+              "rows": [
+                {
+                  "id": "88",
+                  "metric": "visitation",
+                  "yi": 1.604191617,
+                  "vi": 0.118070882
+                },
+                {
+                  "id": "87",
+                  "metric": "female",
+                  "yi": 0.546543706,
+                  "vi": 0.092884235
+                }
+              ]
+            },
+            "Heillingetal_2018": {
+              "y": 0.29570633066666663,
+              "v_ind": 0.2103057010277778,
+              "v_upper": 0.2623128351990469,
+              "species": [
+                "Corydalis_caseana"
+              ],
+              "rows": [
+                {
+                  "id": "97",
+                  "metric": "visitation",
+                  "yi": -0.470003629,
+                  "vi": 1.886566558
+                },
+                {
+                  "id": "98",
+                  "metric": "visitation",
+                  "yi": -0.30830136,
+                  "vi": 0.000445245
+                },
+                {
+                  "id": "99",
+                  "metric": "visitation",
+                  "yi": -0.147452731,
+                  "vi": 0.000397968
+                },
+                {
+                  "id": "100",
+                  "metric": "female",
+                  "yi": -0.116296047,
+                  "vi": 0.007186721
+                },
+                {
+                  "id": "101",
+                  "metric": "female",
+                  "yi": -0.047466537,
+                  "vi": 0.000230472
+                },
+                {
+                  "id": "102",
+                  "metric": "female",
+                  "yi": -0.013605652,
+                  "vi": 0.00152263
+                },
+                {
+                  "id": "103",
+                  "metric": "female",
+                  "yi": 0.125849932,
+                  "vi": 0.000556245
+                }
+              ]
+            },
+            "Irwin&Brody2000": {
+              "y": 0.455313606,
+              "v_ind": 0.00125994325,
+              "v_upper": 0.0035995859505843705,
+              "species": [
+                "Ipomopis_aggregata"
+              ],
+              "rows": [
+                {
+                  "id": "105",
+                  "metric": "visitation",
+                  "yi": 0.264692554,
+                  "vi": 0.000686362
+                },
+                {
+                  "id": "106",
+                  "metric": "female",
+                  "yi": 0.658311742,
+                  "vi": 0.000998219
+                },
+                {
+                  "id": "107",
+                  "metric": "female",
+                  "yi": 0.781700578,
+                  "vi": 0.001296106
+                }
+              ]
+            },
+            "Mackinetal_2021": {
+              "y": -0.6491984194,
+              "v_ind": 0.0027971756000000005,
+              "v_upper": 0.015804460873117144,
+              "species": [
+                "Digitalis_purpurea"
+              ],
+              "rows": [
+                {
+                  "id": "120",
+                  "metric": "visitation",
+                  "yi": -0.445074246,
+                  "vi": 0.009424732
+                },
+                {
+                  "id": "121",
+                  "metric": "visitation",
+                  "yi": -0.356674944,
+                  "vi": 0.007684751
+                },
+                {
+                  "id": "123",
+                  "metric": "visitation",
+                  "yi": 0.15415068,
+                  "vi": 0.005635924
+                },
+                {
+                  "id": "124",
+                  "metric": "visitation",
+                  "yi": 0.405465108,
+                  "vi": 0.018137509
+                },
+                {
+                  "id": "125",
+                  "metric": "visitation",
+                  "yi": 1.098612289,
+                  "vi": 0.021243099
+                },
+                {
+                  "id": "119",
+                  "metric": "female",
+                  "yi": -0.477902642,
+                  "vi": 0.000312135
+                }
+              ]
+            },
+            "Mallof_2001": {
+              "y": -0.2967307215,
+              "v_ind": 0.0128407715,
+              "v_upper": 0.019757182988571417,
+              "species": [
+                "Corydalis_caseana"
+              ],
+              "rows": [
+                {
+                  "id": "258",
+                  "metric": "visitation",
+                  "yi": 0.421213465,
+                  "vi": 0.000624825
+                },
+                {
+                  "id": "256",
+                  "metric": "female",
+                  "yi": 0.102362013,
+                  "vi": 0.048757349
+                },
+                {
+                  "id": "257",
+                  "metric": "female",
+                  "yi": 0.146603474,
+                  "vi": 0.000106437
+                }
+              ]
+            },
+            "Mayeretal_2014": {
+              "y": -0.15265277228571428,
+              "v_ind": 0.037636214714285715,
+              "v_upper": 0.21831045302049473,
+              "species": [
+                "Aconitum_napellus"
+              ],
+              "rows": [
+                {
+                  "id": "127",
+                  "metric": "visitation",
+                  "yi": -1.056052674,
+                  "vi": 0.165622416
+                },
+                {
+                  "id": "128",
+                  "metric": "visitation",
+                  "yi": -0.182321557,
+                  "vi": 0.045068889
+                },
+                {
+                  "id": "129",
+                  "metric": "visitation",
+                  "yi": -0.164874643,
+                  "vi": 0.026804956
+                },
+                {
+                  "id": "130",
+                  "metric": "visitation",
+                  "yi": -0.087011377,
+                  "vi": 0.046212839
+                },
+                {
+                  "id": "132",
+                  "metric": "visitation",
+                  "yi": 0.15415068,
+                  "vi": 0.689051437
+                },
+                {
+                  "id": "133",
+                  "metric": "visitation",
+                  "yi": 0.581921545,
+                  "vi": 0.194765238
+                },
+                {
+                  "id": "134",
+                  "metric": "visitation",
+                  "yi": 1.558907104,
+                  "vi": 0.634812497
+                },
+                {
+                  "id": "131",
+                  "metric": "female",
+                  "yi": -0.037692904,
+                  "vi": 0.000853801
+                }
+              ]
+            },
+            "Richmanetal_2018": {
+              "y": -0.182804234625,
+              "v_ind": 0.016348461281250004,
+              "v_upper": 0.11735579757652417,
+              "species": [
+                "Ipomopis_aggregata"
+              ],
+              "rows": [
+                {
+                  "id": "160",
+                  "metric": "visitation",
+                  "yi": -0.418710335,
+                  "vi": 0.088852078
+                },
+                {
+                  "id": "159",
+                  "metric": "visitation",
+                  "yi": -0.418710335,
+                  "vi": 0.109252079
+                },
+                {
+                  "id": "162",
+                  "metric": "visitation",
+                  "yi": -0.291434422,
+                  "vi": 0.012416439
+                },
+                {
+                  "id": "164",
+                  "metric": "visitation",
+                  "yi": -0.058268908,
+                  "vi": 0.009603987
+                },
+                {
+                  "id": "154",
+                  "metric": "female",
+                  "yi": -1.131695324,
+                  "vi": 0.058811416
+                },
+                {
+                  "id": "155",
+                  "metric": "female",
+                  "yi": -0.897941593,
+                  "vi": 0.011350883
+                },
+                {
+                  "id": "156",
+                  "metric": "female",
+                  "yi": -0.467340512,
+                  "vi": 0.020245134
+                },
+                {
+                  "id": "157",
+                  "metric": "female",
+                  "yi": -0.453892541,
+                  "vi": 0.037447664
+                },
+                {
+                  "id": "158",
+                  "metric": "female",
+                  "yi": -0.433635985,
+                  "vi": 0.010433359
+                },
+                {
+                  "id": "161",
+                  "metric": "female",
+                  "yi": -0.319519729,
+                  "vi": 0.005613405
+                },
+                {
+                  "id": "163",
+                  "metric": "female",
+                  "yi": -0.082531806,
+                  "vi": 0.005624078
+                },
+                {
+                  "id": "165",
+                  "metric": "female",
+                  "yi": -0.050124387,
+                  "vi": 0.016277251
+                }
+              ]
+            },
+            "Zhangetal_2010a": {
+              "y": 1.2057234796666665,
+              "v_ind": 0.05448197077777778,
+              "v_upper": 0.37005163728559526,
+              "species": [
+                "Glechoma_longituba"
+              ],
+              "rows": [
+                {
+                  "id": "209",
+                  "metric": "visitation",
+                  "yi": -1.430544919,
+                  "vi": 0.032547652
+                },
+                {
+                  "id": "210",
+                  "metric": "visitation",
+                  "yi": -1.377479417,
+                  "vi": 0.019533041
+                },
+                {
+                  "id": "213",
+                  "metric": "female",
+                  "yi": -0.831831604,
+                  "vi": 0.031992061
+                },
+                {
+                  "id": "214",
+                  "metric": "female",
+                  "yi": -0.36548101,
+                  "vi": 0.29484415
+                },
+                {
+                  "id": "215",
+                  "metric": "female",
+                  "yi": -0.135665865,
+                  "vi": 0.509696763
+                },
+                {
+                  "id": "216",
+                  "metric": "female",
+                  "yi": -0.080638347,
+                  "vi": 0.014987032
+                },
+                {
+                  "id": "217",
+                  "metric": "female",
+                  "yi": -0.026466573,
+                  "vi": 0.349490574
+                },
+                {
+                  "id": "218",
+                  "metric": "female",
+                  "yi": 0.250351269,
+                  "vi": 0.291614131
+                }
+              ]
+            },
+            "Zhangetal_2014": {
+              "y": 0.8043684824999999,
+              "v_ind": 0.070379017,
+              "v_upper": 0.1842924134929791,
+              "species": [
+                "Corydalis_ambigua"
+              ],
+              "rows": [
+                {
+                  "id": "220",
+                  "metric": "visitation",
+                  "yi": -2.150336376,
+                  "vi": 0.193495028
+                },
+                {
+                  "id": "223",
+                  "metric": "visitation",
+                  "yi": -0.084390785,
+                  "vi": 0.049659468
+                },
+                {
+                  "id": "221",
+                  "metric": "female",
+                  "yi": -0.312995098,
+                  "vi": 0.009590393
+                }
+              ]
+            }
+          }
+        },
+        "female minus nectar": {
+          "study": {
+            "n": 10,
+            "negative": 5,
+            "positive": 5,
+            "ties": 0,
+            "mean_equal_unit": 0.34578229061,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 10,
+                "mu": 0.3017488155297339,
+                "ci95": [
+                  -0.3620180948054628,
+                  0.9655157258649307
+                ],
+                "se_mkh": 0.29342210224586734,
+                "p_two_sided_nominal": 0.3306160301490879,
+                "tau2_DL": 0.5458744947079655,
+                "I2_percent": 93.29019071843888,
+                "equal_paper_mean": 0.34578229061,
+                "positive_papers": 5,
+                "negative_papers": 5
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 10,
+                "mu": 0.25870908826148736,
+                "ci95": [
+                  -0.4017375580598614,
+                  0.9191557345828361
+                ],
+                "se_mkh": 0.29195435983240087,
+                "p_two_sided_nominal": 0.3986064927459332,
+                "tau2_DL": 0.44346906400468084,
+                "I2_percent": 87.1049880350684,
+                "equal_paper_mean": 0.34578229061,
+                "positive_papers": 5,
+                "negative_papers": 5
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 10,
+                "mu": 0.2199880782584029,
+                "ci95": [
+                  -0.43555947358684843,
+                  0.8755356301036543
+                ],
+                "se_mkh": 0.2897886860425585,
+                "p_two_sided_nominal": 0.4671889299211204,
+                "tau2_DL": 0.38898498513693963,
+                "I2_percent": 81.52387342959445,
+                "equal_paper_mean": 0.34578229061,
+                "positive_papers": 5,
+                "negative_papers": 5
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 10,
+            "negative": 5,
+            "positive": 5,
+            "ties": 0,
+            "mean_equal_unit": 0.34578229061,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 10,
+                "mu": 0.3017488155297339,
+                "ci95": [
+                  -0.3620180948054628,
+                  0.9655157258649307
+                ],
+                "se_mkh": 0.29342210224586734,
+                "p_two_sided_nominal": 0.3306160301490879,
+                "tau2_DL": 0.5458744947079655,
+                "I2_percent": 93.29019071843888,
+                "equal_paper_mean": 0.34578229061,
+                "positive_papers": 5,
+                "negative_papers": 5
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 10,
+                "mu": 0.25870908826148736,
+                "ci95": [
+                  -0.4017375580598614,
+                  0.9191557345828361
+                ],
+                "se_mkh": 0.29195435983240087,
+                "p_two_sided_nominal": 0.3986064927459332,
+                "tau2_DL": 0.44346906400468084,
+                "I2_percent": 87.1049880350684,
+                "equal_paper_mean": 0.34578229061,
+                "positive_papers": 5,
+                "negative_papers": 5
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 10,
+                "mu": 0.2199880782584029,
+                "ci95": [
+                  -0.43555947358684843,
+                  0.8755356301036543
+                ],
+                "se_mkh": 0.2897886860425585,
+                "p_two_sided_nominal": 0.4671889299211204,
+                "tau2_DL": 0.38898498513693963,
+                "I2_percent": 81.52387342959445,
+                "equal_paper_mean": 0.34578229061,
+                "positive_papers": 5,
+                "negative_papers": 5
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {
+            "Arizmendieetal1996": {
+              "y": -0.9484326959999999,
+              "v_ind": 0.069017981,
+              "v_upper": 0.09261019245607152,
+              "species": [
+                "Salvia_mexicana"
+              ],
+              "rows": [
+                {
+                  "id": "6",
+                  "metric": "nectar",
+                  "yi": -0.073218552,
+                  "vi": 0.002078722
+                },
+                {
+                  "id": "5",
+                  "metric": "female",
+                  "yi": -1.021651248,
+                  "vi": 0.066939259
+                }
+              ]
+            },
+            "Castroetal_2008": {
+              "y": -0.39434002500000004,
+              "v_ind": 0.024990377499999997,
+              "v_upper": 0.0430170050458451,
+              "species": [
+                "Polygala_vayredae"
+              ],
+              "rows": [
+                {
+                  "id": "35",
+                  "metric": "nectar",
+                  "yi": 0.018349139,
+                  "vi": 0.006213498
+                },
+                {
+                  "id": "36",
+                  "metric": "nectar",
+                  "yi": 0.678332095,
+                  "vi": 0.0927609
+                },
+                {
+                  "id": "34",
+                  "metric": "female",
+                  "yi": -0.045999408,
+                  "vi": 0.000246778
+                }
+              ]
+            },
+            "Dedej&Delaplane_2005": {
+              "y": 0.9191487280999998,
+              "v_ind": 0.024480160500000004,
+              "v_upper": 0.11064790934418137,
+              "species": [
+                "Vaccinium_ashei"
+              ],
+              "rows": [
+                {
+                  "id": "57",
+                  "metric": "nectar",
+                  "yi": -1.966112856,
+                  "vi": 0.22367347
+                },
+                {
+                  "id": "58",
+                  "metric": "nectar",
+                  "yi": -1.84582669,
+                  "vi": 0.113881194
+                },
+                {
+                  "id": "60",
+                  "metric": "nectar",
+                  "yi": -0.581921545,
+                  "vi": 0.03270663
+                },
+                {
+                  "id": "63",
+                  "metric": "nectar",
+                  "yi": -0.125163143,
+                  "vi": 0.003884266
+                },
+                {
+                  "id": "59",
+                  "metric": "female",
+                  "yi": -0.591017685,
+                  "vi": 0.009503678
+                },
+                {
+                  "id": "61",
+                  "metric": "female",
+                  "yi": -0.472359343,
+                  "vi": 0.00782119
+                },
+                {
+                  "id": "62",
+                  "metric": "female",
+                  "yi": -0.287682072,
+                  "vi": 0.002087674
+                },
+                {
+                  "id": "64",
+                  "metric": "female",
+                  "yi": 0.007220248,
+                  "vi": 0.000938404
+                },
+                {
+                  "id": "65",
+                  "metric": "female",
+                  "yi": 0.2908022,
+                  "vi": 0.007050629
+                }
+              ]
+            },
+            "Fumero-Caban&Melendez-Ackerman_2013": {
+              "y": -0.09751374400000001,
+              "v_ind": 0.079069882,
+              "v_upper": 0.167879209921514,
+              "species": [
+                "Pitcairnia_augustifolia"
+              ],
+              "rows": [
+                {
+                  "id": "80",
+                  "metric": "nectar",
+                  "yi": -0.000567537,
+                  "vi": 0.004176615
+                },
+                {
+                  "id": "82",
+                  "metric": "nectar",
+                  "yi": 0.046520016,
+                  "vi": 0.005783997
+                },
+                {
+                  "id": "79",
+                  "metric": "female",
+                  "yi": -0.241816817,
+                  "vi": 0.285431781
+                },
+                {
+                  "id": "83",
+                  "metric": "female",
+                  "yi": 0.092741808,
+                  "vi": 0.020887135
+                }
+              ]
+            },
+            "Lasso&Naranjo_2003": {
+              "y": -0.32117601500000004,
+              "v_ind": 0.003125327,
+              "v_upper": 0.006077842755204027,
+              "species": [
+                "Hamelia_patens"
+              ],
+              "rows": [
+                {
+                  "id": "115",
+                  "metric": "nectar",
+                  "yi": 0.088756361,
+                  "vi": 0.002075089
+                },
+                {
+                  "id": "114",
+                  "metric": "female",
+                  "yi": -0.232419654,
+                  "vi": 0.001050238
+                }
+              ]
+            },
+            "Mallof_2001": {
+              "y": 1.5767350725,
+              "v_ind": 0.08987436850000001,
+              "v_upper": 0.21053271011999752,
+              "species": [
+                "Corydalis_caseana"
+              ],
+              "rows": [
+                {
+                  "id": "126",
+                  "metric": "nectar",
+                  "yi": -1.452252329,
+                  "vi": 0.022403771
+                },
+                {
+                  "id": "255",
+                  "metric": "nectar",
+                  "yi": -1.452252329,
+                  "vi": 0.288229917
+                },
+                {
+                  "id": "256",
+                  "metric": "female",
+                  "yi": 0.102362013,
+                  "vi": 0.048757349
+                },
+                {
+                  "id": "257",
+                  "metric": "female",
+                  "yi": 0.146603474,
+                  "vi": 0.000106437
+                }
+              ]
+            },
+            "Morris_1996": {
+              "y": 1.7484394666666665,
+              "v_ind": 2.3369491773333335,
+              "v_upper": 2.8255863511404384,
+              "species": [
+                "Mertensia_paniculata"
+              ],
+              "rows": [
+                {
+                  "id": "142",
+                  "metric": "nectar",
+                  "yi": -1.682386912,
+                  "vi": 2.327438201
+                },
+                {
+                  "id": "143",
+                  "metric": "female",
+                  "yi": -0.003703708,
+                  "vi": 0.005772967
+                },
+                {
+                  "id": "144",
+                  "metric": "female",
+                  "yi": 0.075908963,
+                  "vi": 0.056790921
+                },
+                {
+                  "id": "145",
+                  "metric": "female",
+                  "yi": 0.125952409,
+                  "vi": 0.023034899
+                }
+              ]
+            },
+            "Richardson_2004": {
+              "y": -1.037981318,
+              "v_ind": 1.6898116920000001,
+              "v_upper": 3.199545772841488,
+              "species": [
+                "Chilopsis_linearis"
+              ],
+              "rows": [
+                {
+                  "id": "151",
+                  "metric": "nectar",
+                  "yi": -0.99852883,
+                  "vi": 0.779015208
+                },
+                {
+                  "id": "152",
+                  "metric": "nectar",
+                  "yi": 0.626940602,
+                  "vi": 0.069504916
+                },
+                {
+                  "id": "150",
+                  "metric": "female",
+                  "yi": -1.223775432,
+                  "vi": 1.477681661
+                }
+              ]
+            },
+            "Tameles&Pan_2022": {
+              "y": 1.1306893596666667,
+              "v_ind": 0.05783424633333333,
+              "v_upper": 0.16542854326310136,
+              "species": [
+                "Impatiens_capensis"
+              ],
+              "rows": [
+                {
+                  "id": "181",
+                  "metric": "nectar",
+                  "yi": -1.616082455,
+                  "vi": 0.044385773
+                },
+                {
+                  "id": "182",
+                  "metric": "nectar",
+                  "yi": -1.469291281,
+                  "vi": 0.040819667
+                },
+                {
+                  "id": "183",
+                  "metric": "nectar",
+                  "yi": -0.394291808,
+                  "vi": 0.02888696
+                },
+                {
+                  "id": "184",
+                  "metric": "female",
+                  "yi": -0.029199155,
+                  "vi": 0.045157313
+                }
+              ]
+            },
+            "Zhangetal_2010a": {
+              "y": 0.8822540771666667,
+              "v_ind": 0.3304588232777778,
+              "v_upper": 1.4598902056177783,
+              "species": [
+                "Glechoma_longituba"
+              ],
+              "rows": [
+                {
+                  "id": "211",
+                  "metric": "nectar",
+                  "yi": -1.139434283,
+                  "vi": 0.549350533
+                },
+                {
+                  "id": "212",
+                  "metric": "nectar",
+                  "yi": -1.021651248,
+                  "vi": 0.60663757
+                },
+                {
+                  "id": "213",
+                  "metric": "female",
+                  "yi": -0.831831604,
+                  "vi": 0.031992061
+                },
+                {
+                  "id": "214",
+                  "metric": "female",
+                  "yi": -0.36548101,
+                  "vi": 0.29484415
+                },
+                {
+                  "id": "215",
+                  "metric": "female",
+                  "yi": -0.135665865,
+                  "vi": 0.509696763
+                },
+                {
+                  "id": "216",
+                  "metric": "female",
+                  "yi": -0.080638347,
+                  "vi": 0.014987032
+                },
+                {
+                  "id": "217",
+                  "metric": "female",
+                  "yi": -0.026466573,
+                  "vi": 0.349490574
+                },
+                {
+                  "id": "218",
+                  "metric": "female",
+                  "yi": 0.250351269,
+                  "vi": 0.291614131
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "source_anomaly_excluded": {
+      "n_rows": 219,
+      "n_study_labels": 54,
+      "n_taxon_labels": 47,
+      "pairs": {
+        "visitation minus nectar": {
+          "study": {
+            "n": 7,
+            "negative": 4,
+            "positive": 3,
+            "ties": 0,
+            "mean_equal_unit": 0.1784954654047619,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 7,
+                "mu": 0.17626396825704824,
+                "ci95": [
+                  -0.8891928242557644,
+                  1.2417207607698608
+                ],
+                "se_mkh": 0.43542916840844087,
+                "p_two_sided_nominal": 0.6996573956246478,
+                "tau2_DL": 1.225018544272327,
+                "I2_percent": 96.2925693187155,
+                "equal_paper_mean": 0.1784954654047619,
+                "positive_papers": 3,
+                "negative_papers": 4
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 7,
+                "mu": 0.1826158262573569,
+                "ci95": [
+                  -0.8855778718894753,
+                  1.2508095244041892
+                ],
+                "se_mkh": 0.4365476826012341,
+                "p_two_sided_nominal": 0.6902740315549283,
+                "tau2_DL": 1.177058014666015,
+                "I2_percent": 94.1788972930652,
+                "equal_paper_mean": 0.1784954654047619,
+                "positive_papers": 3,
+                "negative_papers": 4
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 7,
+                "mu": 0.18667972491900497,
+                "ci95": [
+                  -0.8848777719012119,
+                  1.258237221739222
+                ],
+                "se_mkh": 0.43792239443313385,
+                "p_two_sided_nominal": 0.6847699361025753,
+                "tau2_DL": 1.1366483205752551,
+                "I2_percent": 92.11761503674546,
+                "equal_paper_mean": 0.1784954654047619,
+                "positive_papers": 3,
+                "negative_papers": 4
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 6,
+            "negative": 3,
+            "positive": 3,
+            "ties": 0,
+            "mean_equal_unit": 0.2574224320277778,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 6,
+                "mu": 0.2423476642874177,
+                "ci95": [
+                  -0.971711550699694,
+                  1.4564068792745293
+                ],
+                "se_mkh": 0.4722896576006448,
+                "p_two_sided_nominal": 0.6297179037260303,
+                "tau2_DL": 1.2660488008252082,
+                "I2_percent": 96.90469957825553,
+                "equal_paper_mean": 0.2574224320277778,
+                "positive_papers": 3,
+                "negative_papers": 3
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 6,
+                "mu": 0.24746085874001736,
+                "ci95": [
+                  -0.9869077270636213,
+                  1.481829444543656
+                ],
+                "se_mkh": 0.4801903478393197,
+                "p_two_sided_nominal": 0.6282832898495929,
+                "tau2_DL": 1.2612014406805467,
+                "I2_percent": 95.14446520645795,
+                "equal_paper_mean": 0.2574224320277778,
+                "positive_papers": 3,
+                "negative_papers": 3
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 6,
+                "mu": 0.2500255813059523,
+                "ci95": [
+                  -0.9881230543409588,
+                  1.4881742169528636
+                ],
+                "se_mkh": 0.48166085143927095,
+                "p_two_sided_nominal": 0.6258474228418232,
+                "tau2_DL": 1.2250859265213556,
+                "I2_percent": 93.42918664818846,
+                "equal_paper_mean": 0.2574224320277778,
+                "positive_papers": 3,
+                "negative_papers": 3
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {
+            "Caballeroetal_2013": {
+              "y": -0.013244487999999999,
+              "v_ind": 0.026643450000000003,
+              "v_upper": 0.04339543079096028,
+              "species": [
+                "Tristerix_aphyllus"
+              ],
+              "rows": [
+                {
+                  "id": "26",
+                  "metric": "nectar",
+                  "yi": -0.083847972,
+                  "vi": 0.001037907
+                },
+                {
+                  "id": "25",
+                  "metric": "visitation",
+                  "yi": -0.110751364,
+                  "vi": 0.001154083
+                },
+                {
+                  "id": "27",
+                  "metric": "visitation",
+                  "yi": -0.083433556,
+                  "vi": 0.101268089
+                }
+              ]
+            },
+            "Fumero-Caban&Melendez-Ackerman_2013": {
+              "y": -1.134805157,
+              "v_ind": 0.006927704,
+              "v_upper": 0.02215360357824873,
+              "species": [
+                "Pitcairnia_augustifolia"
+              ],
+              "rows": [
+                {
+                  "id": "80",
+                  "metric": "nectar",
+                  "yi": -0.000567537,
+                  "vi": 0.004176615
+                },
+                {
+                  "id": "82",
+                  "metric": "nectar",
+                  "yi": 0.046520016,
+                  "vi": 0.005783997
+                },
+                {
+                  "id": "77",
+                  "metric": "visitation",
+                  "yi": -1.860752341,
+                  "vi": 0.000697909
+                },
+                {
+                  "id": "78",
+                  "metric": "visitation",
+                  "yi": -0.362905494,
+                  "vi": 0.017052295
+                }
+              ]
+            },
+            "Mallof_2001": {
+              "y": 1.873465794,
+              "v_ind": 0.078283247,
+              "v_upper": 0.13562366822727107,
+              "species": [
+                "Corydalis_caseana"
+              ],
+              "rows": [
+                {
+                  "id": "126",
+                  "metric": "nectar",
+                  "yi": -1.452252329,
+                  "vi": 0.022403771
+                },
+                {
+                  "id": "255",
+                  "metric": "nectar",
+                  "yi": -1.452252329,
+                  "vi": 0.288229917
+                },
+                {
+                  "id": "258",
+                  "metric": "visitation",
+                  "yi": 0.421213465,
+                  "vi": 0.000624825
+                }
+              ]
+            },
+            "Singhetal_2014": {
+              "y": 0.5138955510000001,
+              "v_ind": 0.15858906744444445,
+              "v_upper": 0.22871241674091505,
+              "species": [
+                "Tecomella_undulata"
+              ],
+              "rows": [
+                {
+                  "id": "175",
+                  "metric": "nectar",
+                  "yi": -0.936093359,
+                  "vi": 0.156287005
+                },
+                {
+                  "id": "174",
+                  "metric": "visitation",
+                  "yi": -1.501676435,
+                  "vi": 0.006441551
+                },
+                {
+                  "id": "176",
+                  "metric": "visitation",
+                  "yi": -0.881547783,
+                  "vi": 0.008250576
+                },
+                {
+                  "id": "177",
+                  "metric": "visitation",
+                  "yi": 1.116630794,
+                  "vi": 0.006026435
+                }
+              ]
+            },
+            "Yeetal_2017": {
+              "y": 0.6002892265,
+              "v_ind": 0.070240251,
+              "v_upper": 0.15123338274398515,
+              "species": [
+                "Salvia_przewalskii"
+              ],
+              "rows": [
+                {
+                  "id": "199",
+                  "metric": "nectar",
+                  "yi": -0.218879153,
+                  "vi": 0.006506204
+                },
+                {
+                  "id": "200",
+                  "metric": "visitation",
+                  "yi": 0.053211689,
+                  "vi": 0.016396005
+                },
+                {
+                  "id": "201",
+                  "metric": "visitation",
+                  "yi": 0.709608458,
+                  "vi": 0.238540183
+                }
+              ]
+            },
+            "Zhangetal_2009b": {
+              "y": -0.26666326616666663,
+              "v_ind": 0.11420753613888888,
+              "v_upper": 0.28192026256199565,
+              "species": [
+                "Glechoma_longituba"
+              ],
+              "rows": [
+                {
+                  "id": "207",
+                  "metric": "nectar",
+                  "yi": 0.166408403,
+                  "vi": 0.103064937
+                },
+                {
+                  "id": "202",
+                  "metric": "visitation",
+                  "yi": -0.332938664,
+                  "vi": 0.062791017
+                },
+                {
+                  "id": "203",
+                  "metric": "visitation",
+                  "yi": -0.325767406,
+                  "vi": 0.038111699
+                },
+                {
+                  "id": "204",
+                  "metric": "visitation",
+                  "yi": -0.252436133,
+                  "vi": 0.02030783
+                },
+                {
+                  "id": "205",
+                  "metric": "visitation",
+                  "yi": -0.090672708,
+                  "vi": 0.008506817
+                },
+                {
+                  "id": "206",
+                  "metric": "visitation",
+                  "yi": 0.05110146,
+                  "vi": 0.003806184
+                },
+                {
+                  "id": "208",
+                  "metric": "visitation",
+                  "yi": 0.349184272,
+                  "vi": 0.267610022
+                }
+              ]
+            },
+            "Zhangetal_2010a": {
+              "y": -0.3234694025,
+              "v_ind": 0.302017199,
+              "v_upper": 0.8466038851713767,
+              "species": [
+                "Glechoma_longituba"
+              ],
+              "rows": [
+                {
+                  "id": "211",
+                  "metric": "nectar",
+                  "yi": -1.139434283,
+                  "vi": 0.549350533
+                },
+                {
+                  "id": "212",
+                  "metric": "nectar",
+                  "yi": -1.021651248,
+                  "vi": 0.60663757
+                },
+                {
+                  "id": "209",
+                  "metric": "visitation",
+                  "yi": -1.430544919,
+                  "vi": 0.032547652
+                },
+                {
+                  "id": "210",
+                  "metric": "visitation",
+                  "yi": -1.377479417,
+                  "vi": 0.019533041
+                }
+              ]
+            }
+          }
+        },
+        "female minus visitation": {
+          "study": {
+            "n": 8,
+            "negative": 4,
+            "positive": 4,
+            "ties": 0,
+            "mean_equal_unit": 0.18496571887782734,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 8,
+                "mu": 0.16057944853461817,
+                "ci95": [
+                  -0.4180418997322519,
+                  0.7392007968014882
+                ],
+                "se_mkh": 0.24469906704082783,
+                "p_two_sided_nominal": 0.5326447963638201,
+                "tau2_DL": 0.4353200623837473,
+                "I2_percent": 97.9960986636885,
+                "equal_paper_mean": 0.18496571887782734,
+                "positive_papers": 4,
+                "negative_papers": 4
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 8,
+                "mu": 0.12623654602241427,
+                "ci95": [
+                  -0.44557549055465395,
+                  0.6980485825994825
+                ],
+                "se_mkh": 0.2418194079638243,
+                "p_two_sided_nominal": 0.6177574748538504,
+                "tau2_DL": 0.38250052001067136,
+                "I2_percent": 94.61372449110516,
+                "equal_paper_mean": 0.18496571887782734,
+                "positive_papers": 4,
+                "negative_papers": 4
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 8,
+                "mu": 0.10065748847072023,
+                "ci95": [
+                  -0.47272332253529603,
+                  0.6740382994767364
+                ],
+                "se_mkh": 0.24248284293785505,
+                "p_two_sided_nominal": 0.6904878154870877,
+                "tau2_DL": 0.3513453395278177,
+                "I2_percent": 91.53515172142083,
+                "equal_paper_mean": 0.18496571887782734,
+                "positive_papers": 4,
+                "negative_papers": 4
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 6,
+            "negative": 3,
+            "positive": 3,
+            "ties": 0,
+            "mean_equal_unit": 0.22399721012529758,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 6,
+                "mu": 0.1968118185677422,
+                "ci95": [
+                  -0.5080255834173728,
+                  0.9016492205528572
+                ],
+                "se_mkh": 0.2741937222981433,
+                "p_two_sided_nominal": 0.5050189209332651,
+                "tau2_DL": 0.3654092586553173,
+                "I2_percent": 96.5954851680972,
+                "equal_paper_mean": 0.22399721012529758,
+                "positive_papers": 3,
+                "negative_papers": 3
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 6,
+                "mu": 0.149832862917837,
+                "ci95": [
+                  -0.5406771983675807,
+                  0.8403429242032547
+                ],
+                "se_mkh": 0.26862014339041296,
+                "p_two_sided_nominal": 0.6010399062780134,
+                "tau2_DL": 0.3467511174634302,
+                "I2_percent": 88.39507082946362,
+                "equal_paper_mean": 0.22399721012529758,
+                "positive_papers": 3,
+                "negative_papers": 3
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 6,
+                "mu": 0.11108713070127578,
+                "ci95": [
+                  -0.5874510488249899,
+                  0.8096253102275414
+                ],
+                "se_mkh": 0.27174321775807286,
+                "p_two_sided_nominal": 0.6996107578770405,
+                "tau2_DL": 0.31511836214468736,
+                "I2_percent": 80.8093013929767,
+                "equal_paper_mean": 0.22399721012529758,
+                "positive_papers": 3,
+                "negative_papers": 3
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {
+            "Heillingetal_2018": {
+              "y": 0.29570633066666663,
+              "v_ind": 0.2103057010277778,
+              "v_upper": 0.2623128351990469,
+              "species": [
+                "Corydalis_caseana"
+              ],
+              "rows": [
+                {
+                  "id": "97",
+                  "metric": "visitation",
+                  "yi": -0.470003629,
+                  "vi": 1.886566558
+                },
+                {
+                  "id": "98",
+                  "metric": "visitation",
+                  "yi": -0.30830136,
+                  "vi": 0.000445245
+                },
+                {
+                  "id": "99",
+                  "metric": "visitation",
+                  "yi": -0.147452731,
+                  "vi": 0.000397968
+                },
+                {
+                  "id": "100",
+                  "metric": "female",
+                  "yi": -0.116296047,
+                  "vi": 0.007186721
+                },
+                {
+                  "id": "101",
+                  "metric": "female",
+                  "yi": -0.047466537,
+                  "vi": 0.000230472
+                },
+                {
+                  "id": "102",
+                  "metric": "female",
+                  "yi": -0.013605652,
+                  "vi": 0.00152263
+                },
+                {
+                  "id": "103",
+                  "metric": "female",
+                  "yi": 0.125849932,
+                  "vi": 0.000556245
+                }
+              ]
+            },
+            "Irwin&Brody2000": {
+              "y": 0.455313606,
+              "v_ind": 0.00125994325,
+              "v_upper": 0.0035995859505843705,
+              "species": [
+                "Ipomopis_aggregata"
+              ],
+              "rows": [
+                {
+                  "id": "105",
+                  "metric": "visitation",
+                  "yi": 0.264692554,
+                  "vi": 0.000686362
+                },
+                {
+                  "id": "106",
+                  "metric": "female",
+                  "yi": 0.658311742,
+                  "vi": 0.000998219
+                },
+                {
+                  "id": "107",
+                  "metric": "female",
+                  "yi": 0.781700578,
+                  "vi": 0.001296106
+                }
+              ]
+            },
+            "Mackinetal_2021": {
+              "y": -0.6491984194,
+              "v_ind": 0.0027971756000000005,
+              "v_upper": 0.015804460873117144,
+              "species": [
+                "Digitalis_purpurea"
+              ],
+              "rows": [
+                {
+                  "id": "120",
+                  "metric": "visitation",
+                  "yi": -0.445074246,
+                  "vi": 0.009424732
+                },
+                {
+                  "id": "121",
+                  "metric": "visitation",
+                  "yi": -0.356674944,
+                  "vi": 0.007684751
+                },
+                {
+                  "id": "123",
+                  "metric": "visitation",
+                  "yi": 0.15415068,
+                  "vi": 0.005635924
+                },
+                {
+                  "id": "124",
+                  "metric": "visitation",
+                  "yi": 0.405465108,
+                  "vi": 0.018137509
+                },
+                {
+                  "id": "125",
+                  "metric": "visitation",
+                  "yi": 1.098612289,
+                  "vi": 0.021243099
+                },
+                {
+                  "id": "119",
+                  "metric": "female",
+                  "yi": -0.477902642,
+                  "vi": 0.000312135
+                }
+              ]
+            },
+            "Mallof_2001": {
+              "y": -0.2967307215,
+              "v_ind": 0.0128407715,
+              "v_upper": 0.019757182988571417,
+              "species": [
+                "Corydalis_caseana"
+              ],
+              "rows": [
+                {
+                  "id": "258",
+                  "metric": "visitation",
+                  "yi": 0.421213465,
+                  "vi": 0.000624825
+                },
+                {
+                  "id": "256",
+                  "metric": "female",
+                  "yi": 0.102362013,
+                  "vi": 0.048757349
+                },
+                {
+                  "id": "257",
+                  "metric": "female",
+                  "yi": 0.146603474,
+                  "vi": 0.000106437
+                }
+              ]
+            },
+            "Mayeretal_2014": {
+              "y": -0.15265277228571428,
+              "v_ind": 0.037636214714285715,
+              "v_upper": 0.21831045302049473,
+              "species": [
+                "Aconitum_napellus"
+              ],
+              "rows": [
+                {
+                  "id": "127",
+                  "metric": "visitation",
+                  "yi": -1.056052674,
+                  "vi": 0.165622416
+                },
+                {
+                  "id": "128",
+                  "metric": "visitation",
+                  "yi": -0.182321557,
+                  "vi": 0.045068889
+                },
+                {
+                  "id": "129",
+                  "metric": "visitation",
+                  "yi": -0.164874643,
+                  "vi": 0.026804956
+                },
+                {
+                  "id": "130",
+                  "metric": "visitation",
+                  "yi": -0.087011377,
+                  "vi": 0.046212839
+                },
+                {
+                  "id": "132",
+                  "metric": "visitation",
+                  "yi": 0.15415068,
+                  "vi": 0.689051437
+                },
+                {
+                  "id": "133",
+                  "metric": "visitation",
+                  "yi": 0.581921545,
+                  "vi": 0.194765238
+                },
+                {
+                  "id": "134",
+                  "metric": "visitation",
+                  "yi": 1.558907104,
+                  "vi": 0.634812497
+                },
+                {
+                  "id": "131",
+                  "metric": "female",
+                  "yi": -0.037692904,
+                  "vi": 0.000853801
+                }
+              ]
+            },
+            "Richmanetal_2018": {
+              "y": -0.182804234625,
+              "v_ind": 0.016348461281250004,
+              "v_upper": 0.11735579757652417,
+              "species": [
+                "Ipomopis_aggregata"
+              ],
+              "rows": [
+                {
+                  "id": "160",
+                  "metric": "visitation",
+                  "yi": -0.418710335,
+                  "vi": 0.088852078
+                },
+                {
+                  "id": "159",
+                  "metric": "visitation",
+                  "yi": -0.418710335,
+                  "vi": 0.109252079
+                },
+                {
+                  "id": "162",
+                  "metric": "visitation",
+                  "yi": -0.291434422,
+                  "vi": 0.012416439
+                },
+                {
+                  "id": "164",
+                  "metric": "visitation",
+                  "yi": -0.058268908,
+                  "vi": 0.009603987
+                },
+                {
+                  "id": "154",
+                  "metric": "female",
+                  "yi": -1.131695324,
+                  "vi": 0.058811416
+                },
+                {
+                  "id": "155",
+                  "metric": "female",
+                  "yi": -0.897941593,
+                  "vi": 0.011350883
+                },
+                {
+                  "id": "156",
+                  "metric": "female",
+                  "yi": -0.467340512,
+                  "vi": 0.020245134
+                },
+                {
+                  "id": "157",
+                  "metric": "female",
+                  "yi": -0.453892541,
+                  "vi": 0.037447664
+                },
+                {
+                  "id": "158",
+                  "metric": "female",
+                  "yi": -0.433635985,
+                  "vi": 0.010433359
+                },
+                {
+                  "id": "161",
+                  "metric": "female",
+                  "yi": -0.319519729,
+                  "vi": 0.005613405
+                },
+                {
+                  "id": "163",
+                  "metric": "female",
+                  "yi": -0.082531806,
+                  "vi": 0.005624078
+                },
+                {
+                  "id": "165",
+                  "metric": "female",
+                  "yi": -0.050124387,
+                  "vi": 0.016277251
+                }
+              ]
+            },
+            "Zhangetal_2010a": {
+              "y": 1.2057234796666665,
+              "v_ind": 0.05448197077777778,
+              "v_upper": 0.37005163728559526,
+              "species": [
+                "Glechoma_longituba"
+              ],
+              "rows": [
+                {
+                  "id": "209",
+                  "metric": "visitation",
+                  "yi": -1.430544919,
+                  "vi": 0.032547652
+                },
+                {
+                  "id": "210",
+                  "metric": "visitation",
+                  "yi": -1.377479417,
+                  "vi": 0.019533041
+                },
+                {
+                  "id": "213",
+                  "metric": "female",
+                  "yi": -0.831831604,
+                  "vi": 0.031992061
+                },
+                {
+                  "id": "214",
+                  "metric": "female",
+                  "yi": -0.36548101,
+                  "vi": 0.29484415
+                },
+                {
+                  "id": "215",
+                  "metric": "female",
+                  "yi": -0.135665865,
+                  "vi": 0.509696763
+                },
+                {
+                  "id": "216",
+                  "metric": "female",
+                  "yi": -0.080638347,
+                  "vi": 0.014987032
+                },
+                {
+                  "id": "217",
+                  "metric": "female",
+                  "yi": -0.026466573,
+                  "vi": 0.349490574
+                },
+                {
+                  "id": "218",
+                  "metric": "female",
+                  "yi": 0.250351269,
+                  "vi": 0.291614131
+                }
+              ]
+            },
+            "Zhangetal_2014": {
+              "y": 0.8043684824999999,
+              "v_ind": 0.070379017,
+              "v_upper": 0.1842924134929791,
+              "species": [
+                "Corydalis_ambigua"
+              ],
+              "rows": [
+                {
+                  "id": "220",
+                  "metric": "visitation",
+                  "yi": -2.150336376,
+                  "vi": 0.193495028
+                },
+                {
+                  "id": "223",
+                  "metric": "visitation",
+                  "yi": -0.084390785,
+                  "vi": 0.049659468
+                },
+                {
+                  "id": "221",
+                  "metric": "female",
+                  "yi": -0.312995098,
+                  "vi": 0.009590393
+                }
+              ]
+            }
+          }
+        },
+        "female minus nectar": {
+          "study": {
+            "n": 9,
+            "negative": 4,
+            "positive": 5,
+            "ties": 0,
+            "mean_equal_unit": 0.39503740556666667,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 9,
+                "mu": 0.3565815118907861,
+                "ci95": [
+                  -0.3986842791836191,
+                  1.1118473029651912
+                ],
+                "se_mkh": 0.32752143829418434,
+                "p_two_sided_nominal": 0.30798143992871185,
+                "tau2_DL": 0.599414807668039,
+                "I2_percent": 94.03538429449374,
+                "equal_paper_mean": 0.39503740556666667,
+                "positive_papers": 5,
+                "negative_papers": 4
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 9,
+                "mu": 0.3132736499765822,
+                "ci95": [
+                  -0.44124965702999636,
+                  1.0677969569831607
+                ],
+                "se_mkh": 0.32719945965741976,
+                "p_two_sided_nominal": 0.3663812125703666,
+                "tau2_DL": 0.49490712667723874,
+                "I2_percent": 88.52472240064719,
+                "equal_paper_mean": 0.39503740556666667,
+                "positive_papers": 5,
+                "negative_papers": 4
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 9,
+                "mu": 0.2723920307116588,
+                "ci95": [
+                  -0.47831995578855585,
+                  1.0231040172118735
+                ],
+                "se_mkh": 0.32554667836003215,
+                "p_two_sided_nominal": 0.42703418666401105,
+                "tau2_DL": 0.43705984539957043,
+                "I2_percent": 83.54656305854226,
+                "equal_paper_mean": 0.39503740556666667,
+                "positive_papers": 5,
+                "negative_papers": 4
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 9,
+            "negative": 4,
+            "positive": 5,
+            "ties": 0,
+            "mean_equal_unit": 0.39503740556666667,
+            "nominal_sign_p": 1,
+            "working_meta": {
+              "0.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 9,
+                "mu": 0.3565815118907861,
+                "ci95": [
+                  -0.3986842791836191,
+                  1.1118473029651912
+                ],
+                "se_mkh": 0.32752143829418434,
+                "p_two_sided_nominal": 0.30798143992871185,
+                "tau2_DL": 0.599414807668039,
+                "I2_percent": 94.03538429449374,
+                "equal_paper_mean": 0.39503740556666667,
+                "positive_papers": 5,
+                "negative_papers": 4
+              },
+              "0.5": {
+                "status": "EXPLORATORY_FIT",
+                "k": 9,
+                "mu": 0.3132736499765822,
+                "ci95": [
+                  -0.44124965702999636,
+                  1.0677969569831607
+                ],
+                "se_mkh": 0.32719945965741976,
+                "p_two_sided_nominal": 0.3663812125703666,
+                "tau2_DL": 0.49490712667723874,
+                "I2_percent": 88.52472240064719,
+                "equal_paper_mean": 0.39503740556666667,
+                "positive_papers": 5,
+                "negative_papers": 4
+              },
+              "1.0": {
+                "status": "EXPLORATORY_FIT",
+                "k": 9,
+                "mu": 0.2723920307116588,
+                "ci95": [
+                  -0.47831995578855585,
+                  1.0231040172118735
+                ],
+                "se_mkh": 0.32554667836003215,
+                "p_two_sided_nominal": 0.42703418666401105,
+                "tau2_DL": 0.43705984539957043,
+                "I2_percent": 83.54656305854226,
+                "equal_paper_mean": 0.39503740556666667,
+                "positive_papers": 5,
+                "negative_papers": 4
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {
+            "Arizmendieetal1996": {
+              "y": -0.9484326959999999,
+              "v_ind": 0.069017981,
+              "v_upper": 0.09261019245607152,
+              "species": [
+                "Salvia_mexicana"
+              ],
+              "rows": [
+                {
+                  "id": "6",
+                  "metric": "nectar",
+                  "yi": -0.073218552,
+                  "vi": 0.002078722
+                },
+                {
+                  "id": "5",
+                  "metric": "female",
+                  "yi": -1.021651248,
+                  "vi": 0.066939259
+                }
+              ]
+            },
+            "Castroetal_2008": {
+              "y": -0.39434002500000004,
+              "v_ind": 0.024990377499999997,
+              "v_upper": 0.0430170050458451,
+              "species": [
+                "Polygala_vayredae"
+              ],
+              "rows": [
+                {
+                  "id": "35",
+                  "metric": "nectar",
+                  "yi": 0.018349139,
+                  "vi": 0.006213498
+                },
+                {
+                  "id": "36",
+                  "metric": "nectar",
+                  "yi": 0.678332095,
+                  "vi": 0.0927609
+                },
+                {
+                  "id": "34",
+                  "metric": "female",
+                  "yi": -0.045999408,
+                  "vi": 0.000246778
+                }
+              ]
+            },
+            "Dedej&Delaplane_2005": {
+              "y": 0.9191487280999998,
+              "v_ind": 0.024480160500000004,
+              "v_upper": 0.11064790934418137,
+              "species": [
+                "Vaccinium_ashei"
+              ],
+              "rows": [
+                {
+                  "id": "57",
+                  "metric": "nectar",
+                  "yi": -1.966112856,
+                  "vi": 0.22367347
+                },
+                {
+                  "id": "58",
+                  "metric": "nectar",
+                  "yi": -1.84582669,
+                  "vi": 0.113881194
+                },
+                {
+                  "id": "60",
+                  "metric": "nectar",
+                  "yi": -0.581921545,
+                  "vi": 0.03270663
+                },
+                {
+                  "id": "63",
+                  "metric": "nectar",
+                  "yi": -0.125163143,
+                  "vi": 0.003884266
+                },
+                {
+                  "id": "59",
+                  "metric": "female",
+                  "yi": -0.591017685,
+                  "vi": 0.009503678
+                },
+                {
+                  "id": "61",
+                  "metric": "female",
+                  "yi": -0.472359343,
+                  "vi": 0.00782119
+                },
+                {
+                  "id": "62",
+                  "metric": "female",
+                  "yi": -0.287682072,
+                  "vi": 0.002087674
+                },
+                {
+                  "id": "64",
+                  "metric": "female",
+                  "yi": 0.007220248,
+                  "vi": 0.000938404
+                },
+                {
+                  "id": "65",
+                  "metric": "female",
+                  "yi": 0.2908022,
+                  "vi": 0.007050629
+                }
+              ]
+            },
+            "Lasso&Naranjo_2003": {
+              "y": -0.32117601500000004,
+              "v_ind": 0.003125327,
+              "v_upper": 0.006077842755204027,
+              "species": [
+                "Hamelia_patens"
+              ],
+              "rows": [
+                {
+                  "id": "115",
+                  "metric": "nectar",
+                  "yi": 0.088756361,
+                  "vi": 0.002075089
+                },
+                {
+                  "id": "114",
+                  "metric": "female",
+                  "yi": -0.232419654,
+                  "vi": 0.001050238
+                }
+              ]
+            },
+            "Mallof_2001": {
+              "y": 1.5767350725,
+              "v_ind": 0.08987436850000001,
+              "v_upper": 0.21053271011999752,
+              "species": [
+                "Corydalis_caseana"
+              ],
+              "rows": [
+                {
+                  "id": "126",
+                  "metric": "nectar",
+                  "yi": -1.452252329,
+                  "vi": 0.022403771
+                },
+                {
+                  "id": "255",
+                  "metric": "nectar",
+                  "yi": -1.452252329,
+                  "vi": 0.288229917
+                },
+                {
+                  "id": "256",
+                  "metric": "female",
+                  "yi": 0.102362013,
+                  "vi": 0.048757349
+                },
+                {
+                  "id": "257",
+                  "metric": "female",
+                  "yi": 0.146603474,
+                  "vi": 0.000106437
+                }
+              ]
+            },
+            "Morris_1996": {
+              "y": 1.7484394666666665,
+              "v_ind": 2.3369491773333335,
+              "v_upper": 2.8255863511404384,
+              "species": [
+                "Mertensia_paniculata"
+              ],
+              "rows": [
+                {
+                  "id": "142",
+                  "metric": "nectar",
+                  "yi": -1.682386912,
+                  "vi": 2.327438201
+                },
+                {
+                  "id": "143",
+                  "metric": "female",
+                  "yi": -0.003703708,
+                  "vi": 0.005772967
+                },
+                {
+                  "id": "144",
+                  "metric": "female",
+                  "yi": 0.075908963,
+                  "vi": 0.056790921
+                },
+                {
+                  "id": "145",
+                  "metric": "female",
+                  "yi": 0.125952409,
+                  "vi": 0.023034899
+                }
+              ]
+            },
+            "Richardson_2004": {
+              "y": -1.037981318,
+              "v_ind": 1.6898116920000001,
+              "v_upper": 3.199545772841488,
+              "species": [
+                "Chilopsis_linearis"
+              ],
+              "rows": [
+                {
+                  "id": "151",
+                  "metric": "nectar",
+                  "yi": -0.99852883,
+                  "vi": 0.779015208
+                },
+                {
+                  "id": "152",
+                  "metric": "nectar",
+                  "yi": 0.626940602,
+                  "vi": 0.069504916
+                },
+                {
+                  "id": "150",
+                  "metric": "female",
+                  "yi": -1.223775432,
+                  "vi": 1.477681661
+                }
+              ]
+            },
+            "Tameles&Pan_2022": {
+              "y": 1.1306893596666667,
+              "v_ind": 0.05783424633333333,
+              "v_upper": 0.16542854326310136,
+              "species": [
+                "Impatiens_capensis"
+              ],
+              "rows": [
+                {
+                  "id": "181",
+                  "metric": "nectar",
+                  "yi": -1.616082455,
+                  "vi": 0.044385773
+                },
+                {
+                  "id": "182",
+                  "metric": "nectar",
+                  "yi": -1.469291281,
+                  "vi": 0.040819667
+                },
+                {
+                  "id": "183",
+                  "metric": "nectar",
+                  "yi": -0.394291808,
+                  "vi": 0.02888696
+                },
+                {
+                  "id": "184",
+                  "metric": "female",
+                  "yi": -0.029199155,
+                  "vi": 0.045157313
+                }
+              ]
+            },
+            "Zhangetal_2010a": {
+              "y": 0.8822540771666667,
+              "v_ind": 0.3304588232777778,
+              "v_upper": 1.4598902056177783,
+              "species": [
+                "Glechoma_longituba"
+              ],
+              "rows": [
+                {
+                  "id": "211",
+                  "metric": "nectar",
+                  "yi": -1.139434283,
+                  "vi": 0.549350533
+                },
+                {
+                  "id": "212",
+                  "metric": "nectar",
+                  "yi": -1.021651248,
+                  "vi": 0.60663757
+                },
+                {
+                  "id": "213",
+                  "metric": "female",
+                  "yi": -0.831831604,
+                  "vi": 0.031992061
+                },
+                {
+                  "id": "214",
+                  "metric": "female",
+                  "yi": -0.36548101,
+                  "vi": 0.29484415
+                },
+                {
+                  "id": "215",
+                  "metric": "female",
+                  "yi": -0.135665865,
+                  "vi": 0.509696763
+                },
+                {
+                  "id": "216",
+                  "metric": "female",
+                  "yi": -0.080638347,
+                  "vi": 0.014987032
+                },
+                {
+                  "id": "217",
+                  "metric": "female",
+                  "yi": -0.026466573,
+                  "vi": 0.349490574
+                },
+                {
+                  "id": "218",
+                  "metric": "female",
+                  "yi": 0.250351269,
+                  "vi": 0.291614131
+                }
+              ]
+            }
+          }
+        }
+      }
+    },
+    "author_year_screened": {
+      "n_rows": 36,
+      "n_study_labels": 11,
+      "n_taxon_labels": 11,
+      "pairs": {
+        "visitation minus nectar": {
+          "study": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {}
+        },
+        "female minus visitation": {
+          "study": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {}
+        },
+        "female minus nectar": {
+          "study": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {}
+        }
+      }
+    },
+    "taxon_and_author_year_screened": {
+      "n_rows": 13,
+      "n_study_labels": 3,
+      "n_taxon_labels": 3,
+      "pairs": {
+        "visitation minus nectar": {
+          "study": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {}
+        },
+        "female minus visitation": {
+          "study": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {}
+        },
+        "female minus nectar": {
+          "study": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "species_components": {
+            "n": 0,
+            "negative": 0,
+            "positive": 0,
+            "ties": 0,
+            "mean_equal_unit": null,
+            "nominal_sign_p": null,
+            "working_meta": {
+              "0.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "0.5": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              },
+              "1.0": {
+                "k": 0,
+                "status": "INSUFFICIENT_STUDIES",
+                "equal_paper_mean": null
+              }
+            },
+            "holm_sign_p_three": 1
+          },
+          "study_effects": {}
+        }
+      }
+    }
+  },
+  "scope": "All original Leal robber effects, broad female outcomes (not synonymous with fruit set or seed set), same paper/taxon only, no matched intervention or visitor guild certification. Known source-anomaly samples excluded only in named sensitivities. Candidate independence screen excludes shared author within ±1 year and additionally shared taxa/known aliases; false nonmatches remain possible. Do not add these candidates to Zhong or claim independent confirmation until primary article identities and measures verified. Paper and shared-species component summaries, no phylogeny; exploratory sign and working random effects, no causal mediation."
+}
