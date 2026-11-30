@@ -1,0 +1,32 @@
+name: Independent larceny archive extension and morph missingness
+on:
+  push:
+    branches: [analysis/stage-extension-1130]
+    paths:
+      - scripts/audit_larceny_independent_extension.py
+      - scripts/audit_tirpitzia_seed_missingness.py
+      - tests/test_larceny_independent_extension.py
+      - .github/workflows/larceny-independent-extension.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  extension:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install scipy==1.14.1 pytest
+      - run: python -m pytest -q tests/test_larceny_independent_extension.py
+      - run: python -m scripts.audit_tirpitzia_seed_missingness --out artifacts/morph_missingness/RESULT.json
+      - run: python -m scripts.audit_larceny_independent_extension --out artifacts/independent_extension
+      - uses: actions/upload-artifact@v4
+        with:
+          name: larceny-independent-extension
+          path: |
+            artifacts/morph_missingness/RESULT.json
+            artifacts/independent_extension/RESULT.json
+          if-no-files-found: error

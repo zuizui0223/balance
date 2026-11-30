@@ -1,0 +1,92 @@
+{
+  "provenance": {
+    "run": 46444634154,
+    "job": 141938618943,
+    "head": "51d8bce854f0a03fa9f3910428125233d54ed4e1",
+    "artifact_id": 15389663940,
+    "artifact_digest": "sha256:c46550c6b0ed594a5a46eafd7c4916a110d9fbc0442ce4ff46e07c1d87720707"
+  },
+  "scope": "Hypothetical 50 assigned flowers/arm per original Methods, one observed percentage per recovered flower, all missing control percentages in [0,100]. No actual missing values imputed. Seed set fraction is conditional on observed material; hypothetical percentages for destroyed flowers need not be biologically defined. No plant IDs or paired covariance; fixed observed germination effects, not sampling confidence intervals. Common missing mean is an additional assumption.",
+  "results": {
+    "L": {
+      "n_control": 23,
+      "allocated_per_arm_from_methods": 50,
+      "control_seed_mean_bounds": [
+        36.849999999999994,
+        90.85
+      ],
+      "arms": {
+        "H": {
+          "observed_stage_delta": -0.5181789986974592,
+          "treatment_seed_mean": 33.5,
+          "germination_lnRR": -0.353659970605862,
+          "stage_delta_bounds": [
+            -0.6440043854052973,
+            0.25834979080153736
+          ],
+          "missing_control_mean_at_zero": 20.116800261960105
+        },
+        "N": {
+          "observed_stage_delta": -0.3572186291086153,
+          "treatment_seed_mean": 40,
+          "germination_lnRR": -0.3372863249117903,
+          "stage_delta_bounds": [
+            -0.48304401581645356,
+            0.41931016039038116
+          ],
+          "missing_control_mean_at_zero": 35.54742130744781
+        }
+      }
+    },
+    "S": {
+      "n_control": 29,
+      "allocated_per_arm_from_methods": 50,
+      "control_seed_mean_bounds": [
+        35.5,
+        77.5
+      ],
+      "arms": {
+        "H": {
+          "observed_stage_delta": 0.21596892352234798,
+          "treatment_seed_mean": 42.9,
+          "germination_lnRR": -0.5713569695114188,
+          "stage_delta_bounds": [
+            -0.02004914091391119,
+            0.7606960989640199
+          ],
+          "missing_control_mean_at_zero": 96.33729586654917
+        },
+        "N": {
+          "observed_stage_delta": 0.31638381162467794,
+          "treatment_seed_mean": 47.25,
+          "germination_lnRR": -0.5751910296079683,
+          "stage_delta_bounds": [
+            0.08036574718841866,
+            0.86111098706635
+          ],
+          "missing_control_mean_at_zero": 115.44157041378938
+        }
+      }
+    },
+    "L_minus_S_H": {
+      "independent_missing_control_means_bounds": [
+        -1.4047004843693172,
+        0.27839893171544855
+      ],
+      "common_missing_control_mean_bounds": [
+        -0.6239552444913861,
+        -0.5023463081624826
+      ]
+    },
+    "L_minus_S_N": {
+      "independent_missing_control_means_bounds": [
+        -1.3441550028828035,
+        0.3389444132019625
+      ],
+      "common_missing_control_mean_bounds": [
+        -0.5634097630048722,
+        -0.44180082667596887
+      ]
+    }
+  }
+}
