@@ -1,0 +1,45 @@
+name: Primula route and population evidence
+on:
+  push:
+    branches: [analysis/primula-route-population-1201]
+    paths:
+      - scripts/analyze_primula_route_population.py
+      - scripts/recover_primula_2018_supplement.py
+      - data/primula_route_population/**
+      - tests/test_primula_route_population.py
+      - .github/workflows/primula-route-population.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install pytest
+      - run: python -m pytest -q tests/test_primula_route_population.py
+      - run: python -m scripts.analyze_primula_route_population --out artifacts/primula_population/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: primula-population
+          path: artifacts/primula_population/RESULT.json
+          if-no-files-found: error
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5 xlrd==2.0.1
+      - run: python -m scripts.recover_primula_2018_supplement --out artifacts/primula_source
+      - uses: actions/upload-artifact@v4
+        with:
+          name: primula-source
+          path: artifacts/primula_source/
+          if-no-files-found: error

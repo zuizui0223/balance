@@ -1,0 +1,36 @@
+{
+  "doi": "10.1038/srep07721",
+  "pmcid": "PMC4289899",
+  "source": "https://www.nature.com/articles/srep07721",
+  "scope": "Coarse approximate Figure 3 graphical readings from published PDF visual description, not raw records or independently calibrated digitization. Error ranges below are hypothetical reading sensitivity, not sampling CI. Do not combine with exact table evidence; illustrative additive single-visit mixture only.",
+  "rows": [
+    {
+      "route": "syrphid",
+      "fruit_L": 0.91,
+      "fruit_S": 0.36,
+      "seed_L": 45,
+      "seed_S": 28
+    },
+    {
+      "route": "robber_B_richardsi",
+      "fruit_L": 0,
+      "fruit_S": 0.68,
+      "seed_L": 0,
+      "seed_S": 27
+    },
+    {
+      "route": "legitimate_B_richardsi",
+      "fruit_L": 0.85,
+      "fruit_S": 0.76,
+      "seed_L": 42,
+      "seed_S": 41
+    },
+    {
+      "route": "B_securus",
+      "fruit_L": 0.88,
+      "fruit_S": 0.82,
+      "seed_L": 40,
+      "seed_S": 42
+    }
+  ]
+}
