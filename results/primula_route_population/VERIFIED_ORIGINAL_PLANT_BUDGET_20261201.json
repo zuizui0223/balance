@@ -1,0 +1,2986 @@
+{
+  "provenance": {
+    "run": 46542028428,
+    "job": 142282916701,
+    "head": "3bef40aa50a2fa037121639d8672a9b9e570c415",
+    "artifact_id": 15437261769,
+    "artifact_digest": "sha256:9bd36b6079a15e1c3aa6f074f6c8fa36b9ceab7b4d7a7d0e57e9f0267b60a359"
+  },
+  "sha256": "5381b8490dc38e9467be2cd5ce8590e9b541cbe7c9c2ab4b6c3ea829cd044988",
+  "n_rows": 1485,
+  "audit": [
+    {
+      "site": "BGTC1",
+      "morph": "L",
+      "treatment": "C",
+      "n": 100,
+      "published_n": 100,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 18.73,
+          "reported": 18.7,
+          "difference": 0.030000000000001137
+        },
+        "fruits": {
+          "raw": 7.06,
+          "reported": 7.1,
+          "difference": -0.040000000000000036
+        },
+        "seeds_per_fruit": {
+          "raw": 75.76827772227772,
+          "reported": 75.8,
+          "difference": -0.03172227772228098
+        },
+        "seeds": {
+          "raw": 569.07,
+          "reported": 569.1,
+          "difference": -0.029999999999972715
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "BGTC1",
+      "morph": "L",
+      "treatment": "HP",
+      "n": 97,
+      "published_n": 97,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 19.329896907216494,
+          "reported": 19.3,
+          "difference": 0.029896907216492963
+        },
+        "fruits": {
+          "raw": 15.360824742268042,
+          "reported": 15.4,
+          "difference": -0.039175257731958624
+        },
+        "seeds_per_fruit": {
+          "raw": 107.21098294929705,
+          "reported": 107.2,
+          "difference": 0.010982949297044797
+        },
+        "seeds": {
+          "raw": 1701.2164948453608,
+          "reported": 1701.2,
+          "difference": 0.01649484536073942
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "BGTC1",
+      "morph": "S",
+      "treatment": "C",
+      "n": 100,
+      "published_n": 100,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 18.53,
+          "reported": 18.5,
+          "difference": 0.030000000000001137
+        },
+        "fruits": {
+          "raw": 7.39,
+          "reported": 7.4,
+          "difference": -0.010000000000000675
+        },
+        "seeds_per_fruit": {
+          "raw": 65.14322006576154,
+          "reported": 65.1,
+          "difference": 0.043220065761545357
+        },
+        "seeds": {
+          "raw": 539.86,
+          "reported": 539.9,
+          "difference": -0.03999999999996362
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "BGTC1",
+      "morph": "S",
+      "treatment": "HP",
+      "n": 97,
+      "published_n": 97,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 20.536082474226806,
+          "reported": 20.5,
+          "difference": 0.03608247422680577
+        },
+        "fruits": {
+          "raw": 15.793814432989691,
+          "reported": 15.8,
+          "difference": -0.006185567010309256
+        },
+        "seeds_per_fruit": {
+          "raw": 112.63794732382708,
+          "reported": 112.6,
+          "difference": 0.037947323827083324
+        },
+        "seeds": {
+          "raw": 1793.3298969072166,
+          "reported": 1793.3,
+          "difference": 0.029896907216652835
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "BGTC2",
+      "morph": "L",
+      "treatment": "C",
+      "n": 98,
+      "published_n": 98,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 8.540816326530612,
+          "reported": 8.5,
+          "difference": 0.040816326530611846
+        },
+        "fruits": {
+          "raw": 3.520408163265306,
+          "reported": 3.5,
+          "difference": 0.020408163265305923
+        },
+        "seeds_per_fruit": {
+          "raw": 52.62120991253645,
+          "reported": 52.6,
+          "difference": 0.021209912536448883
+        },
+        "seeds": {
+          "raw": 192.48979591836735,
+          "reported": 192.5,
+          "difference": -0.010204081632650741
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "BGTC2",
+      "morph": "L",
+      "treatment": "HP",
+      "n": 90,
+      "published_n": 90,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 9.655555555555555,
+          "reported": 9.7,
+          "difference": -0.04444444444444429
+        },
+        "fruits": {
+          "raw": 6.911111111111111,
+          "reported": 6.9,
+          "difference": 0.011111111111111072
+        },
+        "seeds_per_fruit": {
+          "raw": 72.12942810276144,
+          "reported": 72.1,
+          "difference": 0.029428102761443142
+        },
+        "seeds": {
+          "raw": 512.6444444444444,
+          "reported": 512.6,
+          "difference": 0.04444444444436613
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "BGTC2",
+      "morph": "S",
+      "treatment": "C",
+      "n": 91,
+      "published_n": 91,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 9.197802197802197,
+          "reported": 9.2,
+          "difference": -0.00219780219780219
+        },
+        "fruits": {
+          "raw": 2.659340659340659,
+          "reported": 2.7,
+          "difference": -0.04065934065934096
+        },
+        "seeds_per_fruit": {
+          "raw": 42.20041862899006,
+          "reported": 42.2,
+          "difference": 0.0004186289900545148
+        },
+        "seeds": {
+          "raw": 121.12087912087912,
+          "reported": 121.1,
+          "difference": 0.020879120879129687
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "BGTC2",
+      "morph": "S",
+      "treatment": "HP",
+      "n": 91,
+      "published_n": 91,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 8.373626373626374,
+          "reported": 8.4,
+          "difference": -0.02637362637362628
+        },
+        "fruits": {
+          "raw": 5.65934065934066,
+          "reported": 5.7,
+          "difference": -0.040659340659340515
+        },
+        "seeds_per_fruit": {
+          "raw": 63.34239045447836,
+          "reported": 63.3,
+          "difference": 0.042390454478365314
+        },
+        "seeds": {
+          "raw": 367.25274725274727,
+          "reported": 367.3,
+          "difference": -0.047252747252741756
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "PNP1",
+      "morph": "L",
+      "treatment": "C",
+      "n": 88,
+      "published_n": 88,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 14.75,
+          "reported": 14.8,
+          "difference": -0.05000000000000071
+        },
+        "fruits": {
+          "raw": 9.340909090909092,
+          "reported": 9.3,
+          "difference": 0.040909090909091006
+        },
+        "seeds_per_fruit": {
+          "raw": 94.83354296026863,
+          "reported": 94.8,
+          "difference": 0.03354296026863324
+        },
+        "seeds": {
+          "raw": 905.875,
+          "reported": 905.9,
+          "difference": -0.024999999999977263
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "PNP1",
+      "morph": "L",
+      "treatment": "HP",
+      "n": 93,
+      "published_n": 93,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 15.301075268817204,
+          "reported": 15.3,
+          "difference": 0.0010752688172033231
+        },
+        "fruits": {
+          "raw": 11.666666666666666,
+          "reported": 11.7,
+          "difference": -0.033333333333333215
+        },
+        "seeds_per_fruit": {
+          "raw": 110.80893225172987,
+          "reported": 110.8,
+          "difference": 0.008932251729873997
+        },
+        "seeds": {
+          "raw": 1320.215053763441,
+          "reported": 1320.2,
+          "difference": 0.015053763440846524
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "PNP1",
+      "morph": "S",
+      "treatment": "C",
+      "n": 96,
+      "published_n": 96,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 15.3125,
+          "reported": 15.3,
+          "difference": 0.01249999999999929
+        },
+        "fruits": {
+          "raw": 9.1875,
+          "reported": 9.2,
+          "difference": -0.01249999999999929
+        },
+        "seeds_per_fruit": {
+          "raw": 84.95090529743021,
+          "reported": 85,
+          "difference": -0.049094702569789206
+        },
+        "seeds": {
+          "raw": 820.96875,
+          "reported": 821,
+          "difference": -0.03125
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "PNP1",
+      "morph": "S",
+      "treatment": "HP",
+      "n": 94,
+      "published_n": 94,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 14.670212765957446,
+          "reported": 14.7,
+          "difference": -0.029787234042553123
+        },
+        "fruits": {
+          "raw": 10.595744680851064,
+          "reported": 10.6,
+          "difference": -0.004255319148935399
+        },
+        "seeds_per_fruit": {
+          "raw": 110.14863803872136,
+          "reported": 110.1,
+          "difference": 0.048638038721364296
+        },
+        "seeds": {
+          "raw": 1198.595744680851,
+          "reported": 1198.6,
+          "difference": -0.004255319148796843
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "PNP2",
+      "morph": "L",
+      "treatment": "C",
+      "n": 78,
+      "published_n": 78,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 13.897435897435898,
+          "reported": 13.9,
+          "difference": -0.002564102564102555
+        },
+        "fruits": {
+          "raw": 8.205128205128204,
+          "reported": 8.2,
+          "difference": 0.00512820512820511
+        },
+        "seeds_per_fruit": {
+          "raw": 101.20337646683801,
+          "reported": 101.2,
+          "difference": 0.003376466838005854
+        },
+        "seeds": {
+          "raw": 857.6410256410256,
+          "reported": 857.6,
+          "difference": 0.04102564102561246
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "PNP2",
+      "morph": "L",
+      "treatment": "HP",
+      "n": 95,
+      "published_n": 95,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 13.715789473684211,
+          "reported": 13.7,
+          "difference": 0.015789473684211686
+        },
+        "fruits": {
+          "raw": 10.326315789473684,
+          "reported": 10.3,
+          "difference": 0.026315789473683182
+        },
+        "seeds_per_fruit": {
+          "raw": 115.13389488166496,
+          "reported": 115.1,
+          "difference": 0.03389488166496335
+        },
+        "seeds": {
+          "raw": 1226.842105263158,
+          "reported": 1226.8,
+          "difference": 0.042105263157964146
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "PNP2",
+      "morph": "S",
+      "treatment": "C",
+      "n": 88,
+      "published_n": 88,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 15.409090909090908,
+          "reported": 15.4,
+          "difference": 0.009090909090907928
+        },
+        "fruits": {
+          "raw": 8.909090909090908,
+          "reported": 8.9,
+          "difference": 0.009090909090907928
+        },
+        "seeds_per_fruit": {
+          "raw": 99.63699837372965,
+          "reported": 99.6,
+          "difference": 0.036998373729659306
+        },
+        "seeds": {
+          "raw": 918.0227272727273,
+          "reported": 918,
+          "difference": 0.022727272727252057
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    },
+    {
+      "site": "PNP2",
+      "morph": "S",
+      "treatment": "HP",
+      "n": 89,
+      "published_n": 89,
+      "missing": {
+        "onset": 0,
+        "height": 0,
+        "flowers": 0,
+        "length": 0,
+        "width": 0,
+        "fruits": 0,
+        "seeds_per_fruit": 0,
+        "seeds": 0
+      },
+      "means": {
+        "flowers": {
+          "raw": 14.134831460674157,
+          "reported": 14.1,
+          "difference": 0.0348314606741571
+        },
+        "fruits": {
+          "raw": 11.089887640449438,
+          "reported": 11.1,
+          "difference": -0.010112359550561223
+        },
+        "seeds_per_fruit": {
+          "raw": 106.84235293382073,
+          "reported": 106.8,
+          "difference": 0.04235293382073735
+        },
+        "seeds": {
+          "raw": 1241.7078651685392,
+          "reported": 1241.7,
+          "difference": 0.007865168539183287
+        }
+      },
+      "fruit_gt_flower": 0,
+      "zero_fruits": 0,
+      "zero_seeds": 0,
+      "product_mismatch": 0
+    }
+  ],
+  "plant_budget": {
+    "BGTC1/L": {
+      "n": [
+        100,
+        97
+      ],
+      "effects": {
+        "display": {
+          "lnRR": -0.031526443445131225,
+          "percentile95": [
+            -0.13105517289472177,
+            0.06862224060760208
+          ]
+        },
+        "fruit_per_flower": {
+          "lnRR": -0.7458489254858403,
+          "percentile95": [
+            -0.8235386444812731,
+            -0.6708477624169075
+          ]
+        },
+        "seeds_per_fruit_weighted": {
+          "lnRR": -0.31772004100073215,
+          "percentile95": [
+            -0.3849563896504221,
+            -0.25329959580801903
+          ]
+        },
+        "total_seed": {
+          "lnRR": -1.0950954099317043,
+          "percentile95": [
+            -1.270467350814759,
+            -0.9228764970228073
+          ]
+        }
+      },
+      "conversion_minus_fill": {
+        "estimate": -0.4281288844851081,
+        "percentile95": [
+          -0.5058382214828664,
+          -0.3519805354884216
+        ]
+      },
+      "covariance_order": [
+        "display",
+        "fruit_per_flower",
+        "seeds_per_fruit_weighted",
+        "total_seed"
+      ],
+      "covariance": [
+        [
+          0.0025956154570995604,
+          0.00015890910109212373,
+          0.0005939136624853324,
+          0.0033484382206770157
+        ],
+        [
+          0.00015890910109212373,
+          0.001515094947287591,
+          0.000542990224136869,
+          0.002216994272516584
+        ],
+        [
+          0.0005939136624853324,
+          0.000542990224136869,
+          0.0011422551351566175,
+          0.002279159021778818
+        ],
+        [
+          0.0033484382206770157,
+          0.002216994272516584,
+          0.002279159021778818,
+          0.007844591514972419
+        ]
+      ]
+    },
+    "BGTC1/S": {
+      "n": [
+        100,
+        97
+      ],
+      "effects": {
+        "display": {
+          "lnRR": -0.1027924193438925,
+          "percentile95": [
+            -0.18437632189256078,
+            -0.020359582415718055
+          ]
+        },
+        "fruit_per_flower": {
+          "lnRR": -0.6566982174931512,
+          "percentile95": [
+            -0.7560721370400049,
+            -0.5625234237748672
+          ]
+        },
+        "seeds_per_fruit_weighted": {
+          "lnRR": -0.44102896474052944,
+          "percentile95": [
+            -0.5115076806175366,
+            -0.37618740680176965
+          ]
+        },
+        "total_seed": {
+          "lnRR": -1.2005196015775743,
+          "percentile95": [
+            -1.3845015027182828,
+            -1.0207070649527175
+          ]
+        }
+      },
+      "conversion_minus_fill": {
+        "estimate": -0.21566925275262172,
+        "percentile95": [
+          -0.29445598155129077,
+          -0.13811128438032427
+        ]
+      },
+      "covariance_order": [
+        "display",
+        "fruit_per_flower",
+        "seeds_per_fruit_weighted",
+        "total_seed"
+      ],
+      "covariance": [
+        [
+          0.0017546813204246147,
+          0.0002039152675578964,
+          0.00033612689987138765,
+          0.002294723487853898
+        ],
+        [
+          0.0002039152675578964,
+          0.0024737567342569045,
+          0.001027816950763574,
+          0.0037054889525783737
+        ],
+        [
+          0.00033612689987138765,
+          0.001027816950763574,
+          0.001210036102087207,
+          0.0025739799527221678
+        ],
+        [
+          0.002294723487853898,
+          0.0037054889525783737,
+          0.0025739799527221678,
+          0.008574192393154441
+        ]
+      ]
+    },
+    "BGTC2/L": {
+      "n": [
+        98,
+        90
+      ],
+      "effects": {
+        "display": {
+          "lnRR": -0.12267686311622317,
+          "percentile95": [
+            -0.22565998233600482,
+            -0.019711061549654043
+          ]
+        },
+        "fruit_per_flower": {
+          "lnRR": -0.551876620931903,
+          "percentile95": [
+            -0.6556891411407563,
+            -0.44594921756238454
+          ]
+        },
+        "seeds_per_fruit_weighted": {
+          "lnRR": -0.30498588596605813,
+          "percentile95": [
+            -0.39051622707627653,
+            -0.22159950563702227
+          ]
+        },
+        "total_seed": {
+          "lnRR": -0.9795393700141846,
+          "percentile95": [
+            -1.1648240020853977,
+            -0.7979025934752295
+          ]
+        }
+      },
+      "conversion_minus_fill": {
+        "estimate": -0.2468907349658449,
+        "percentile95": [
+          -0.3697156357471476,
+          -0.12474485419439722
+        ]
+      },
+      "covariance_order": [
+        "display",
+        "fruit_per_flower",
+        "seeds_per_fruit_weighted",
+        "total_seed"
+      ],
+      "covariance": [
+        [
+          0.0027743151703526034,
+          -0.00017168029916148344,
+          0.0003606087513037174,
+          0.0029632436224948377
+        ],
+        [
+          -0.00017168029916148344,
+          0.0028583735196330714,
+          0.0003997601880449423,
+          0.0030864534085165312
+        ],
+        [
+          0.0003606087513037174,
+          0.0003997601880449423,
+          0.0018709649916250559,
+          0.0026313339309737152
+        ],
+        [
+          0.0029632436224948377,
+          0.0030864534085165312,
+          0.0026313339309737152,
+          0.008681030961985085
+        ]
+      ]
+    },
+    "BGTC2/S": {
+      "n": [
+        91,
+        91
+      ],
+      "effects": {
+        "display": {
+          "lnRR": 0.0938775148028288,
+          "percentile95": [
+            -0.012790370005420791,
+            0.20028081445301016
+          ]
+        },
+        "fruit_per_flower": {
+          "lnRR": -0.8491066893098786,
+          "percentile95": [
+            -0.9694688470711662,
+            -0.7317568338110776
+          ]
+        },
+        "seeds_per_fruit_weighted": {
+          "lnRR": -0.354032073199154,
+          "percentile95": [
+            -0.4649402679295131,
+            -0.24280120095997507
+          ]
+        },
+        "total_seed": {
+          "lnRR": -1.109261247706204,
+          "percentile95": [
+            -1.3344499356473027,
+            -0.8867724738099622
+          ]
+        }
+      },
+      "conversion_minus_fill": {
+        "estimate": -0.4950746161107247,
+        "percentile95": [
+          -0.643516578533001,
+          -0.3476925603008602
+        ]
+      },
+      "covariance_order": [
+        "display",
+        "fruit_per_flower",
+        "seeds_per_fruit_weighted",
+        "total_seed"
+      ],
+      "covariance": [
+        [
+          0.0029445709920205413,
+          -0.00006631609195307843,
+          0.001031091950857334,
+          0.003909346850924799
+        ],
+        [
+          -0.00006631609195307843,
+          0.003657905343865121,
+          0.0006042246043379357,
+          0.004195813856249978
+        ],
+        [
+          0.001031091950857334,
+          0.0006042246043379357,
+          0.003254007958740903,
+          0.004889324513936174
+        ],
+        [
+          0.003909346850924799,
+          0.004195813856249978,
+          0.004889324513936174,
+          0.012994485221110946
+        ]
+      ]
+    },
+    "PNP1/L": {
+      "n": [
+        88,
+        93
+      ],
+      "effects": {
+        "display": {
+          "lnRR": -0.03668002215076749,
+          "percentile95": [
+            -0.13267690625188233,
+            0.05734294846585869
+          ]
+        },
+        "fruit_per_flower": {
+          "lnRR": -0.1856521700925628,
+          "percentile95": [
+            -0.2840902360937436,
+            -0.08058634429979557
+          ]
+        },
+        "seeds_per_fruit_weighted": {
+          "lnRR": -0.15431640215545528,
+          "percentile95": [
+            -0.20202892428187885,
+            -0.10768807010507116
+          ]
+        },
+        "total_seed": {
+          "lnRR": -0.3766485943987856,
+          "percentile95": [
+            -0.5312137005521412,
+            -0.22423328773105317
+          ]
+        }
+      },
+      "conversion_minus_fill": {
+        "estimate": -0.03133576793710752,
+        "percentile95": [
+          -0.1336049530768373,
+          0.07545373774394706
+        ]
+      },
+      "covariance_order": [
+        "display",
+        "fruit_per_flower",
+        "seeds_per_fruit_weighted",
+        "total_seed"
+      ],
+      "covariance": [
+        [
+          0.002321381647758567,
+          -0.00018660316359220679,
+          0.00024681337957453,
+          0.0023815918637408898
+        ],
+        [
+          -0.00018660316359220679,
+          0.002685478682365786,
+          0.00020956054537639882,
+          0.002708436064149977
+        ],
+        [
+          0.00024681337957453,
+          0.00020956054537639882,
+          0.0005737770005242056,
+          0.0010301509254751348
+        ],
+        [
+          0.0023815918637408898,
+          0.002708436064149977,
+          0.0010301509254751348,
+          0.0061201788533660016
+        ]
+      ]
+    },
+    "PNP1/S": {
+      "n": [
+        96,
+        94
+      ],
+      "effects": {
+        "display": {
+          "lnRR": 0.04285039278164815,
+          "percentile95": [
+            -0.07002342922002137,
+            0.1534808728518246
+          ]
+        },
+        "fruit_per_flower": {
+          "lnRR": -0.18545900355728723,
+          "percentile95": [
+            -0.2639144273595841,
+            -0.10518255668432827
+          ]
+        },
+        "seeds_per_fruit_weighted": {
+          "lnRR": -0.235812281610297,
+          "percentile95": [
+            -0.2888313441866502,
+            -0.18232600298775728
+          ]
+        },
+        "total_seed": {
+          "lnRR": -0.378420892385936,
+          "percentile95": [
+            -0.5564446877026641,
+            -0.20092088635363275
+          ]
+        }
+      },
+      "conversion_minus_fill": {
+        "estimate": 0.050353278053009765,
+        "percentile95": [
+          -0.026034168359234933,
+          0.12848518794540664
+        ]
+      },
+      "covariance_order": [
+        "display",
+        "fruit_per_flower",
+        "seeds_per_fruit_weighted",
+        "total_seed"
+      ],
+      "covariance": [
+        [
+          0.003268020753016267,
+          0.000496618880490215,
+          0.00038171854447040704,
+          0.00414635817797689
+        ],
+        [
+          0.000496618880490215,
+          0.0016437140322571753,
+          0.0004124717876331707,
+          0.002552804700380561
+        ],
+        [
+          0.00038171854447040704,
+          0.0004124717876331707,
+          0.0007399346979115912,
+          0.001534125030015169
+        ],
+        [
+          0.00414635817797689,
+          0.002552804700380561,
+          0.001534125030015169,
+          0.008233287908372617
+        ]
+      ]
+    },
+    "PNP2/L": {
+      "n": [
+        78,
+        95
+      ],
+      "effects": {
+        "display": {
+          "lnRR": 0.013156669785695296,
+          "percentile95": [
+            -0.09578905011048623,
+            0.12318760328670983
+          ]
+        },
+        "fruit_per_flower": {
+          "lnRR": -0.24309288808639218,
+          "percentile95": [
+            -0.3294353503581669,
+            -0.1568738970999475
+          ]
+        },
+        "seeds_per_fruit_weighted": {
+          "lnRR": -0.1280769076559114,
+          "percentile95": [
+            -0.18327596027834556,
+            -0.07463584319691638
+          ]
+        },
+        "total_seed": {
+          "lnRR": -0.3580131259566075,
+          "percentile95": [
+            -0.5185242485081499,
+            -0.1998775578861362
+          ]
+        }
+      },
+      "conversion_minus_fill": {
+        "estimate": -0.11501598043048078,
+        "percentile95": [
+          -0.20575033144118254,
+          -0.024499304843838592
+        ]
+      },
+      "covariance_order": [
+        "display",
+        "fruit_per_flower",
+        "seeds_per_fruit_weighted",
+        "total_seed"
+      ],
+      "covariance": [
+        [
+          0.0031154522940595626,
+          -0.0003615267994236726,
+          0.00041038049244592454,
+          0.0031643059870818165
+        ],
+        [
+          -0.0003615267994236726,
+          0.0019325353831254107,
+          0.00028924703168010913,
+          0.0018602556153818467
+        ],
+        [
+          0.00041038049244592454,
+          0.00028924703168010913,
+          0.0007641625078474169,
+          0.00146379003197345
+        ],
+        [
+          0.0031643059870818165,
+          0.0018602556153818467,
+          0.00146379003197345,
+          0.006488351634437113
+        ]
+      ]
+    },
+    "PNP2/S": {
+      "n": [
+        88,
+        89
+      ],
+      "effects": {
+        "display": {
+          "lnRR": 0.08631558649388849,
+          "percentile95": [
+            -0.023452623860479416,
+            0.19659991647224437
+          ]
+        },
+        "fruit_per_flower": {
+          "lnRR": -0.30527705032302893,
+          "percentile95": [
+            -0.3890726901735278,
+            -0.22720782202914538
+          ]
+        },
+        "seeds_per_fruit_weighted": {
+          "lnRR": -0.08305941007574358,
+          "percentile95": [
+            -0.12984769835202775,
+            -0.03539178054238442
+          ]
+        },
+        "total_seed": {
+          "lnRR": -0.3020208739048842,
+          "percentile95": [
+            -0.4721258423115577,
+            -0.13427148704022282
+          ]
+        }
+      },
+      "conversion_minus_fill": {
+        "estimate": -0.22221764024728535,
+        "percentile95": [
+          -0.3077492762220173,
+          -0.14125469728866208
+        ]
+      },
+      "covariance_order": [
+        "display",
+        "fruit_per_flower",
+        "seeds_per_fruit_weighted",
+        "total_seed"
+      ],
+      "covariance": [
+        [
+          0.0031486058799804952,
+          0.00002085903639818803,
+          0.0007254207812838503,
+          0.0038948856976625335
+        ],
+        [
+          0.00002085903639818803,
+          0.0016901322933425913,
+          0.00023660113111836364,
+          0.001947592460859144
+        ],
+        [
+          0.0007254207812838503,
+          0.00023660113111836364,
+          0.0005707603779488066,
+          0.0015327822903510205
+        ],
+        [
+          0.0038948856976625335,
+          0.001947592460859144,
+          0.0015327822903510205,
+          0.007375260448872703
+        ]
+      ]
+    }
+  },
+  "conditional_location_gap": {
+    "display": {
+      "estimate": 0.06719020950322063,
+      "plant_resampling_percentile95": [
+        -0.005521927019795997,
+        0.13929909441467608
+      ]
+    },
+    "fruit_per_flower": {
+      "estimate": 0.4710123352903755,
+      "plant_resampling_percentile95": [
+        0.4065220083721354,
+        0.5378487517049609
+      ]
+    },
+    "seeds_per_fruit_weighted": {
+      "estimate": 0.2041254908522666,
+      "plant_resampling_percentile95": [
+        0.1556051630574732,
+        0.2542648648234066
+      ]
+    },
+    "total_seed": {
+      "estimate": 0.7423280356458635,
+      "plant_resampling_percentile95": [
+        0.6198705114968573,
+        0.8708150496702822
+      ]
+    }
+  },
+  "exact_log_budget_closure": -7.771561172376096e-16,
+  "n_cells_conversion_more_negative_than_fill": 7,
+  "trait_stage_response": {
+    "BGTC1/L": {
+      "n": [
+        100,
+        97
+      ],
+      "trait_scale": {
+        "onset": 1.4616546340155516,
+        "height": 7.917255413651192,
+        "length": 0.6175147817319223,
+        "width": 0.3214715711224356
+      },
+      "responses": {
+        "onset": {
+          "display": {
+            "estimate": 0.09017424641341457,
+            "se_HC1": 0.04565043433919991,
+            "normal95": [
+              0.0007010392299746648,
+              0.17964745359685447
+            ],
+            "p_nominal": 0.04823176932261105
+          },
+          "fruit_per_flower": {
+            "estimate": -0.0543330271549778,
+            "se_HC1": 0.03450485028566934,
+            "normal95": [
+              -0.12196129100683444,
+              0.013295236696878834
+            ],
+            "p_nominal": 0.11533749148121251
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.04134202595632283,
+            "se_HC1": 0.033521817887249415,
+            "normal95": [
+              -0.10704358171164044,
+              0.024359529798994778
+            ],
+            "p_nominal": 0.21746866470738635
+          },
+          "total_seed": {
+            "estimate": -0.005500806697886065,
+            "se_HC1": 0.0739420661729794,
+            "normal95": [
+              -0.15042459333939912,
+              0.139422979943627
+            ],
+            "p_nominal": 0.9406973065687758
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.01299100119865497,
+            "se_HC1": 0.041856177097289324,
+            "normal95": [
+              -0.09502760083987005,
+              0.06904559844256011
+            ],
+            "p_nominal": 0.7562777972291781,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "height": {
+          "display": {
+            "estimate": 0.04972061831590613,
+            "se_HC1": 0.046082170696944806,
+            "normal95": [
+              -0.040598776579530246,
+              0.14004001321134252
+            ],
+            "p_nominal": 0.28060750000105594
+          },
+          "fruit_per_flower": {
+            "estimate": -0.05720387594258147,
+            "se_HC1": 0.033904336257250686,
+            "normal95": [
+              -0.12365515392652653,
+              0.009247402041363581
+            ],
+            "p_nominal": 0.09156218117335457
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.015381280196111485,
+            "se_HC1": 0.027674955146766423,
+            "normal95": [
+              -0.03886063516531062,
+              0.06962319555753359
+            ],
+            "p_nominal": 0.5783589464658447
+          },
+          "total_seed": {
+            "estimate": 0.007898022569436138,
+            "se_HC1": 0.06802537023568035,
+            "normal95": [
+              -0.12542925312749664,
+              0.14122529826636893
+            ],
+            "p_nominal": 0.9075700606536684
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.07258515613869296,
+            "se_HC1": 0.04112461841188981,
+            "normal95": [
+              -0.15318792710394757,
+              0.008017614826561645
+            ],
+            "p_nominal": 0.07756292940191903,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "length": {
+          "display": {
+            "estimate": 0.013022793184229428,
+            "se_HC1": 0.052306888457204694,
+            "normal95": [
+              -0.08949682433524282,
+              0.11554241070370168
+            ],
+            "p_nominal": 0.8033847687211774
+          },
+          "fruit_per_flower": {
+            "estimate": -0.05743599196706286,
+            "se_HC1": 0.04037366727888374,
+            "normal95": [
+              -0.13656692575747606,
+              0.021694941823350335
+            ],
+            "p_nominal": 0.15484917768218875
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.003831728756569598,
+            "se_HC1": 0.034084176982521495,
+            "normal95": [
+              -0.0629720305718598,
+              0.07063548808499898
+            ],
+            "p_nominal": 0.9104907335703267
+          },
+          "total_seed": {
+            "estimate": -0.04058147002626383,
+            "se_HC1": 0.08558103148644808,
+            "normal95": [
+              -0.20831720949948582,
+              0.12715426944695815
+            ],
+            "p_nominal": 0.6353660842181972
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.06126772072363246,
+            "se_HC1": 0.04497557389676597,
+            "normal95": [
+              -0.1494182257453111,
+              0.026882784298046192
+            ],
+            "p_nominal": 0.17312078863098335,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "width": {
+          "display": {
+            "estimate": 0.11078157000563829,
+            "se_HC1": 0.038893494028243714,
+            "normal95": [
+              0.03455172247735905,
+              0.18701141753391753
+            ],
+            "p_nominal": 0.004394909870649406
+          },
+          "fruit_per_flower": {
+            "estimate": 0.050655794870754084,
+            "se_HC1": 0.034973213572010414,
+            "normal95": [
+              -0.01789044415401185,
+              0.11920203389552002
+            ],
+            "p_nominal": 0.1475004808968855
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.05792599612189003,
+            "se_HC1": 0.028277277729568007,
+            "normal95": [
+              0.002503550191101718,
+              0.11334844205267836
+            ],
+            "p_nominal": 0.04051105739049665
+          },
+          "total_seed": {
+            "estimate": 0.2193633609982824,
+            "se_HC1": 0.06284310376180532,
+            "normal95": [
+              0.09619314094843377,
+              0.34253358104813103
+            ],
+            "p_nominal": 0.0004818447197662262
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.007270201251135949,
+            "se_HC1": 0.041155664060165756,
+            "normal95": [
+              -0.0879338205688881,
+              0.0733934180666162
+            ],
+            "p_nominal": 0.8597823019831452,
+            "holm_across_32_planned_comparisons": 1
+          }
+        }
+      }
+    },
+    "BGTC1/S": {
+      "n": [
+        100,
+        97
+      ],
+      "trait_scale": {
+        "onset": 1.4167933614277735,
+        "height": 6.895335534176116,
+        "length": 0.6402175709353608,
+        "width": 0.23629167322765132
+      },
+      "responses": {
+        "onset": {
+          "display": {
+            "estimate": -0.11425177613035323,
+            "se_HC1": 0.04100775955591174,
+            "normal95": [
+              -0.19462550794661626,
+              -0.033878044314090194
+            ],
+            "p_nominal": 0.005334618213397471
+          },
+          "fruit_per_flower": {
+            "estimate": -0.0010797202809990497,
+            "se_HC1": 0.04380745700484577,
+            "normal95": [
+              -0.0869407582647813,
+              0.0847813177027832
+            ],
+            "p_nominal": 0.9803365685446145
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.01855766207741287,
+            "se_HC1": 0.026229045307265456,
+            "normal95": [
+              -0.03285032207369532,
+              0.06996564622852106
+            ],
+            "p_nominal": 0.4792413055593159
+          },
+          "total_seed": {
+            "estimate": -0.0967738343339394,
+            "se_HC1": 0.08276585339801827,
+            "normal95": [
+              -0.2589919261437728,
+              0.065444257475894
+            ],
+            "p_nominal": 0.24230360169290832
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.01963738235841192,
+            "se_HC1": 0.038496718649940496,
+            "normal95": [
+              -0.09508956443526463,
+              0.05581479971844079
+            ],
+            "p_nominal": 0.6099776533186981,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "height": {
+          "display": {
+            "estimate": -0.09009421637251822,
+            "se_HC1": 0.04355612333465241,
+            "normal95": [
+              -0.17546264941461923,
+              -0.004725783330417205
+            ],
+            "p_nominal": 0.03859653479230974
+          },
+          "fruit_per_flower": {
+            "estimate": -0.04528058082432948,
+            "se_HC1": 0.052670568678615484,
+            "normal95": [
+              -0.14851299847965643,
+              0.05795183683099746
+            ],
+            "p_nominal": 0.3899576493222938
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.006938571529920001,
+            "se_HC1": 0.03265568816559459,
+            "normal95": [
+              -0.07094254422485449,
+              0.05706540116501449
+            ],
+            "p_nominal": 0.8317351852135235
+          },
+          "total_seed": {
+            "estimate": -0.1423133687267677,
+            "se_HC1": 0.08903116481420326,
+            "normal95": [
+              -0.316811245264251,
+              0.03218450781071558
+            ],
+            "p_nominal": 0.10993910944292173
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.03834200929440948,
+            "se_HC1": 0.043785460693965834,
+            "normal95": [
+              -0.12415993530107432,
+              0.04747591671225536
+            ],
+            "p_nominal": 0.3812045541008994,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "length": {
+          "display": {
+            "estimate": 0.027862384680930757,
+            "se_HC1": 0.04382815254668445,
+            "normal95": [
+              -0.05803921581949585,
+              0.11376398518135737
+            ],
+            "p_nominal": 0.5249596590303687
+          },
+          "fruit_per_flower": {
+            "estimate": 0.02988981312315758,
+            "se_HC1": 0.05779341604195242,
+            "normal95": [
+              -0.08338320086260545,
+              0.14316282710892062
+            ],
+            "p_nominal": 0.6050279248726607
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.02437648012806897,
+            "se_HC1": 0.04403233754410492,
+            "normal95": [
+              -0.06192531561348515,
+              0.11067827586962309
+            ],
+            "p_nominal": 0.5798498578635171
+          },
+          "total_seed": {
+            "estimate": 0.0821286779321573,
+            "se_HC1": 0.1152488984517771,
+            "normal95": [
+              -0.14375501229123358,
+              0.3080123681555482
+            ],
+            "p_nominal": 0.4760808898331417
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.0055133329950886045,
+            "se_HC1": 0.040049047095529984,
+            "normal95": [
+              -0.07298135692729646,
+              0.08400802291747367
+            ],
+            "p_nominal": 0.8905055583293982,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "width": {
+          "display": {
+            "estimate": 0.021248441914862453,
+            "se_HC1": 0.04811819116615416,
+            "normal95": [
+              -0.07306147977201048,
+              0.1155583636017354
+            ],
+            "p_nominal": 0.6587869763445202
+          },
+          "fruit_per_flower": {
+            "estimate": 0.07616288187289613,
+            "se_HC1": 0.0629145755263826,
+            "normal95": [
+              -0.047147420261435494,
+              0.19947318400722774
+            ],
+            "p_nominal": 0.22605790622891309
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.048352973787217354,
+            "se_HC1": 0.030746355313678305,
+            "normal95": [
+              -0.01190877528346218,
+              0.10861472285789689
+            ],
+            "p_nominal": 0.11580200746519075
+          },
+          "total_seed": {
+            "estimate": 0.14576429757497594,
+            "se_HC1": 0.10307894451499353,
+            "normal95": [
+              -0.056266721238808354,
+              0.34779531638876027
+            ],
+            "p_nominal": 0.15733151178522153
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.02780990808567879,
+            "se_HC1": 0.058064364336950475,
+            "normal95": [
+              -0.08599415479995294,
+              0.1416139709713105
+            ],
+            "p_nominal": 0.6319744347944919,
+            "holm_across_32_planned_comparisons": 1
+          }
+        }
+      }
+    },
+    "BGTC2/L": {
+      "n": [
+        98,
+        90
+      ],
+      "trait_scale": {
+        "onset": 3.9641232982492918,
+        "height": 5.334046760319867,
+        "length": 1.0025683462785389,
+        "width": 0.43344818768397764
+      },
+      "responses": {
+        "onset": {
+          "display": {
+            "estimate": -0.061014965522250775,
+            "se_HC1": 0.07770980406817889,
+            "normal95": [
+              -0.21332338274154136,
+              0.09129345169703981
+            ],
+            "p_nominal": 0.43235723167797413
+          },
+          "fruit_per_flower": {
+            "estimate": 0.03562643937803077,
+            "se_HC1": 0.09572572445405277,
+            "normal95": [
+              -0.15199253294591264,
+              0.22324541170197415
+            ],
+            "p_nominal": 0.709764752556028
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.05285357136177943,
+            "se_HC1": 0.07311277218921494,
+            "normal95": [
+              -0.19615197166251844,
+              0.09044482893895958
+            ],
+            "p_nominal": 0.4697383961689783
+          },
+          "total_seed": {
+            "estimate": -0.07824209750599943,
+            "se_HC1": 0.1320446718749981,
+            "normal95": [
+              -0.3370448987313976,
+              0.18056070371939875
+            ],
+            "p_nominal": 0.5534872812383806
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.0884800107398102,
+            "se_HC1": 0.13087678744120157,
+            "normal95": [
+              -0.16803377905724187,
+              0.3449938005368623
+            ],
+            "p_nominal": 0.4990052204090737,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "height": {
+          "display": {
+            "estimate": -0.05948995114296117,
+            "se_HC1": 0.04853356193057457,
+            "normal95": [
+              -0.15461398456832898,
+              0.03563408228240662
+            ],
+            "p_nominal": 0.22029325206852868
+          },
+          "fruit_per_flower": {
+            "estimate": -0.00913539161842078,
+            "se_HC1": 0.05590964222504261,
+            "normal95": [
+              -0.11871627676802113,
+              0.10044549353117957
+            ],
+            "p_nominal": 0.870206937713243
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.01203274768293075,
+            "se_HC1": 0.04057819352585969,
+            "normal95": [
+              -0.06749905018544844,
+              0.09156454555130994
+            ],
+            "p_nominal": 0.7668235542694432
+          },
+          "total_seed": {
+            "estimate": -0.0565925950784512,
+            "se_HC1": 0.08443418743827617,
+            "normal95": [
+              -0.22208056152137218,
+              0.10889537136446979
+            ],
+            "p_nominal": 0.5026940495836911
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.02116813930135153,
+            "se_HC1": 0.06455546677211574,
+            "normal95": [
+              -0.14769452917986706,
+              0.105358250577164
+            ],
+            "p_nominal": 0.7429825681698061,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "length": {
+          "display": {
+            "estimate": -0.16819663854477077,
+            "se_HC1": 0.06809178319196929,
+            "normal95": [
+              -0.30165408124413673,
+              -0.03473919584540483
+            ],
+            "p_nominal": 0.0135057958649857
+          },
+          "fruit_per_flower": {
+            "estimate": -0.17762452182552121,
+            "se_HC1": 0.07992449631200642,
+            "normal95": [
+              -0.33427365607955384,
+              -0.020975387571488563
+            ],
+            "p_nominal": 0.026256013976038585
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.08745375904621111,
+            "se_HC1": 0.04532837405028447,
+            "normal95": [
+              -0.1762957396625262,
+              0.001388221570103973
+            ],
+            "p_nominal": 0.053688902829247175
+          },
+          "total_seed": {
+            "estimate": -0.4332749194165031,
+            "se_HC1": 0.10976042182414483,
+            "normal95": [
+              -0.6484013931197452,
+              -0.218148445713261
+            ],
+            "p_nominal": 0.00007898457493881958
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.09017076277931013,
+            "se_HC1": 0.07496752987708157,
+            "normal95": [
+              -0.2371044213483164,
+              0.05676289578969615
+            ],
+            "p_nominal": 0.22905466531350893,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "width": {
+          "display": {
+            "estimate": -0.005639096759822812,
+            "se_HC1": 0.06559655263806449,
+            "normal95": [
+              -0.13420597744041157,
+              0.12292778392076593
+            ],
+            "p_nominal": 0.9314931602284479
+          },
+          "fruit_per_flower": {
+            "estimate": 0.10192660643409526,
+            "se_HC1": 0.06010790580282869,
+            "normal95": [
+              -0.015882724125571845,
+              0.21973593699376237
+            ],
+            "p_nominal": 0.08993756867456246
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.16941990603049867,
+            "se_HC1": 0.04263369567435137,
+            "normal95": [
+              0.08585939798093119,
+              0.25298041408006616
+            ],
+            "p_nominal": 0.00007072014886552012
+          },
+          "total_seed": {
+            "estimate": 0.26570741570477113,
+            "se_HC1": 0.08919253571386007,
+            "normal95": [
+              0.09089325801580769,
+              0.44052157339373454
+            ],
+            "p_nominal": 0.002891606029897549
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.06749329959640343,
+            "se_HC1": 0.06745345716883504,
+            "normal95": [
+              -0.1996996462800316,
+              0.06471304708722472
+            ],
+            "p_nominal": 0.3170247447825496,
+            "holm_across_32_planned_comparisons": 1
+          }
+        }
+      }
+    },
+    "BGTC2/S": {
+      "n": [
+        91,
+        91
+      ],
+      "trait_scale": {
+        "onset": 2.27172556727309,
+        "height": 5.218741765824357,
+        "length": 0.6815934334613005,
+        "width": 0.3168951988084391
+      },
+      "responses": {
+        "onset": {
+          "display": {
+            "estimate": -0.046016928403764014,
+            "se_HC1": 0.06443711777538266,
+            "normal95": [
+              -0.1723113585110763,
+              0.08027750170354828
+            ],
+            "p_nominal": 0.47514248378538737
+          },
+          "fruit_per_flower": {
+            "estimate": 0.042682356439181814,
+            "se_HC1": 0.057857060008635004,
+            "normal95": [
+              -0.07071539742911234,
+              0.15608011030747596
+            ],
+            "p_nominal": 0.46068413140081643
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.12262702673402112,
+            "se_HC1": 0.061005918040987206,
+            "normal95": [
+              0.003057624529887157,
+              0.24219642893815507
+            ],
+            "p_nominal": 0.044422287081132876
+          },
+          "total_seed": {
+            "estimate": 0.11929245476943892,
+            "se_HC1": 0.11203438069942272,
+            "normal95": [
+              -0.10029089643167291,
+              0.3388758059705508
+            ],
+            "p_nominal": 0.28697353066102527
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.07994467029483932,
+            "se_HC1": 0.08264842161945586,
+            "normal95": [
+              -0.24193260004804992,
+              0.08204325945837129
+            ],
+            "p_nominal": 0.3334010251413764,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "height": {
+          "display": {
+            "estimate": -0.04972875272756086,
+            "se_HC1": 0.049667766655196725,
+            "normal95": [
+              -0.1470757865642832,
+              0.04761828110916147
+            ],
+            "p_nominal": 0.3167166505066502
+          },
+          "fruit_per_flower": {
+            "estimate": -0.06086486583008503,
+            "se_HC1": 0.0677542035138571,
+            "normal95": [
+              -0.19366066451843844,
+              0.07193093285826839
+            ],
+            "p_nominal": 0.36901568304730115
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.07272162615484827,
+            "se_HC1": 0.06004977669832356,
+            "normal95": [
+              -0.04497377345353522,
+              0.19041702576323177
+            ],
+            "p_nominal": 0.22588681057316784
+          },
+          "total_seed": {
+            "estimate": -0.03787199240279762,
+            "se_HC1": 0.107199689096139,
+            "normal95": [
+              -0.24797952218511543,
+              0.1722355373795202
+            ],
+            "p_nominal": 0.7238751376657717
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.1335864919849333,
+            "se_HC1": 0.0879293561622063,
+            "normal95": [
+              -0.30592486324664797,
+              0.038751879276781365
+            ],
+            "p_nominal": 0.12870010190881195,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "length": {
+          "display": {
+            "estimate": -0.11522519389510207,
+            "se_HC1": 0.051494905859764774,
+            "normal95": [
+              -0.21615335476751885,
+              -0.014297033022685299
+            ],
+            "p_nominal": 0.025246907514178026
+          },
+          "fruit_per_flower": {
+            "estimate": -0.12698079883362456,
+            "se_HC1": 0.06380138546190686,
+            "normal95": [
+              -0.252029216502716,
+              -0.001932381164533148
+            ],
+            "p_nominal": 0.04656324513752179
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.009752171924972852,
+            "se_HC1": 0.04703267840898476,
+            "normal95": [
+              -0.10193452770303504,
+              0.08243018385308934
+            ],
+            "p_nominal": 0.8357374238251988
+          },
+          "total_seed": {
+            "estimate": -0.25195816465369947,
+            "se_HC1": 0.10225153990249053,
+            "normal95": [
+              -0.45236750022633565,
+              -0.05154882908106331
+            ],
+            "p_nominal": 0.013735723884306654
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.11722862690865171,
+            "se_HC1": 0.07595841659842653,
+            "normal95": [
+              -0.26610438776425305,
+              0.031647133946949624
+            ],
+            "p_nominal": 0.12275161000229663,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "width": {
+          "display": {
+            "estimate": 0.04925285351713694,
+            "se_HC1": 0.05334966239463236,
+            "normal95": [
+              -0.055310563363710506,
+              0.15381627039798437
+            ],
+            "p_nominal": 0.3558986409339493
+          },
+          "fruit_per_flower": {
+            "estimate": 0.07266231209774918,
+            "se_HC1": 0.07221345971625494,
+            "normal95": [
+              -0.06887346814514064,
+              0.214198092340639
+            ],
+            "p_nominal": 0.31431185356024116
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.07202603469364602,
+            "se_HC1": 0.045440621661306455,
+            "normal95": [
+              -0.017035947197622817,
+              0.16108801658491484
+            ],
+            "p_nominal": 0.11295308798463044
+          },
+          "total_seed": {
+            "estimate": 0.19394120030853212,
+            "se_HC1": 0.09833498736111548,
+            "normal95": [
+              0.001208166660549681,
+              0.38667423395651457
+            ],
+            "p_nominal": 0.048581049451345934
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.0006362774041031583,
+            "se_HC1": 0.08382531453494187,
+            "normal95": [
+              -0.16365832007712028,
+              0.1649308748853266
+            ],
+            "p_nominal": 0.9939437025086855,
+            "holm_across_32_planned_comparisons": 1
+          }
+        }
+      }
+    },
+    "PNP1/L": {
+      "n": [
+        88,
+        93
+      ],
+      "trait_scale": {
+        "onset": 1.7239866998300502,
+        "height": 6.53767346539164,
+        "length": 0.6875380020004729,
+        "width": 0.32541069434170644
+      },
+      "responses": {
+        "onset": {
+          "display": {
+            "estimate": 0.06735313596067265,
+            "se_HC1": 0.051103591025793794,
+            "normal95": [
+              -0.03280806193054475,
+              0.16751433385189005
+            ],
+            "p_nominal": 0.18751279925198938
+          },
+          "fruit_per_flower": {
+            "estimate": 0.003396133121385328,
+            "se_HC1": 0.06360241553383156,
+            "normal95": [
+              -0.12126231065467197,
+              0.12805457689744262
+            ],
+            "p_nominal": 0.957416159935791
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.023636555426353262,
+            "se_HC1": 0.029965422665689228,
+            "normal95": [
+              -0.03509459377991623,
+              0.08236770463262275
+            ],
+            "p_nominal": 0.4302322253210955
+          },
+          "total_seed": {
+            "estimate": 0.09438582450841124,
+            "se_HC1": 0.08691513574097656,
+            "normal95": [
+              -0.07596471125530815,
+              0.26473636027213066
+            ],
+            "p_nominal": 0.2774994195924827
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.020240422304967934,
+            "se_HC1": 0.06521084463831761,
+            "normal95": [
+              -0.1480513291975038,
+              0.10757048458756795
+            ],
+            "p_nominal": 0.7562687324995248,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "height": {
+          "display": {
+            "estimate": 0.05272458199077126,
+            "se_HC1": 0.05501081969190065,
+            "normal95": [
+              -0.05509464336537784,
+              0.16054380734692036
+            ],
+            "p_nominal": 0.337840823525306
+          },
+          "fruit_per_flower": {
+            "estimate": -0.017225739875886346,
+            "se_HC1": 0.06792129504343994,
+            "normal95": [
+              -0.15034903194434385,
+              0.11589755219257114
+            ],
+            "p_nominal": 0.7997943649643372
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.011361699368611967,
+            "se_HC1": 0.028025570021198227,
+            "normal95": [
+              -0.06629080725636442,
+              0.04356740851914048
+            ],
+            "p_nominal": 0.6851800158004452
+          },
+          "total_seed": {
+            "estimate": 0.02413714274627295,
+            "se_HC1": 0.1006751176045784,
+            "normal95": [
+              -0.17318246189802963,
+              0.22145674739057555
+            ],
+            "p_nominal": 0.8105218890818002
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.00586404050727438,
+            "se_HC1": 0.06670100924749436,
+            "normal95": [
+              -0.13659561636483283,
+              0.12486753535028408
+            ],
+            "p_nominal": 0.9299439809286106,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "length": {
+          "display": {
+            "estimate": -0.03957287717921752,
+            "se_HC1": 0.049114563838421256,
+            "normal95": [
+              -0.13583565341891385,
+              0.056689899060478804
+            ],
+            "p_nominal": 0.42040090010150344
+          },
+          "fruit_per_flower": {
+            "estimate": -0.04951732048199382,
+            "se_HC1": 0.05489878346900087,
+            "normal95": [
+              -0.15711695887629545,
+              0.05808231791230782
+            ],
+            "p_nominal": 0.36707024241834263
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.03483512962611429,
+            "se_HC1": 0.020369467372065974,
+            "normal95": [
+              -0.07475855205962624,
+              0.005088292807397657
+            ],
+            "p_nominal": 0.08723555227242338
+          },
+          "total_seed": {
+            "estimate": -0.12392532728732564,
+            "se_HC1": 0.08549959644652431,
+            "normal95": [
+              -0.29150145701521746,
+              0.04365080244056618
+            ],
+            "p_nominal": 0.1472186873580584
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.014682190855879518,
+            "se_HC1": 0.053469198142798324,
+            "normal95": [
+              -0.1194798934979973,
+              0.09011551178623826
+            ],
+            "p_nominal": 0.78363004663594,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "width": {
+          "display": {
+            "estimate": 0.24881407646151793,
+            "se_HC1": 0.04387486453022029,
+            "normal95": [
+              0.16282092215571464,
+              0.3348072307673212
+            ],
+            "p_nominal": 1.4197169286203869e-8
+          },
+          "fruit_per_flower": {
+            "estimate": 0.0579603189163464,
+            "se_HC1": 0.06175798813258181,
+            "normal95": [
+              -0.0630831135811627,
+              0.1790037514138555
+            ],
+            "p_nominal": 0.34798379865075435
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.040913184367858624,
+            "se_HC1": 0.029524691185632477,
+            "normal95": [
+              -0.016954147010646625,
+              0.09878051574636387
+            ],
+            "p_nominal": 0.16583004633287823
+          },
+          "total_seed": {
+            "estimate": 0.34768757974572295,
+            "se_HC1": 0.07414476662891727,
+            "normal95": [
+              0.20236650751092183,
+              0.49300865198052407
+            ],
+            "p_nominal": 0.0000027413173168861333
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.017047134548487775,
+            "se_HC1": 0.06729913835916258,
+            "normal95": [
+              -0.1148567528260453,
+              0.14895102192302084
+            ],
+            "p_nominal": 0.8000333787488444,
+            "holm_across_32_planned_comparisons": 1
+          }
+        }
+      }
+    },
+    "PNP1/S": {
+      "n": [
+        96,
+        94
+      ],
+      "trait_scale": {
+        "onset": 2.0444517089696936,
+        "height": 6.719939386056212,
+        "length": 0.6477747329468226,
+        "width": 0.25655351646316715
+      },
+      "responses": {
+        "onset": {
+          "display": {
+            "estimate": 0.0552978275600777,
+            "se_HC1": 0.09134790420373347,
+            "normal95": [
+              -0.12374077474244996,
+              0.23433642986260536
+            ],
+            "p_nominal": 0.5449437477329511
+          },
+          "fruit_per_flower": {
+            "estimate": 0.03359604532067639,
+            "se_HC1": 0.0509815611364531,
+            "normal95": [
+              -0.06632597838239584,
+              0.13351806902374863
+            ],
+            "p_nominal": 0.5099058889971229
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.01003699269588662,
+            "se_HC1": 0.02999324660720477,
+            "normal95": [
+              -0.06882267582543453,
+              0.04874869043366128
+            ],
+            "p_nominal": 0.7378953428567082
+          },
+          "total_seed": {
+            "estimate": 0.07885688018486747,
+            "se_HC1": 0.125695020902333,
+            "normal95": [
+              -0.16750083381970773,
+              0.32521459418944265
+            ],
+            "p_nominal": 0.5304188400229024
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.043633038016563014,
+            "se_HC1": 0.053060205567182245,
+            "normal95": [
+              -0.060363053907403,
+              0.147629129940529
+            ],
+            "p_nominal": 0.4108886869690106,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "height": {
+          "display": {
+            "estimate": -0.012192190664146868,
+            "se_HC1": 0.058307686489882514,
+            "normal95": [
+              -0.12647315620616612,
+              0.10208877487787239
+            ],
+            "p_nominal": 0.8343694595222004
+          },
+          "fruit_per_flower": {
+            "estimate": -0.028911271211635572,
+            "se_HC1": 0.04087133935139279,
+            "normal95": [
+              -0.10901762434027788,
+              0.05119508191700674
+            ],
+            "p_nominal": 0.4793348741618886
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.058479927898268405,
+            "se_HC1": 0.028157711831543312,
+            "normal95": [
+              -0.11366802897514913,
+              -0.003291826821387671
+            ],
+            "p_nominal": 0.03781349069174453
+          },
+          "total_seed": {
+            "estimate": -0.09958338977405085,
+            "se_HC1": 0.08684955919522376,
+            "normal95": [
+              -0.26980539786986424,
+              0.07063861832176252
+            ],
+            "p_nominal": 0.2515389534686504
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.029568656686632833,
+            "se_HC1": 0.04059592795993119,
+            "normal95": [
+              -0.0499979000338127,
+              0.10913521340707837
+            ],
+            "p_nominal": 0.46639012789933465,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "length": {
+          "display": {
+            "estimate": -0.11533300245995416,
+            "se_HC1": 0.056486751333859456,
+            "normal95": [
+              -0.2260450006779855,
+              -0.004621004241922813
+            ],
+            "p_nominal": 0.04117426674600983
+          },
+          "fruit_per_flower": {
+            "estimate": -0.029606395144808853,
+            "se_HC1": 0.04710161575042905,
+            "normal95": [
+              -0.1219238656292918,
+              0.0627110753396741
+            ],
+            "p_nominal": 0.5296343244076158
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.0020990716246223895,
+            "se_HC1": 0.02859565472294954,
+            "normal95": [
+              -0.05394738174669986,
+              0.058145524995944636
+            ],
+            "p_nominal": 0.9414836277072041
+          },
+          "total_seed": {
+            "estimate": -0.14284032598014063,
+            "se_HC1": 0.08568763573453192,
+            "normal95": [
+              -0.3107850059402059,
+              0.025104353979924665
+            ],
+            "p_nominal": 0.0955166391091762
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.031705466769431256,
+            "se_HC1": 0.050823504245241166,
+            "normal95": [
+              -0.13131770465821974,
+              0.06790677111935722
+            ],
+            "p_nominal": 0.5327361323584451,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "width": {
+          "display": {
+            "estimate": 0.1526305698010148,
+            "se_HC1": 0.0731739970635798,
+            "normal95": [
+              0.009212170951562682,
+              0.2960489686504669
+            ],
+            "p_nominal": 0.0369914844834324
+          },
+          "fruit_per_flower": {
+            "estimate": 0.09405875962674085,
+            "se_HC1": 0.05001920630986706,
+            "normal95": [
+              -0.00397708327587451,
+              0.1920946025293562
+            ],
+            "p_nominal": 0.06004638501859886
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.052455702094013984,
+            "se_HC1": 0.03275652274025733,
+            "normal95": [
+              -0.0117459027356559,
+              0.11665730692368387
+            ],
+            "p_nominal": 0.10929236273139695
+          },
+          "total_seed": {
+            "estimate": 0.29914503152176963,
+            "se_HC1": 0.1179460722119316,
+            "normal95": [
+              0.0679749778684296,
+              0.5303150851751097
+            ],
+            "p_nominal": 0.011203503194074598
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.04160305753272686,
+            "se_HC1": 0.0500967596515554,
+            "normal95": [
+              -0.05658478712647837,
+              0.13979090219193208
+            ],
+            "p_nominal": 0.40628211053663,
+            "holm_across_32_planned_comparisons": 1
+          }
+        }
+      }
+    },
+    "PNP2/L": {
+      "n": [
+        78,
+        95
+      ],
+      "trait_scale": {
+        "onset": 1.2669604845738873,
+        "height": 5.813614190932888,
+        "length": 0.6522078764919326,
+        "width": 0.27950290899644253
+      },
+      "responses": {
+        "onset": {
+          "display": {
+            "estimate": -0.09390995589786544,
+            "se_HC1": 0.05184522625487656,
+            "normal95": [
+              -0.19552473212775112,
+              0.007704820332020246
+            ],
+            "p_nominal": 0.07008637623182701
+          },
+          "fruit_per_flower": {
+            "estimate": -0.010019803422802911,
+            "se_HC1": 0.03669129880268427,
+            "normal95": [
+              -0.08193342762205971,
+              0.06189382077645389
+            ],
+            "p_nominal": 0.7847887130484601
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.04073844917086171,
+            "se_HC1": 0.033267768873720564,
+            "normal95": [
+              -0.10594207800935486,
+              0.02446517966763144
+            ],
+            "p_nominal": 0.22074025216003101
+          },
+          "total_seed": {
+            "estimate": -0.14466820849153006,
+            "se_HC1": 0.07850297330789527,
+            "normal95": [
+              -0.2985312088543097,
+              0.009194791871249636
+            ],
+            "p_nominal": 0.06535276694347689
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.030718645748058798,
+            "se_HC1": 0.045231114841396906,
+            "normal95": [
+              -0.05793271032167181,
+              0.11937000181778941
+            ],
+            "p_nominal": 0.49704374736907075,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "height": {
+          "display": {
+            "estimate": -0.023126755768946607,
+            "se_HC1": 0.06302224656571097,
+            "normal95": [
+              -0.1466480892625398,
+              0.1003945777246466
+            ],
+            "p_nominal": 0.7136475274203367
+          },
+          "fruit_per_flower": {
+            "estimate": -0.001979972300861818,
+            "se_HC1": 0.04659656159253772,
+            "normal95": [
+              -0.09330755482563559,
+              0.08934761022391195
+            ],
+            "p_nominal": 0.9661066395188627
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.06323724700865291,
+            "se_HC1": 0.028929181372577134,
+            "normal95": [
+              -0.11993740060112953,
+              -0.006537093416176282
+            ],
+            "p_nominal": 0.0288205206856509
+          },
+          "total_seed": {
+            "estimate": -0.08834397507846133,
+            "se_HC1": 0.0867411987954838,
+            "normal95": [
+              -0.258353600693434,
+              0.08166565053651136
+            ],
+            "p_nominal": 0.3084510017927107
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.06125727470779108,
+            "se_HC1": 0.048034167263938776,
+            "normal95": [
+              -0.0328879631568992,
+              0.15540251257248136
+            ],
+            "p_nominal": 0.20220822508960556,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "length": {
+          "display": {
+            "estimate": 0.00857028911049991,
+            "se_HC1": 0.052978469585857065,
+            "normal95": [
+              -0.09526560323382771,
+              0.11240618145482753
+            ],
+            "p_nominal": 0.871487541947145
+          },
+          "fruit_per_flower": {
+            "estimate": -0.025693175485180617,
+            "se_HC1": 0.04364727748303876,
+            "normal95": [
+              -0.1112402673751603,
+              0.05985391640479906
+            ],
+            "p_nominal": 0.5560929249476676
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.0729626505006298,
+            "se_HC1": 0.030222376514261195,
+            "normal95": [
+              -0.1321974199957893,
+              -0.013727881005470316
+            ],
+            "p_nominal": 0.015770105491897654
+          },
+          "total_seed": {
+            "estimate": -0.09008553687531051,
+            "se_HC1": 0.0766595415878817,
+            "normal95": [
+              -0.24033547745890496,
+              0.06016440370828394
+            ],
+            "p_nominal": 0.2399395282579716
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.04726947501544919,
+            "se_HC1": 0.042268117835153426,
+            "normal95": [
+              -0.03557451363574436,
+              0.13011346366664273
+            ],
+            "p_nominal": 0.2634283937633939,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "width": {
+          "display": {
+            "estimate": 0.04701912769417457,
+            "se_HC1": 0.0530321967489595,
+            "normal95": [
+              -0.05692206795482534,
+              0.1509603233431745
+            ],
+            "p_nominal": 0.37528635159409574
+          },
+          "fruit_per_flower": {
+            "estimate": 0.11613733466727064,
+            "se_HC1": 0.039109974820697696,
+            "normal95": [
+              0.039483192582436905,
+              0.19279147675210437
+            ],
+            "p_nominal": 0.002982782481928087
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.0013889552404894312,
+            "se_HC1": 0.02808614021046394,
+            "normal95": [
+              -0.056436778517739455,
+              0.05365886803676059
+            ],
+            "p_nominal": 0.9605579699002595
+          },
+          "total_seed": {
+            "estimate": 0.16176750712095578,
+            "se_HC1": 0.07973473079522475,
+            "normal95": [
+              0.0054903064453228345,
+              0.3180447077965887
+            ],
+            "p_nominal": 0.04247651167534733
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.11752628990776004,
+            "se_HC1": 0.04580444758090137,
+            "normal95": [
+              0.027751222317443022,
+              0.20730135749807704
+            ],
+            "p_nominal": 0.010293014042183973,
+            "holm_across_32_planned_comparisons": 0.32937644934988713
+          }
+        }
+      }
+    },
+    "PNP2/S": {
+      "n": [
+        88,
+        89
+      ],
+      "trait_scale": {
+        "onset": 2.1740668141948754,
+        "height": 7.229318348593508,
+        "length": 2.253488945444039,
+        "width": 0.28082376161538236
+      },
+      "responses": {
+        "onset": {
+          "display": {
+            "estimate": 0.0362337209474745,
+            "se_HC1": 0.07375563058159414,
+            "normal95": [
+              -0.10832465864948702,
+              0.180792100544436
+            ],
+            "p_nominal": 0.6232374865819135
+          },
+          "fruit_per_flower": {
+            "estimate": 0.0926208488613104,
+            "se_HC1": 0.06480217390740077,
+            "normal95": [
+              -0.03438907811709284,
+              0.21963077583971363
+            ],
+            "p_nominal": 0.1529220086326374
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.022352276822298428,
+            "se_HC1": 0.038241690418121185,
+            "normal95": [
+              -0.052600059105147506,
+              0.09730461274974436
+            ],
+            "p_nominal": 0.5588838109618692
+          },
+          "total_seed": {
+            "estimate": 0.15120684663108333,
+            "se_HC1": 0.13489832951690237,
+            "normal95": [
+              -0.11318902079665452,
+              0.4156027140588212
+            ],
+            "p_nominal": 0.2623326113127209
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.07026857203901196,
+            "se_HC1": 0.06631530588475594,
+            "normal95": [
+              -0.059707039118863214,
+              0.20024418319688714
+            ],
+            "p_nominal": 0.28932061578328694,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "height": {
+          "display": {
+            "estimate": 0.20415325087576083,
+            "se_HC1": 0.05712206744236527,
+            "normal95": [
+              0.09219605596625999,
+              0.3161104457852617
+            ],
+            "p_nominal": 0.00035159287440218013
+          },
+          "fruit_per_flower": {
+            "estimate": 0.017487850763151513,
+            "se_HC1": 0.05080345454452376,
+            "normal95": [
+              -0.08208509043433004,
+              0.11706079196063307
+            ],
+            "p_nominal": 0.7306766144831072
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.029470777068328596,
+            "se_HC1": 0.027713964509559857,
+            "normal95": [
+              -0.02484759523922849,
+              0.08378914937588569
+            ],
+            "p_nominal": 0.28760472754229427
+          },
+          "total_seed": {
+            "estimate": 0.25111187870724094,
+            "se_HC1": 0.09275227111830504,
+            "normal95": [
+              0.06932076783107341,
+              0.43290298958340845
+            ],
+            "p_nominal": 0.006782487656062373
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.011982926305177083,
+            "se_HC1": 0.04984737410890083,
+            "normal95": [
+              -0.1096819842825144,
+              0.08571613167216023
+            ],
+            "p_nominal": 0.8100261252520686,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "length": {
+          "display": {
+            "estimate": -0.20693131409880777,
+            "se_HC1": 0.11327813407610719,
+            "normal95": [
+              -0.4289523771238712,
+              0.015089748926255642
+            ],
+            "p_nominal": 0.0677367257907487
+          },
+          "fruit_per_flower": {
+            "estimate": -0.07705714181681944,
+            "se_HC1": 0.04578996904319315,
+            "normal95": [
+              -0.16680383199467955,
+              0.012689548361040665
+            ],
+            "p_nominal": 0.0924062794000088
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": -0.05088853516709818,
+            "se_HC1": 0.05808384933877861,
+            "normal95": [
+              -0.16473078795455176,
+              0.0629537176203554
+            ],
+            "p_nominal": 0.3809637428484616
+          },
+          "total_seed": {
+            "estimate": -0.3348769910827254,
+            "se_HC1": 0.16962091094940893,
+            "normal95": [
+              -0.6673278675684334,
+              -0.002426114597017359
+            ],
+            "p_nominal": 0.048351375008875784
+          },
+          "conversion_minus_fill": {
+            "estimate": -0.02616860664972126,
+            "se_HC1": 0.06577010602930491,
+            "normal95": [
+              -0.155075645726536,
+              0.10273843242709349
+            ],
+            "p_nominal": 0.6907186784148871,
+            "holm_across_32_planned_comparisons": 1
+          }
+        },
+        "width": {
+          "display": {
+            "estimate": 0.07952034047049837,
+            "se_HC1": 0.04724324576374668,
+            "normal95": [
+              -0.013074719739217047,
+              0.1721154006802138
+            ],
+            "p_nominal": 0.09233429503536439
+          },
+          "fruit_per_flower": {
+            "estimate": 0.061604849656222524,
+            "se_HC1": 0.03849699165678267,
+            "normal95": [
+              -0.013847867504208383,
+              0.13705756681665343
+            ],
+            "p_nominal": 0.10954291081985032
+          },
+          "seeds_per_fruit_weighted": {
+            "estimate": 0.04084642032339619,
+            "se_HC1": 0.02671054627627762,
+            "normal95": [
+              -0.011505288385496956,
+              0.09319812903228934
+            ],
+            "p_nominal": 0.12620881237895895
+          },
+          "total_seed": {
+            "estimate": 0.1819716104501171,
+            "se_HC1": 0.07405119927699835,
+            "normal95": [
+              0.03683392685520581,
+              0.32710929404502836
+            ],
+            "p_nominal": 0.013995627246164283
+          },
+          "conversion_minus_fill": {
+            "estimate": 0.020758429332826317,
+            "se_HC1": 0.04595434836496844,
+            "normal95": [
+              -0.06931043839551647,
+              0.1108272970611691
+            ],
+            "p_nominal": 0.6514717886894101,
+            "holm_across_32_planned_comparisons": 1
+          }
+        }
+      }
+    }
+  },
+  "scope": "All endpoints from same recovered plant records. Sum ratios: mean flowers/plant × total fruits/total flowers × total seeds/total fruits = mean seeds/plant exactly; seeds per fruit is fruit-weighted, not equal-plant mean. 20k within-population/morph/arm vector bootstrap conditional on retained plants, not geographic replication or allocation missingness. PPML working log-mean regressions for flower/fruit/seed counts with same 4 traits (pooled per-cell SD) and stacked HC1 sandwich across outcomes; C minus HP slope differences. Ratio-of-fitted-mean slopes are not causal paths or conditional individual success; traits not randomized; flower count excluded as covariate because it is an outcome. No causal guild estimate. 32 post-open trait-stage comparisons; Holm on conversion-minus-fill only. No male fitness, structural BALANCE or V4 claims."
+}
