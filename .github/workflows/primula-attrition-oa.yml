@@ -1,0 +1,44 @@
+name: Primula attrition bounds and official open-access package
+on:
+  push:
+    branches: [analysis/primula-attrition-1201]
+    paths:
+      - scripts/audit_primula_attrition.py
+      - scripts/recover_primula_oa_package.py
+      - tests/test_primula_attrition.py
+      - .github/workflows/primula-attrition-oa.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  attrition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install pytest
+      - run: python -m pytest -q tests/test_primula_attrition.py
+      - run: python -m scripts.audit_primula_attrition --out artifacts/primula_attrition/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: primula-attrition
+          path: artifacts/primula_attrition/RESULT.json
+          if-no-files-found: error
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5 xlrd==2.0.1
+      - run: python -m scripts.recover_primula_oa_package --out artifacts/primula_oa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: primula-oa
+          path: artifacts/primula_oa/
+          if-no-files-found: error
