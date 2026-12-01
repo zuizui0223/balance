@@ -1,0 +1,26 @@
+name: Primula original plant-level reproductive budget and trait contrasts
+on:
+  push:
+    branches: [analysis/primula-attrition-1201]
+    paths:
+      - scripts/fit_primula_raw_budget.py
+      - .github/workflows/primula-raw-budget.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6 scipy==1.14.1 openpyxl==3.1.5 statsmodels==0.14.4 pandas==2.2.3 python-dateutil==2.9.0.post0 patsy==1.0.1
+      - run: python -m scripts.fit_primula_raw_budget --out artifacts/primula_raw_budget
+      - uses: actions/upload-artifact@v4
+        with:
+          name: primula-raw-budget
+          path: artifacts/primula_raw_budget/RESULT.json
+          if-no-files-found: error

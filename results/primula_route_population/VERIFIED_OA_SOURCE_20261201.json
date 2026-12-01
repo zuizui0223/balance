@@ -1,0 +1,456 @@
+{
+  "provenance": {
+    "run": 46541543913,
+    "head": "7b222c3e08a3f0d4a7ff8c7a0f20838a777e14bf",
+    "artifacts": [
+      {
+        "id": 15437001344,
+        "name": "primula-oa",
+        "digest": "sha256:057fb4717610eeb164a5a83c321deb6784d26585861f7dd1d8d7d8871ad2f217"
+      },
+      {
+        "id": 15436497288,
+        "name": "primula-attrition",
+        "digest": "sha256:5df0b27b8994d1daaf3ffae9822e6053cd141bca63f0115266f99eb2a82b42bd"
+      }
+    ]
+  },
+  "doi": "10.1093/aobpla/ply059",
+  "pmcid": "PMC6205359",
+  "attempts": [
+    {
+      "source": "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC6205359",
+      "error": "HTTP Error 404: Not Found",
+      "files": []
+    },
+    {
+      "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6205359",
+      "archive_sha256": "23c66233e5ced0870726aa2e32a657421358f99c0c3636b61006f5611109c724",
+      "article_sha256": "cca5679214702e492c3a6dfadede80488462819a52cbc23daf27359fd82d391a",
+      "declared": [
+        "ply059_suppl_supplementary_data.xlsx"
+      ],
+      "files": [
+        {
+          "filename": "ply059_suppl_supplementary_data.xlsx",
+          "size": 116722,
+          "sha256": "5381b8490dc38e9467be2cd5ce8590e9b541cbe7c9c2ab4b6c3ea829cd044988",
+          "schema": {
+            "Sheet1": {
+              "rows": 396,
+              "cols": 10,
+              "first_rows": [
+                [
+                  "BGTC1",
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                [
+                  "morph",
+                  "treatment",
+                  "flowering onset",
+                  "plant height",
+                  "number of flowers",
+                  "corolla tube length",
+                  "corolla tube widh",
+                  "fruit production",
+                  "seeds per fruit",
+                  "female fitness"
+                ],
+                [
+                  "L",
+                  "HP",
+                  154,
+                  48.5,
+                  23,
+                  9.506666666666666,
+                  3.513333333333333,
+                  18,
+                  112,
+                  2016
+                ],
+                [
+                  "L",
+                  "HP",
+                  154,
+                  53,
+                  17,
+                  10.323333333333332,
+                  3.1099999999999994,
+                  14,
+                  100.85714285714286,
+                  1412
+                ],
+                [
+                  "L",
+                  "HP",
+                  152,
+                  43,
+                  35,
+                  9.219999999999999,
+                  3.666666666666667,
+                  29,
+                  109.93103448275862,
+                  3188
+                ],
+                [
+                  "L",
+                  "HP",
+                  149,
+                  45,
+                  20,
+                  9.933333333333334,
+                  3.463333333333333,
+                  17,
+                  79.3529411764706,
+                  1349
+                ],
+                [
+                  "L",
+                  "HP",
+                  153,
+                  58.5,
+                  26,
+                  9.093333333333334,
+                  4.1000000000000005,
+                  20,
+                  92.7,
+                  1854
+                ],
+                [
+                  "L",
+                  "HP",
+                  155,
+                  56,
+                  25,
+                  9.496666666666666,
+                  3.683333333333333,
+                  24,
+                  130.5,
+                  3132
+                ]
+              ]
+            },
+            "Sheet2": {
+              "rows": 372,
+              "cols": 10,
+              "first_rows": [
+                [
+                  "BGTC2",
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                [
+                  "morph",
+                  "treatment",
+                  "flowering onset",
+                  "plant height",
+                  "number of flowers",
+                  "corolla tube length",
+                  "corolla tube widh",
+                  "fruit production",
+                  "seeds per fruit",
+                  "female fitness"
+                ],
+                [
+                  "L",
+                  "C",
+                  156,
+                  22.3,
+                  9,
+                  6.84,
+                  4.266666666666667,
+                  4,
+                  58.5,
+                  234
+                ],
+                [
+                  "L",
+                  "C",
+                  159,
+                  16.7,
+                  11,
+                  7.886666666666667,
+                  4.013333333333333,
+                  4,
+                  72.75,
+                  291
+                ],
+                [
+                  "L",
+                  "C",
+                  159,
+                  19.8,
+                  5,
+                  7.55,
+                  3.9666666666666663,
+                  2,
+                  47.5,
+                  95
+                ],
+                [
+                  "L",
+                  "C",
+                  159,
+                  16.2,
+                  7,
+                  8.076666666666666,
+                  4.03,
+                  2,
+                  60.5,
+                  121
+                ],
+                [
+                  "L",
+                  "C",
+                  155,
+                  38.5,
+                  8,
+                  8.950000000000001,
+                  3.823333333333333,
+                  5,
+                  49.8,
+                  249
+                ],
+                [
+                  "L",
+                  "C",
+                  154,
+                  30.4,
+                  9,
+                  8.096666666666666,
+                  3.92,
+                  4,
+                  70.5,
+                  282
+                ]
+              ]
+            },
+            "Sheet3": {
+              "rows": 373,
+              "cols": 10,
+              "first_rows": [
+                [
+                  "PNP1",
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                [
+                  "morph",
+                  "treatment",
+                  "flowering onset",
+                  "plant height",
+                  "number of flowers",
+                  "corolla tube length",
+                  "corolla tube widh",
+                  "fruit production",
+                  "seeds per fruit",
+                  "female fitness"
+                ],
+                [
+                  "S",
+                  "C",
+                  159,
+                  55,
+                  19,
+                  10.606666666666667,
+                  3.016666666666667,
+                  7,
+                  56.285714285714285,
+                  394
+                ],
+                [
+                  "S",
+                  "C",
+                  161,
+                  34.3,
+                  18,
+                  9.729999999999999,
+                  2.4733333333333336,
+                  13,
+                  70.3076923076923,
+                  914
+                ],
+                [
+                  "S",
+                  "C",
+                  161,
+                  31.8,
+                  6,
+                  9.186666666666666,
+                  2.5833333333333335,
+                  3,
+                  90.33333333333333,
+                  271
+                ],
+                [
+                  "S",
+                  "C",
+                  160,
+                  27,
+                  24,
+                  10.106666666666667,
+                  2.783333333333333,
+                  16,
+                  99.625,
+                  1594
+                ],
+                [
+                  "S",
+                  "C",
+                  160,
+                  27.5,
+                  12,
+                  10.270000000000001,
+                  2.9166666666666665,
+                  6,
+                  74.16666666666667,
+                  445
+                ],
+                [
+                  "S",
+                  "C",
+                  160,
+                  33.3,
+                  8,
+                  9.51,
+                  2.57,
+                  6,
+                  81.33333333333333,
+                  488
+                ]
+              ]
+            },
+            "Sheet4": {
+              "rows": 352,
+              "cols": 10,
+              "first_rows": [
+                [
+                  "PNP2",
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null,
+                  null
+                ],
+                [
+                  "morph",
+                  "treatment",
+                  "flowering onset",
+                  "plant height",
+                  "number of flowers",
+                  "corolla tube length",
+                  "corolla tube widh",
+                  "fruit production",
+                  "seeds per fruit",
+                  "female fitness"
+                ],
+                [
+                  "S",
+                  "HP",
+                  164,
+                  30.3,
+                  14,
+                  10.496666666666668,
+                  2.953333333333333,
+                  9,
+                  98.88888888888889,
+                  890
+                ],
+                [
+                  "S",
+                  "HP",
+                  164,
+                  28.5,
+                  9,
+                  9.729999999999999,
+                  2.563333333333333,
+                  9,
+                  125.22222222222223,
+                  1127
+                ],
+                [
+                  "S",
+                  "HP",
+                  164,
+                  41,
+                  8,
+                  8.883333333333333,
+                  2.64,
+                  5,
+                  76.8,
+                  384
+                ],
+                [
+                  "S",
+                  "HP",
+                  162,
+                  21.5,
+                  15,
+                  10.486666666666666,
+                  2.9466666666666668,
+                  12,
+                  104.83333333333333,
+                  1258
+                ],
+                [
+                  "S",
+                  "HP",
+                  163,
+                  31.8,
+                  10,
+                  10.709999999999999,
+                  2.49,
+                  8,
+                  99.5,
+                  796
+                ],
+                [
+                  "S",
+                  "HP",
+                  163,
+                  18.5,
+                  14,
+                  9.916666666666666,
+                  2.5233333333333334,
+                  11,
+                  115.72727272727273,
+                  1273
+                ]
+              ]
+            }
+          }
+        }
+      ],
+      "candidate_members": [
+        "ply059_suppl_supplementary_data.xlsx"
+      ]
+    }
+  ],
+  "recovered": true
+}

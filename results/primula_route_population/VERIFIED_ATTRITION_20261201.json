@@ -1,0 +1,635 @@
+{
+  "provenance": {
+    "run": 46541543913,
+    "head": "7b222c3e08a3f0d4a7ff8c7a0f20838a777e14bf",
+    "artifacts": [
+      {
+        "id": 15437001344,
+        "name": "primula-oa",
+        "digest": "sha256:057fb4717610eeb164a5a83c321deb6784d26585861f7dd1d8d7d8871ad2f217"
+      },
+      {
+        "id": 15436497288,
+        "name": "primula-attrition",
+        "digest": "sha256:5df0b27b8994d1daaf3ffae9822e6053cd141bca63f0115266f99eb2a82b42bd"
+      }
+    ]
+  },
+  "source_doi": "10.1093/aobpla/ply059",
+  "allocated": 1600,
+  "retained": 1485,
+  "retained_by_arm": {
+    "open": 739,
+    "supplemented": 746
+  },
+  "group_mean_tipping_M": 7.7098950077522534,
+  "scenarios": [
+    {
+      "M": 0,
+      "group_mean_gap_bounds": [
+        0.6451521937851179,
+        0.6451521937851179
+      ],
+      "all_cells_negative": true,
+      "all_between_site_pairs_positive": true,
+      "site_pair_bounds": {
+        "PNP1 minus BGTC1": [
+          0.7226690899514092,
+          0.7226690899514092
+        ],
+        "PNP1 minus BGTC2": [
+          0.6072994557500491,
+          0.6072994557500491
+        ],
+        "PNP2 minus BGTC1": [
+          0.6830049318201867,
+          0.6830049318201867
+        ],
+        "PNP2 minus BGTC2": [
+          0.5676352976188266,
+          0.5676352976188266
+        ]
+      },
+      "cells": [
+        {
+          "site": "BGTC1",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.0645737902856918,
+            -1.0645737902856918
+          ]
+        },
+        {
+          "site": "BGTC1",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.1699696322454287,
+            -1.1699696322454287
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -0.894241851861825,
+            -0.894241851861825
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.1095623022665753,
+            -1.1095623022665753
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.4318722732544779,
+            -0.4318722732544779
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.35733296937382425,
+            -0.35733296937382425
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.555194706834508,
+            -0.555194706834508
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.3133388520562393,
+            -0.3133388520562393
+          ]
+        }
+      ]
+    },
+    {
+      "M": 1,
+      "group_mean_gap_bounds": [
+        0.5409555452888213,
+        0.8465371205193701
+      ],
+      "all_cells_negative": true,
+      "all_between_site_pairs_positive": true,
+      "site_pair_bounds": {
+        "PNP1 minus BGTC1": [
+          0.6554460416749479,
+          0.8374559804511876
+        ],
+        "PNP1 minus BGTC2": [
+          0.4828197140792072,
+          0.7914627363296527
+        ],
+        "PNP2 minus BGTC1": [
+          0.5990913764984356,
+          0.9016115047090874
+        ],
+        "PNP2 minus BGTC2": [
+          0.4264650489026949,
+          0.8556182605875524
+        ]
+      },
+      "cells": [
+        {
+          "site": "BGTC1",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.0950329977704003,
+            -1.0645737902856918
+          ]
+        },
+        {
+          "site": "BGTC1",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.200428839730137,
+            -1.1699696322454287
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -0.9996023675196513,
+            -0.8740391445443055
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.2038729817378164,
+            -1.0152516227953339
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.5044429660893133,
+            -0.30403890174459286
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.41920837309191167,
+            -0.31651097485356916
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.6064880012220586,
+            -0.3067333475360084
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.42987266831219084,
+            -0.18550548054635438
+          ]
+        }
+      ]
+    },
+    {
+      "M": 2,
+      "group_mean_gap_bounds": [
+        0.44469103038164715,
+        1.0228707262795997
+      ],
+      "all_cells_negative": true,
+      "all_between_site_pairs_positive": true,
+      "site_pair_bounds": {
+        "PNP1 minus BGTC1": [
+          0.5924822633760526,
+          0.9432894819228742
+        ],
+        "PNP1 minus BGTC2": [
+          0.36686577401169596,
+          0.9584813735824836
+        ],
+        "PNP2 minus BGTC1": [
+          0.5225162867515982,
+          1.0872600789767157
+        ],
+        "PNP2 minus BGTC2": [
+          0.2968997973872416,
+          1.1024519706363252
+        ]
+      },
+      "cells": [
+        {
+          "site": "BGTC1",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.1245918000119446,
+            -1.0645737902856918
+          ]
+        },
+        {
+          "site": "BGTC1",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.2299876419716815,
+            -1.1699696322454287
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.094912547323976,
+            -0.8542365172481258
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.2900506779788687,
+            -0.9290739265542816
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.5721016145631279,
+            -0.1907102164375897
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.47747728121588756,
+            -0.2772902617002878
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.6552781653914905,
+            -0.10788248879084321
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.5342326836364336,
+            -0.07217679523935121
+          ]
+        }
+      ]
+    },
+    {
+      "M": 3,
+      "group_mean_gap_bounds": [
+        0.35514226081538347,
+        1.180587301888722
+      ],
+      "all_cells_negative": false,
+      "all_between_site_pairs_positive": true,
+      "site_pair_bounds": {
+        "PNP1 minus BGTC1": [
+          0.5332675678182444,
+          1.0417610989517003
+        ],
+        "PNP1 minus BGTC2": [
+          0.25827366440707644,
+          1.1114169443419537
+        ],
+        "PNP2 minus BGTC1": [
+          0.4520108572236907,
+          1.2497576594354904
+        ],
+        "PNP2 minus BGTC2": [
+          0.1770169538125228,
+          1.3194135048257438
+        ]
+      },
+      "cells": [
+        {
+          "site": "BGTC1",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.153301905894376,
+            -1.0645737902856918
+          ]
+        },
+        {
+          "site": "BGTC1",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.2586977478541128,
+            -1.1699696322454287
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.181923924313606,
+            -0.8348184313910243
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.3693874202153897,
+            -0.8497371843177605
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.6354712284957174,
+            -0.0889275221276475
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.5325370583989147,
+            -0.23954993371744082
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.7017981810263835,
+            0.05790976605190095
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.6287235270573559,
+            0.029605899070591114
+          ]
+        }
+      ]
+    },
+    {
+      "M": 5,
+      "group_mean_gap_bounds": [
+        0.19261007808521535,
+        1.4551346866432098
+      ],
+      "all_cells_negative": false,
+      "all_between_site_pairs_positive": false,
+      "site_pair_bounds": {
+        "PNP1 minus BGTC1": [
+          0.4244603129007123,
+          1.2210157122053393
+        ],
+        "PNP1 minus BGTC2": [
+          0.05961111486292725,
+          1.3836722509613881
+        ],
+        "PNP2 minus BGTC1": [
+          0.3256090413075037,
+          1.5265971223250312
+        ],
+        "PNP2 minus BGTC2": [
+          -0.03924015673028136,
+          1.68925366108108
+        ]
+      },
+      "cells": [
+        {
+          "site": "BGTC1",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.2083616830774033,
+            -1.0645737902856918
+          ]
+        },
+        {
+          "site": "BGTC1",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.3137575250371405,
+            -1.1699696322454287
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.3360746041408642,
+            -0.7970781034081772
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.5113576814857772,
+            -0.7077669230473733
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.751303044020839,
+            0.08800318603143062
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.6343197527088572,
+            -0.1680909697352958
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.7888095580160132,
+            0.32453842930584953
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.7945157819001002,
+            0.20653660722966932
+          ]
+        }
+      ]
+    },
+    {
+      "M": 10,
+      "group_mean_gap_bounds": [
+        -0.14376993225327883,
+        1.990876700540084
+      ],
+      "all_cells_negative": false,
+      "all_between_site_pairs_positive": false,
+      "site_pair_bounds": {
+        "PNP1 minus BGTC1": [
+          0.19526482605284345,
+          1.5963991776522812
+        ],
+        "PNP1 minus BGTC2": [
+          -0.35678214342055115,
+          1.928979398785311
+        ],
+        "PNP2 minus BGTC1": [
+          0.06924227891399348,
+          2.052774002294857
+        ],
+        "PNP2 minus BGTC2": [
+          -0.4828046905594011,
+          2.385354223427887
+        ]
+      },
+      "cells": [
+        {
+          "site": "BGTC1",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.3340498982409001,
+            -1.0645737902856918
+          ]
+        },
+        {
+          "site": "BGTC1",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.439445740200637,
+            -1.1699696322454287
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "L",
+          "guild": "fly",
+          "bounds": [
+            -1.641456253692046,
+            -0.7085247060667321
+          ]
+        },
+        {
+          "site": "BGTC2",
+          "morph": "S",
+          "guild": "fly",
+          "bounds": [
+            -1.797199827015551,
+            -0.42192477751759944
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.9930229809079842,
+            0.42832899196863367
+          ]
+        },
+        {
+          "site": "PNP1",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -0.8509907895174496,
+            -0.009026275105608533
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "L",
+          "guild": "bee",
+          "bounds": [
+            -0.9780515576545415,
+            0.7851899529813047
+          ]
+        },
+        {
+          "site": "PNP2",
+          "morph": "S",
+          "guild": "bee",
+          "bounds": [
+            -1.118007307048592,
+            0.5468624131668721
+          ]
+        }
+      ]
+    }
+  ],
+  "scope": "Source Tables 3 and 4, 100 assigned per arm per morph per population in Methods. Assume Table 3 sample counts apply to Table 4 means; source individual data still needed. Missing-group mean total seeds hypothetically in [0,M*observed same-cell mean], independent across cells and arms. Deterministic bounds conditional on observed means, not confidence intervals or plausible distribution of missingness. Two locations confounded with guild. No individual-level refit or causal guild claim."
+}
