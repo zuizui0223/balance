@@ -17,7 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - run: python -m pip install numpy==2.2.6 scipy==1.14.1 openpyxl==3.1.5 statsmodels==0.14.4
+      - run: python -m pip install numpy==2.2.6 scipy==1.14.1 openpyxl==3.1.5 statsmodels==0.14.4 pandas==2.2.3 python-dateutil==2.9.0.post0 patsy==1.0.1
       - run: python -m scripts.fit_primula_raw_budget --out artifacts/primula_raw_budget
       - uses: actions/upload-artifact@v4
         with:
