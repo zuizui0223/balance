@@ -1,0 +1,2012 @@
+{
+  "execution": {
+    "run": 46836027322,
+    "job": 143304568386,
+    "head": "095206adc5ca7a1690cd03e31d595ee7cf9ef6df",
+    "artifact_id": 15582028677,
+    "artifact_digest": "sha256:9d0ab2b67d933750fcb3ae1e3aeba1071003e5a7c16f7667daa6cae596384f73"
+  },
+  "provenance": {
+    "verified_original_readout": "results/primula_route_population/VERIFIED_ORIGINAL_PLANT_BUDGET_20261201.json",
+    "original_source_sha256": "5381b8490dc38e9467be2cd5ce8590e9b541cbe7c9c2ab4b6c3ea829cd044988",
+    "original_fit_run": 46542028428
+  },
+  "census_scope": {
+    "sources": [
+      {
+        "doi": "10.1038/srep07721",
+        "year": 2015,
+        "url": "https://www.nature.com/articles/srep07721",
+        "grain": "single-flower visits and separate six-population natural fecundity; 2011–2012",
+        "reported": {
+          "robbery_seed_set": "S only",
+          "syrphid_seed_output_L_over_S": "approximately fourfold",
+          "legitimate_bumblebee_morph_tests": "no detected difference, not equivalence",
+          "natural_fecundity": "L greater in B1/B3; S greater in N1/N2/PNP; no detected difference B2"
+        }
+      },
+      {
+        "doi": "10.1093/aobpla/ply059",
+        "year": 2018,
+        "url": "https://academic.oup.com/aobpla/article/10/5/ply059/5113273",
+        "grain": "2017 census, 16.5 hours per population, pollinator counts per plot/hour",
+        "count_definition": "Only visitors contacting upper-position sexual organs (L stigma or S anthers) were considered. No total lower-route robbery exposure or morph-specific visit frequency in recovered workbook.",
+        "dominant_count_share": {
+          "BGTC1": {
+            "guild": "syrphid",
+            "fraction": 0.825
+          },
+          "BGTC2": {
+            "guild": "syrphid",
+            "fraction": 0.894
+          },
+          "PNP1": {
+            "guild": "bumblebee",
+            "fraction": 0.959
+          },
+          "PNP2": {
+            "guild": "bumblebee",
+            "fraction": 0.91
+          }
+        }
+      }
+    ],
+    "scope": "Published source descriptions and exact printed proportions, not row-level census. Earlier six-population outcome pattern is prior art, not independent validation; the later four populations are from the same two geographic areas and selected for pollinator dominance. Do not equate upper-contact census share with per-flower visit shares or the proportion of robbing visits."
+  },
+  "stages": {
+    "display": {
+      "sites": {
+        "BGTC1": {
+          "shared": {
+            "estimate": -0.06715943139451186,
+            "variance_independent_cells": 0.0010875741943810438,
+            "variance_Cauchy_upper_cells": 0.002154635340423996,
+            "normal95_independent_cells": [
+              -0.13179588768787906,
+              -0.002522975101144659
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.1581371370912981,
+              0.023818274302274373
+            ],
+            "weights": {
+              "BGTC1/L": 0.5,
+              "BGTC1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.07126597589876127,
+            "variance_independent_cells": 0.004350296777524175,
+            "variance_Cauchy_upper_cells": 0.008618541361695984,
+            "normal95_independent_cells": [
+              -0.05800693668797313,
+              0.20053888848549567
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.1106894354948112,
+              0.25322138729233373
+            ],
+            "weights": {
+              "BGTC1/L": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "BGTC2": {
+          "shared": {
+            "estimate": -0.014399674156697184,
+            "variance_independent_cells": 0.0014297215405932862,
+            "variance_Cauchy_upper_cells": 0.0028588093592159564,
+            "normal95_independent_cells": [
+              -0.08850916358449228,
+              0.05970981527109791
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.11919470471465377,
+              0.0903953564012594
+            ],
+            "weights": {
+              "BGTC2/L": 0.5,
+              "BGTC2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": -0.21655437791905197,
+            "variance_independent_cells": 0.005718886162373145,
+            "variance_Cauchy_upper_cells": 0.011435237436863826,
+            "normal95_independent_cells": [
+              -0.3647733567746422,
+              -0.06833539906346178
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.42614443903496513,
+              -0.006964316803138804
+            ],
+            "weights": {
+              "BGTC2/L": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP1": {
+          "shared": {
+            "estimate": 0.003085185315440331,
+            "variance_independent_cells": 0.0013973506001937084,
+            "variance_Cauchy_upper_cells": 0.002774514660912882,
+            "normal95_independent_cells": [
+              -0.07018052828045902,
+              0.07635089891133968
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.10015329499742054,
+              0.1063236656283012
+            ],
+            "weights": {
+              "PNP1/L": 0.5,
+              "PNP1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": -0.07953041493241564,
+            "variance_independent_cells": 0.005589402400774834,
+            "variance_Cauchy_upper_cells": 0.011098058643651529,
+            "normal95_independent_cells": [
+              -0.22606184212421435,
+              0.06700101225938307
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.2860073755581374,
+              0.1269465456933061
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "PNP1/S": -1
+            }
+          }
+        },
+        "PNP2": {
+          "shared": {
+            "estimate": 0.04973612813979189,
+            "variance_independent_cells": 0.0015660145435100145,
+            "variance_Cauchy_upper_cells": 0.003132007152997257,
+            "normal95_independent_cells": [
+              -0.02782533382104166,
+              0.12729759010062544
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.059951959200440316,
+              0.1594242154800241
+            ],
+            "weights": {
+              "PNP2/L": 0.5,
+              "PNP2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": -0.07315891670819319,
+            "variance_independent_cells": 0.006264058174040058,
+            "variance_Cauchy_upper_cells": 0.012528028611989027,
+            "normal95_independent_cells": [
+              -0.2282818406298603,
+              0.08196400721347391
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.29253509138865763,
+              0.14621725797227123
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "PNP2/S": -1
+            }
+          }
+        }
+      },
+      "PNP_minus_BGTC_by_morph": {
+        "L": {
+          "estimate": 0.0653399770981411,
+          "variance_independent_cells": 0.002701691142317573,
+          "variance_Cauchy_upper_cells": 0.010776091181262382,
+          "normal95_independent_cells": [
+            -0.03653462851801345,
+            0.16721458271429565
+          ],
+          "normal95_Cauchy_upper_cells": [
+            -0.13811987280071378,
+            0.268799826996996
+          ],
+          "weights": {
+            "BGTC1/L": -0.5,
+            "BGTC2/L": -0.5,
+            "PNP1/L": 0.5,
+            "PNP2/L": 0.5
+          }
+        },
+        "S": {
+          "estimate": 0.06904044190830017,
+          "variance_independent_cells": 0.0027789697363604796,
+          "variance_Cauchy_upper_cells": 0.010965426273733493,
+          "normal95_independent_cells": [
+            -0.03428089086564344,
+            0.17236177468224378
+          ],
+          "normal95_Cauchy_upper_cells": [
+            -0.13619901210068086,
+            0.2742798959172812
+          ],
+          "weights": {
+            "BGTC1/S": -0.5,
+            "BGTC2/S": -0.5,
+            "PNP1/S": 0.5,
+            "PNP2/S": 0.5
+          }
+        }
+      },
+      "PNP_minus_BGTC_shared": {
+        "estimate": 0.06719020950322063,
+        "variance_independent_cells": 0.001370165219669513,
+        "variance_Cauchy_upper_cells": 0.010870552621501713,
+        "normal95_independent_cells": [
+          -0.005359313368454785,
+          0.13973973237489606
+        ],
+        "normal95_Cauchy_upper_cells": [
+          -0.1371594424506973,
+          0.2715398614571386
+        ],
+        "weights": {
+          "BGTC1/L": -0.25,
+          "BGTC1/S": -0.25,
+          "BGTC2/L": -0.25,
+          "BGTC2/S": -0.25,
+          "PNP1/L": 0.25,
+          "PNP1/S": 0.25,
+          "PNP2/L": 0.25,
+          "PNP2/S": 0.25
+        }
+      },
+      "BGTC_minus_PNP_L_minus_S": {
+        "estimate": 0.0037004648101590654,
+        "variance_independent_cells": 0.005480660878678052,
+        "variance_Cauchy_upper_cells": 0.04348221048600685,
+        "normal95_independent_cells": [
+          -0.14139858093319177,
+          0.1487995105535099
+        ],
+        "normal95_Cauchy_upper_cells": [
+          -0.4049988390976768,
+          0.41239976871799494
+        ],
+        "weights": {
+          "BGTC1/L": 0.5,
+          "BGTC1/S": -0.5,
+          "BGTC2/L": 0.5,
+          "BGTC2/S": -0.5,
+          "PNP1/L": -0.5,
+          "PNP1/S": 0.5,
+          "PNP2/L": -0.5,
+          "PNP2/S": 0.5
+        }
+      },
+      "cross_population_pairs": {
+        "PNP1 minus BGTC1": {
+          "L": {
+            "estimate": -0.005153578705636264,
+            "variance_independent_cells": 0.004916997104858127,
+            "variance_Cauchy_upper_cells": 0.00982634088452945,
+            "normal95_independent_cells": [
+              -0.14258880672154464,
+              0.13228164931027211
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.1994406957927529,
+              0.18913353838148037
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.14564281212554064,
+            "variance_independent_cells": 0.005022702073440881,
+            "variance_Cauchy_upper_cells": 0.0098119963722192,
+            "normal95_independent_cells": [
+              0.0067381571144930485,
+              0.28454746713658824
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.048502442806636875,
+              0.33978806705771814
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP1 minus BGTC2": {
+          "L": {
+            "estimate": 0.08599684096545568,
+            "variance_independent_cells": 0.00509569681811117,
+            "variance_Cauchy_upper_cells": 0.010171224109557729,
+            "normal95_independent_cells": [
+              -0.053913521372421724,
+              0.22590720330333308
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.11167040106750559,
+              0.28366408299841694
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": -0.05102712202118065,
+            "variance_independent_cells": 0.006212591745036808,
+            "variance_Cauchy_upper_cells": 0.012416757800407286,
+            "normal95_independent_cells": [
+              -0.2055114751393627,
+              0.10345723109700139
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.2694269017298543,
+              0.16737265768749296
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC1": {
+          "L": {
+            "estimate": 0.04468311323082652,
+            "variance_independent_cells": 0.005711067751159123,
+            "variance_Cauchy_upper_cells": 0.011398427817241551,
+            "normal95_independent_cells": [
+              -0.10343451430982772,
+              0.19280074077148077
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.16456934453392197,
+              0.253935570995575
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.18910800583778098,
+            "variance_independent_cells": 0.00490328720040511,
+            "variance_Cauchy_upper_cells": 0.009604265789159109,
+            "normal95_independent_cells": [
+              0.0518645146755666,
+              0.3263514969999953
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.002971122471507437,
+              0.3811871341470694
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC2": {
+          "L": {
+            "estimate": 0.13583353290191846,
+            "variance_independent_cells": 0.005889767464412166,
+            "variance_Cauchy_upper_cells": 0.011769647246148953,
+            "normal95_independent_cells": [
+              -0.014583551161040903,
+              0.28625061696487786
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.07679904980867464,
+              0.34846611561251156
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": -0.007561928308940313,
+            "variance_independent_cells": 0.006093176872001036,
+            "variance_Cauchy_upper_cells": 0.012182936650348907,
+            "normal95_independent_cells": [
+              -0.16055437270080503,
+              0.1454305160829244
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.2238955813947248,
+              0.20877172477684416
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        }
+      }
+    },
+    "conversion": {
+      "sites": {
+        "BGTC1": {
+          "shared": {
+            "estimate": -0.7012735714894958,
+            "variance_independent_cells": 0.000997212920386124,
+            "variance_Cauchy_upper_cells": 0.0019651974668654683,
+            "normal95_independent_cells": [
+              -0.7631666435503284,
+              -0.6393804994286632
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.7881598485618626,
+              -0.6143872944171289
+            ],
+            "weights": {
+              "BGTC1/L": 0.5,
+              "BGTC1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": -0.0891507079926891,
+            "variance_independent_cells": 0.003988851681544496,
+            "variance_Cauchy_upper_cells": 0.007860789867461873,
+            "normal95_independent_cells": [
+              -0.21293685211435442,
+              0.03463543612897624
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.2629232621374228,
+              0.08462184615204463
+            ],
+            "weights": {
+              "BGTC1/L": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "BGTC2": {
+          "shared": {
+            "estimate": -0.7004916551208908,
+            "variance_independent_cells": 0.0016290697158745481,
+            "variance_Cauchy_upper_cells": 0.0032458303484535,
+            "normal95_independent_cells": [
+              -0.7795992036202088,
+              -0.6213841066215728
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.8121550941801612,
+              -0.5888282160616205
+            ],
+            "weights": {
+              "BGTC2/L": 0.5,
+              "BGTC2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.2972300683779756,
+            "variance_independent_cells": 0.006516278863498193,
+            "variance_Cauchy_upper_cells": 0.012983321393814,
+            "normal95_independent_cells": [
+              0.13901497137933955,
+              0.45544516537661167
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.07390319025943493,
+              0.5205569464965163
+            ],
+            "weights": {
+              "BGTC2/L": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP1": {
+          "shared": {
+            "estimate": -0.185555586824925,
+            "variance_independent_cells": 0.0010822981786557404,
+            "variance_Cauchy_upper_cells": 0.0021327931802540526,
+            "normal95_independent_cells": [
+              -0.250035071042917,
+              -0.12107610260693301
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.27607098427200694,
+              -0.09504018937784307
+            ],
+            "weights": {
+              "PNP1/L": 0.5,
+              "PNP1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": -0.00019316653527556849,
+            "variance_independent_cells": 0.0043291927146229614,
+            "variance_Cauchy_upper_cells": 0.00853117272101621,
+            "normal95_independent_cells": [
+              -0.12915213497125957,
+              0.12876580190070844
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.18122396142943945,
+              0.1808376283588883
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "PNP1/S": -1
+            }
+          }
+        },
+        "PNP2": {
+          "shared": {
+            "estimate": -0.2741849692047106,
+            "variance_independent_cells": 0.0009056669191170005,
+            "variance_Cauchy_upper_cells": 0.0018093040779157427,
+            "normal95_independent_cells": [
+              -0.33316871421172817,
+              -0.215201224197693
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.35755383095433074,
+              -0.19081610745509042
+            ],
+            "weights": {
+              "PNP2/L": 0.5,
+              "PNP2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.06218416223663675,
+            "variance_independent_cells": 0.003622667676468002,
+            "variance_Cauchy_upper_cells": 0.007237216311662971,
+            "normal95_independent_cells": [
+              -0.055783327777398445,
+              0.18015165225067195
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.10455356126260357,
+              0.22892188573587707
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "PNP2/S": -1
+            }
+          }
+        }
+      },
+      "PNP_minus_BGTC_by_morph": {
+        "L": {
+          "estimate": 0.43449024411939413,
+          "variance_independent_cells": 0.002247870633102965,
+          "variance_Cauchy_upper_cells": 0.00885200563105771,
+          "normal95_independent_cells": [
+            0.34156499205456153,
+            0.5274154961842267
+          ],
+          "normal95_Cauchy_upper_cells": [
+            0.25008684091798705,
+            0.6188936473208012
+          ],
+          "weights": {
+            "BGTC1/L": -0.5,
+            "BGTC2/L": -0.5,
+            "PNP1/L": 0.5,
+            "PNP2/L": 0.5
+          }
+        },
+        "S": {
+          "estimate": 0.5075344264613569,
+          "variance_independent_cells": 0.0023663771009304483,
+          "variance_Cauchy_upper_cells": 0.00920366394764398,
+          "normal95_independent_cells": [
+            0.4121911509383403,
+            0.6028777019843736
+          ],
+          "normal95_Cauchy_upper_cells": [
+            0.31950385433442463,
+            0.6955649985882892
+          ],
+          "weights": {
+            "BGTC1/S": -0.5,
+            "BGTC2/S": -0.5,
+            "PNP1/S": 0.5,
+            "PNP2/S": 0.5
+          }
+        }
+      },
+      "PNP_minus_BGTC_shared": {
+        "estimate": 0.4710123352903755,
+        "variance_independent_cells": 0.0011535619335083533,
+        "variance_Cauchy_upper_cells": 0.009026978581134876,
+        "normal95_independent_cells": [
+          0.4044438692971394,
+          0.5375808012836116
+        ],
+        "normal95_Cauchy_upper_cells": [
+          0.28479534762620584,
+          0.6572293229545452
+        ],
+        "weights": {
+          "BGTC1/L": -0.25,
+          "BGTC1/S": -0.25,
+          "BGTC2/L": -0.25,
+          "BGTC2/S": -0.25,
+          "PNP1/L": 0.25,
+          "PNP1/S": 0.25,
+          "PNP2/L": 0.25,
+          "PNP2/S": 0.25
+        }
+      },
+      "BGTC_minus_PNP_L_minus_S": {
+        "estimate": 0.07304418234196267,
+        "variance_independent_cells": 0.004614247734033413,
+        "variance_Cauchy_upper_cells": 0.036107914324539504,
+        "normal95_independent_cells": [
+          -0.06009274964450956,
+          0.2061811143284349
+        ],
+        "normal95_Cauchy_upper_cells": [
+          -0.2993897929863766,
+          0.44547815767030197
+        ],
+        "weights": {
+          "BGTC1/L": 0.5,
+          "BGTC1/S": -0.5,
+          "BGTC2/L": 0.5,
+          "BGTC2/S": -0.5,
+          "PNP1/L": -0.5,
+          "PNP1/S": 0.5,
+          "PNP2/L": -0.5,
+          "PNP2/S": 0.5
+        }
+      },
+      "cross_population_pairs": {
+        "PNP1 minus BGTC1": {
+          "L": {
+            "estimate": 0.5601967553932774,
+            "variance_independent_cells": 0.004200573629653377,
+            "variance_Cauchy_upper_cells": 0.008234804749805489,
+            "normal95_independent_cells": [
+              0.4331678979568385,
+              0.6872256128297163
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.3823382067012503,
+              0.7380553040853045
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.47123921393586393,
+            "variance_independent_cells": 0.0041174707665140794,
+            "variance_Cauchy_upper_cells": 0.008150409474944328,
+            "normal95_independent_cells": [
+              0.3454731835660708,
+              0.597005244305657
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.29429441358899344,
+              0.6481840142827344
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP1 minus BGTC2": {
+          "L": {
+            "estimate": 0.36622445083934024,
+            "variance_independent_cells": 0.005543852201998857,
+            "variance_Cauchy_upper_cells": 0.011085007732468464,
+            "normal95_independent_cells": [
+              0.22029131566438057,
+              0.5121575860143
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.15986893060459206,
+              0.5725799710740884
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.6636476857525915,
+            "variance_independent_cells": 0.005301619376122297,
+            "variance_Cauchy_upper_cells": 0.010205719840990286,
+            "normal95_independent_cells": [
+              0.5209383569882535,
+              0.8063570145169294
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.46564553297463507,
+              0.8616498385305479
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC1": {
+          "L": {
+            "estimate": 0.5027560373994481,
+            "variance_independent_cells": 0.003447630330413002,
+            "variance_Cauchy_upper_cells": 0.006869895425012073,
+            "normal95_independent_cells": [
+              0.3876737627292903,
+              0.6178383120696058
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.34030475123138215,
+              0.665207323567514
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.35142116717012223,
+            "variance_independent_cells": 0.004163889027599496,
+            "variance_Cauchy_upper_cells": 0.008253376106655401,
+            "normal95_independent_cells": [
+              0.22494821261673334,
+              0.4778941217235111
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.17336217569421408,
+              0.5294801586460304
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC2": {
+          "L": {
+            "estimate": 0.30878373284551086,
+            "variance_independent_cells": 0.0047909089027584825,
+            "variance_Cauchy_upper_cells": 0.009491507998567282,
+            "normal95_independent_cells": [
+              0.1731220976510183,
+              0.44444536804000345
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.11783547513472387,
+              0.49973199055629786
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.5438296389868498,
+            "variance_independent_cells": 0.005348037637207713,
+            "variance_Cauchy_upper_cells": 0.010320901579708804,
+            "normal95_independent_cells": [
+              0.40049692689761407,
+              0.6871623510760855
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.3447132950798557,
+              0.7429459828938438
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        }
+      }
+    },
+    "fill": {
+      "sites": {
+        "BGTC1": {
+          "shared": {
+            "estimate": -0.3793745028706308,
+            "variance_independent_cells": 0.0005880728093109562,
+            "variance_Cauchy_upper_cells": 0.0011759014304527837,
+            "normal95_independent_cells": [
+              -0.42690404610994614,
+              -0.33184495963131544
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.44658444947289855,
+              -0.31216455626836304
+            ],
+            "weights": {
+              "BGTC1/L": 0.5,
+              "BGTC1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.1233089237397973,
+            "variance_independent_cells": 0.0023522912372438247,
+            "variance_Cauchy_upper_cells": 0.004703605721811135,
+            "normal95_independent_cells": [
+              0.028249837261166616,
+              0.21836801021842797
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.011110969464738246,
+              0.2577288169443328
+            ],
+            "weights": {
+              "BGTC1/L": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "BGTC2": {
+          "shared": {
+            "estimate": -0.32950897958260605,
+            "variance_independent_cells": 0.0012812432375914897,
+            "variance_Cauchy_upper_cells": 0.002514950554307405,
+            "normal95_independent_cells": [
+              -0.3996648284941582,
+              -0.2593531306710539
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.4277997675052479,
+              -0.2312181916599642
+            ],
+            "weights": {
+              "BGTC2/L": 0.5,
+              "BGTC2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.04904618723309584,
+            "variance_independent_cells": 0.005124972950365959,
+            "variance_Cauchy_upper_cells": 0.01005980221722962,
+            "normal95_independent_cells": [
+              -0.09126551059000837,
+              0.18935788505620005
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.14753538861218787,
+              0.24562776307837955
+            ],
+            "weights": {
+              "BGTC2/L": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP1": {
+          "shared": {
+            "estimate": -0.19506434188287614,
+            "variance_independent_cells": 0.0003284279246089492,
+            "variance_Cauchy_upper_cells": 0.0006542183141048245,
+            "normal95_independent_cells": [
+              -0.2305839470038697,
+              -0.15954473676188258
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.24519569647636003,
+              -0.14493298728939225
+            ],
+            "weights": {
+              "PNP1/L": 0.5,
+              "PNP1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.08149587945484171,
+            "variance_independent_cells": 0.0013137116984357968,
+            "variance_Cauchy_upper_cells": 0.002616873256419298,
+            "normal95_independent_cells": [
+              0.010456669212854569,
+              0.15253508969682886
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.018766829732126067,
+              0.1817585886418095
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "PNP1/S": -1
+            }
+          }
+        },
+        "PNP2": {
+          "shared": {
+            "estimate": -0.10556815886582749,
+            "variance_independent_cells": 0.00033373072144905584,
+            "variance_Cauchy_upper_cells": 0.0006639403827982128,
+            "normal95_independent_cells": [
+              -0.14137336552138374,
+              -0.06976295221027123
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.15607063048767217,
+              -0.055065687243982794
+            ],
+            "weights": {
+              "PNP2/L": 0.5,
+              "PNP2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": -0.04501749758016782,
+            "variance_independent_cells": 0.0013349228857962234,
+            "variance_Cauchy_upper_cells": 0.0026557615311928514,
+            "normal95_independent_cells": [
+              -0.11662791089128031,
+              0.026592915730944675
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.1460224408238572,
+              0.05598744566352157
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "PNP2/S": -1
+            }
+          }
+        }
+      },
+      "PNP_minus_BGTC_by_morph": {
+        "L": {
+          "estimate": 0.1701563085777118,
+          "variance_independent_cells": 0.001087789908788324,
+          "variance_Cauchy_upper_cells": 0.004137644529614539,
+          "normal95_independent_cells": [
+            0.10551344245795374,
+            0.23479917469746986
+          ],
+          "normal95_Cauchy_upper_cells": [
+            0.044082556054894556,
+            0.2962300611005291
+          ],
+          "weights": {
+            "BGTC1/L": -0.5,
+            "BGTC2/L": -0.5,
+            "PNP1/L": 0.5,
+            "PNP2/L": 0.5
+          }
+        },
+        "S": {
+          "estimate": 0.23809467312682142,
+          "variance_independent_cells": 0.001443684784172127,
+          "variance_Cauchy_upper_cells": 0.005106661535154116,
+          "normal95_independent_cells": [
+            0.16362417125890116,
+            0.3125651749947417
+          ],
+          "normal95_Cauchy_upper_cells": [
+            0.09803386490940044,
+            0.3781554813442424
+          ],
+          "weights": {
+            "BGTC1/S": -0.5,
+            "BGTC2/S": -0.5,
+            "PNP1/S": 0.5,
+            "PNP2/S": 0.5
+          }
+        }
+      },
+      "PNP_minus_BGTC_shared": {
+        "estimate": 0.2041254908522666,
+        "variance_independent_cells": 0.0006328686732401126,
+        "variance_Cauchy_upper_cells": 0.004609421038099368,
+        "normal95_independent_cells": [
+          0.15481890967734413,
+          0.2534320720271891
+        ],
+        "normal95_Cauchy_upper_cells": [
+          0.0710582104821475,
+          0.3371927712223857
+        ],
+        "weights": {
+          "BGTC1/L": -0.25,
+          "BGTC1/S": -0.25,
+          "BGTC2/L": -0.25,
+          "BGTC2/S": -0.25,
+          "PNP1/L": 0.25,
+          "PNP1/S": 0.25,
+          "PNP2/L": 0.25,
+          "PNP2/S": 0.25
+        }
+      },
+      "BGTC_minus_PNP_L_minus_S": {
+        "estimate": 0.06793836454910962,
+        "variance_independent_cells": 0.0025314746929604504,
+        "variance_Cauchy_upper_cells": 0.018437684152397472,
+        "normal95_independent_cells": [
+          -0.030674797800735315,
+          0.16655152689895455
+        ],
+        "normal95_Cauchy_upper_cells": [
+          -0.1981961961911286,
+          0.33407292528934784
+        ],
+        "weights": {
+          "BGTC1/L": 0.5,
+          "BGTC1/S": -0.5,
+          "BGTC2/L": 0.5,
+          "BGTC2/S": -0.5,
+          "PNP1/L": -0.5,
+          "PNP1/S": 0.5,
+          "PNP2/L": -0.5,
+          "PNP2/S": 0.5
+        }
+      },
+      "cross_population_pairs": {
+        "PNP1 minus BGTC1": {
+          "L": {
+            "estimate": 0.16340363884527687,
+            "variance_independent_cells": 0.001716032135680823,
+            "variance_Cauchy_upper_cells": 0.0033351673681843164,
+            "normal95_independent_cells": [
+              0.08221209504787345,
+              0.24459518264268026
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.05021393920346823,
+              0.2765933384870855
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.20521668313023245,
+            "variance_independent_cells": 0.0019499707999987982,
+            "variance_Cauchy_upper_cells": 0.003842427084999872,
+            "normal95_independent_cells": [
+              0.11866766505520537,
+              0.2917657012052595
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.08372378038053775,
+              0.32670958587992716
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP1 minus BGTC2": {
+          "L": {
+            "estimate": 0.15066948381060286,
+            "variance_independent_cells": 0.0024447419921492615,
+            "variance_Cauchy_upper_cells": 0.004516954993730344,
+            "normal95_independent_cells": [
+              0.053760373351043333,
+              0.24757859427016238
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.01894364502662013,
+              0.28239532259458555
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.11821979158885698,
+            "variance_independent_cells": 0.003993942656652494,
+            "variance_Cauchy_upper_cells": 0.007097330093601264,
+            "normal95_independent_cells": [
+              -0.005645321529180611,
+              0.2420849047068946
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.04689865465941184,
+              0.2833382378371258
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC1": {
+          "L": {
+            "estimate": 0.18964313334482075,
+            "variance_independent_cells": 0.0019064176430040342,
+            "variance_Cauchy_upper_cells": 0.0037749663297477016,
+            "normal95_independent_cells": [
+              0.10406612200039045,
+              0.27522014468925105
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.069221467083169,
+              0.3100647996064725
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.35796955466478586,
+            "variance_independent_cells": 0.0017807964800360136,
+            "variance_Cauchy_upper_cells": 0.0034428923412413714,
+            "normal95_independent_cells": [
+              0.2752600851579912,
+              0.4406790241715805
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.24296638447821267,
+              0.47297272485135905
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC2": {
+          "L": {
+            "estimate": 0.17690897831014674,
+            "variance_independent_cells": 0.0026351274994724726,
+            "variance_Cauchy_upper_cells": 0.005026546576167248,
+            "normal95_independent_cells": [
+              0.07629718090794253,
+              0.27752077571235095
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.037951172906320885,
+              0.3158667837139726
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.2709726631234104,
+            "variance_independent_cells": 0.003824768336689709,
+            "variance_Cauchy_upper_cells": 0.006550393998719903,
+            "normal95_independent_cells": [
+              0.1497592560098065,
+              0.3921860702370143
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.11234394943826312,
+              0.4296013768085577
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        }
+      }
+    },
+    "per_flower": {
+      "sites": {
+        "BGTC1": {
+          "shared": {
+            "estimate": -1.0806480743601266,
+            "variance_independent_cells": 0.0023706893171473015,
+            "variance_Cauchy_upper_cells": 0.004688261933954184,
+            "normal95_independent_cells": [
+              -1.176078181708284,
+              -0.9852179670119692
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -1.2148485406779184,
+              -0.9464476080423346
+            ],
+            "weights": {
+              "BGTC1/L": 0.5,
+              "BGTC1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.03415821574710809,
+            "variance_independent_cells": 0.009482757268589206,
+            "variance_Cauchy_upper_cells": 0.018753047735816736,
+            "normal95_independent_cells": [
+              -0.15670199894920658,
+              0.22501843044342276
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.2342427168884757,
+              0.3025591483826919
+            ],
+            "weights": {
+              "BGTC1/L": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "BGTC2": {
+          "shared": {
+            "estimate": -1.030000634703497,
+            "variance_independent_cells": 0.003412305349657477,
+            "variance_Cauchy_upper_cells": 0.0067625418502268225,
+            "normal95_independent_cells": [
+              -1.1444918155181931,
+              -0.9155094538888007
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -1.191177636911836,
+              -0.8688236324951577
+            ],
+            "weights": {
+              "BGTC2/L": 0.5,
+              "BGTC2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.34627625561107145,
+            "variance_independent_cells": 0.013649221398629908,
+            "variance_Cauchy_upper_cells": 0.02705016740090729,
+            "normal95_independent_cells": [
+              0.117293893981679,
+              0.5752586172404639
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.02392225119439295,
+              0.66863026002775
+            ],
+            "weights": {
+              "BGTC2/L": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP1": {
+          "shared": {
+            "estimate": -0.38061992870780115,
+            "variance_independent_cells": 0.0017217422697694742,
+            "variance_Cauchy_upper_cells": 0.0034394741618586815,
+            "normal95_independent_cells": [
+              -0.46194644362863047,
+              -0.29929341378697183
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.49556599587680683,
+              -0.26567386153879546
+            ],
+            "weights": {
+              "PNP1/L": 0.5,
+              "PNP1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.08130271291956614,
+            "variance_independent_cells": 0.006886969079077897,
+            "variance_Cauchy_upper_cells": 0.013757896647434726,
+            "normal95_independent_cells": [
+              -0.08135031692209246,
+              0.24395574276122475
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.14858942141844522,
+              0.3111948472575775
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "PNP1/S": -1
+            }
+          }
+        },
+        "PNP2": {
+          "shared": {
+            "estimate": -0.37975312807053807,
+            "variance_independent_cells": 0.0015023217219652927,
+            "variance_Cauchy_upper_cells": 0.0029985407674825307,
+            "normal95_independent_cells": [
+              -0.4557209306606088,
+              -0.3037853254804673
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.48707866501518465,
+              -0.2724275911258915
+            ],
+            "weights": {
+              "PNP2/L": 0.5,
+              "PNP2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.017166664656468933,
+            "variance_independent_cells": 0.006009286887861171,
+            "variance_Cauchy_upper_cells": 0.011994163069930123,
+            "normal95_independent_cells": [
+              -0.13476894052367258,
+              0.16910226983661045
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.19748440923282426,
+              0.23181773854576213
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "PNP2/S": -1
+            }
+          }
+        }
+      },
+      "PNP_minus_BGTC_by_morph": {
+        "L": {
+          "estimate": 0.6046465526971059,
+          "variance_independent_cells": 0.004056439536510448,
+          "variance_Cauchy_upper_cells": 0.01605516764844493,
+          "normal95_independent_cells": [
+            0.479816085910586,
+            0.7294770194836258
+          ],
+          "normal95_Cauchy_upper_cells": [
+            0.3563014996341513,
+            0.8529916057600604
+          ],
+          "weights": {
+            "BGTC1/L": -0.5,
+            "BGTC2/L": -0.5,
+            "PNP1/L": 0.5,
+            "PNP2/L": 0.5
+          }
+        },
+        "S": {
+          "estimate": 0.7456290995881784,
+          "variance_independent_cells": 0.004950619122029098,
+          "variance_Cauchy_upper_cells": 0.01887945656726637,
+          "normal95_independent_cells": [
+            0.6077247867686886,
+            0.8835334124076681
+          ],
+          "normal95_Cauchy_upper_cells": [
+            0.4763250800113495,
+            1.0149331191650073
+          ],
+          "weights": {
+            "BGTC1/S": -0.5,
+            "BGTC2/S": -0.5,
+            "PNP1/S": 0.5,
+            "PNP2/S": 0.5
+          }
+        }
+      },
+      "PNP_minus_BGTC_shared": {
+        "estimate": 0.6751378261426422,
+        "variance_independent_cells": 0.002251764664634886,
+        "variance_Cauchy_upper_cells": 0.01743872412228599,
+        "normal95_independent_cells": [
+          0.5821321207634074,
+          0.768143531521877
+        ],
+        "normal95_Cauchy_upper_cells": [
+          0.41631328982275045,
+          0.933962362462534
+        ],
+        "weights": {
+          "BGTC1/L": -0.25,
+          "BGTC1/S": -0.25,
+          "BGTC2/L": -0.25,
+          "BGTC2/S": -0.25,
+          "PNP1/L": 0.25,
+          "PNP1/S": 0.25,
+          "PNP2/L": 0.25,
+          "PNP2/S": 0.25
+        }
+      },
+      "BGTC_minus_PNP_L_minus_S": {
+        "estimate": 0.14098254689107223,
+        "variance_independent_cells": 0.009007058658539544,
+        "variance_Cauchy_upper_cells": 0.06975489648914396,
+        "normal95_independent_cells": [
+          -0.045028863867397434,
+          0.32699395764954187
+        ],
+        "normal95_Cauchy_upper_cells": [
+          -0.3766665257487112,
+          0.6586316195308557
+        ],
+        "weights": {
+          "BGTC1/L": 0.5,
+          "BGTC1/S": -0.5,
+          "BGTC2/L": 0.5,
+          "BGTC2/S": -0.5,
+          "PNP1/L": -0.5,
+          "PNP1/S": 0.5,
+          "PNP2/L": -0.5,
+          "PNP2/S": 0.5
+        }
+      },
+      "cross_population_pairs": {
+        "PNP1 minus BGTC1": {
+          "L": {
+            "estimate": 0.7236003942385543,
+            "variance_independent_cells": 0.007421707304360736,
+            "variance_Cauchy_upper_cells": 0.01484313037012402,
+            "normal95_independent_cells": [
+              0.5547508073603313,
+              0.8924499811167772
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.48481330479059903,
+              0.9623874836865095
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.6764558970660963,
+            "variance_independent_cells": 0.008948019043306367,
+            "variance_Cauchy_upper_cells": 0.01753067142325098,
+            "normal95_independent_cells": [
+              0.49105512392410466,
+              0.861856670208088
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.41694991954045646,
+              0.9359618745917362
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP1 minus BGTC2": {
+          "L": {
+            "estimate": 0.516893934649943,
+            "variance_independent_cells": 0.009207235660990801,
+            "variance_Cauchy_upper_cells": 0.01822659841364011,
+            "normal95_independent_cells": [
+              0.3288268810649979,
+              0.7049609882348882
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.2522871939056314,
+              0.7815006753942546
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.7818674773414485,
+            "variance_independent_cells": 0.011328954816717004,
+            "variance_Cauchy_upper_cells": 0.021537761342661714,
+            "normal95_independent_cells": [
+              0.5732536872653302,
+              0.9904812674175667
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.4942280793310702,
+              1.0695068753518266
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC1": {
+          "L": {
+            "estimate": 0.6923991707442688,
+            "variance_independent_cells": 0.007018522485050993,
+            "variance_Cauchy_upper_cells": 0.014021415040735872,
+            "normal95_independent_cells": [
+              0.5282000078096205,
+              0.8565983336789171
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.46031580536267136,
+              0.9244825361258663
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.709390721834908,
+            "variance_independent_cells": 0.008473521671399385,
+            "variance_Cauchy_upper_cells": 0.016396182225877194,
+            "normal95_independent_cells": [
+              0.5289726391299309,
+              0.8898088045398852
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.4584220806916286,
+              0.9603593629781875
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC2": {
+          "L": {
+            "estimate": 0.4856927111556576,
+            "variance_independent_cells": 0.008804050841681059,
+            "variance_Cauchy_upper_cells": 0.01731476741421124,
+            "normal95_independent_cells": [
+              0.3017894790915766,
+              0.6695959432197386
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.22778969447770364,
+              0.7435957278336116
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.8148023021102602,
+            "variance_independent_cells": 0.01085445744481002,
+            "variance_Cauchy_upper_cells": 0.020278223571047995,
+            "normal95_independent_cells": [
+              0.6106039884658658,
+              1.0190006157546545
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.5357002404822424,
+              1.093904363738278
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        }
+      }
+    },
+    "total": {
+      "sites": {
+        "BGTC1": {
+          "shared": {
+            "estimate": -1.1478075057546393,
+            "variance_independent_cells": 0.004104695977031714,
+            "variance_Cauchy_upper_cells": 0.008205337295626903,
+            "normal95_independent_cells": [
+              -1.2733782848683972,
+              -1.0222367266408814
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -1.325347544424953,
+              -0.9702674670843257
+            ],
+            "weights": {
+              "BGTC1/L": 0.5,
+              "BGTC1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.10542419164587002,
+            "variance_independent_cells": 0.016418783908126858,
+            "variance_Cauchy_upper_cells": 0.03282134918250761,
+            "normal95_independent_cells": [
+              -0.14571736658164575,
+              0.3565657498733858
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.24965588569475716,
+              0.4605042689864972
+            ],
+            "weights": {
+              "BGTC1/L": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "BGTC2": {
+          "shared": {
+            "estimate": -1.0444003088601943,
+            "variance_independent_cells": 0.0054188790457740076,
+            "variance_Cauchy_upper_cells": 0.010729376398647883,
+            "normal95_independent_cells": [
+              -1.1886792079018182,
+              -0.9001214098185704
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -1.2474186765197075,
+              -0.8413819412006811
+            ],
+            "weights": {
+              "BGTC2/L": 0.5,
+              "BGTC2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.12972187769201948,
+            "variance_independent_cells": 0.02167551618309603,
+            "variance_Cauchy_upper_cells": 0.04291750559459153,
+            "normal95_independent_cells": [
+              -0.15883592039122846,
+              0.4182796757752674
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.2763148576270069,
+              0.5357586130110459
+            ],
+            "weights": {
+              "BGTC2/L": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP1": {
+          "shared": {
+            "estimate": -0.3775347433923608,
+            "variance_independent_cells": 0.0035883666904346547,
+            "variance_Cauchy_upper_cells": 0.007137634028579813,
+            "normal95_independent_cells": [
+              -0.494942421483937,
+              -0.2601270653007846
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.5431213587873693,
+              -0.21194812799735233
+            ],
+            "weights": {
+              "PNP1/L": 0.5,
+              "PNP1/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": 0.0017722979871503952,
+            "variance_independent_cells": 0.014353466761738619,
+            "variance_Cauchy_upper_cells": 0.028550536114319253,
+            "normal95_independent_cells": [
+              -0.23304305819600205,
+              0.23658765417030284
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.3294009328028666,
+              0.3329455287771674
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "PNP1/S": -1
+            }
+          }
+        },
+        "PNP2": {
+          "shared": {
+            "estimate": -0.33001699993074585,
+            "variance_independent_cells": 0.0034659030208274537,
+            "variance_Cauchy_upper_cells": 0.006924706397280161,
+            "normal95_independent_cells": [
+              -0.44540384376932235,
+              -0.21463015609216934
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.4931150516375302,
+              -0.16691894822396147
+            ],
+            "weights": {
+              "PNP2/L": 0.5,
+              "PNP2/S": 0.5
+            }
+          },
+          "L_minus_S": {
+            "estimate": -0.05599225205172331,
+            "variance_independent_cells": 0.013863612083309815,
+            "variance_Cauchy_upper_cells": 0.027698825589120644,
+            "normal95_independent_cells": [
+              -0.2867659397288763,
+              0.17478143562542967
+            ],
+            "normal95_Cauchy_upper_cells": [
+              -0.38218835546529206,
+              0.27020385136184544
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "PNP2/S": -1
+            }
+          }
+        }
+      },
+      "PNP_minus_BGTC_by_morph": {
+        "L": {
+          "estimate": 0.6699865297952479,
+          "variance_independent_cells": 0.007283538241190155,
+          "variance_Cauchy_upper_cells": 0.02898908495234778,
+          "normal95_independent_cells": [
+            0.5027160535524784,
+            0.8372570060380173
+          ],
+          "normal95_Cauchy_upper_cells": [
+            0.3362795084516032,
+            1.0036935511388925
+          ],
+          "weights": {
+            "BGTC1/L": -0.5,
+            "BGTC2/L": -0.5,
+            "PNP1/L": 0.5,
+            "PNP2/L": 0.5
+          }
+        },
+        "S": {
+          "estimate": 0.8146695414964791,
+          "variance_independent_cells": 0.009294306492877677,
+          "variance_Cauchy_upper_cells": 0.03671191935160185,
+          "normal95_independent_cells": [
+            0.6257153257210706,
+            1.0036237572718876
+          ],
+          "normal95_Cauchy_upper_cells": [
+            0.43913348940850405,
+            1.1902055935844542
+          ],
+          "weights": {
+            "BGTC1/S": -0.5,
+            "BGTC2/S": -0.5,
+            "PNP1/S": 0.5,
+            "PNP2/S": 0.5
+          }
+        }
+      },
+      "PNP_minus_BGTC_shared": {
+        "estimate": 0.7423280356458635,
+        "variance_independent_cells": 0.004144461183516957,
+        "variance_Cauchy_upper_cells": 0.032736634745432244,
+        "normal95_independent_cells": [
+          0.6161504743663491,
+          0.8685055969253779
+        ],
+        "normal95_Cauchy_upper_cells": [
+          0.3877064989300536,
+          1.0969495723616733
+        ],
+        "weights": {
+          "BGTC1/L": -0.25,
+          "BGTC1/S": -0.25,
+          "BGTC2/L": -0.25,
+          "BGTC2/S": -0.25,
+          "PNP1/L": 0.25,
+          "PNP1/S": 0.25,
+          "PNP2/L": 0.25,
+          "PNP2/S": 0.25
+        }
+      },
+      "BGTC_minus_PNP_L_minus_S": {
+        "estimate": 0.1446830117012312,
+        "variance_independent_cells": 0.01657784473406783,
+        "variance_Cauchy_upper_cells": 0.13094653898172898,
+        "normal95_independent_cells": [
+          -0.10767211085779771,
+          0.39703813426026013
+        ],
+        "normal95_Cauchy_upper_cells": [
+          -0.5645600617303885,
+          0.853926085132851
+        ],
+        "weights": {
+          "BGTC1/L": 0.5,
+          "BGTC1/S": -0.5,
+          "BGTC2/L": 0.5,
+          "BGTC2/S": -0.5,
+          "PNP1/L": -0.5,
+          "PNP1/S": 0.5,
+          "PNP2/L": -0.5,
+          "PNP2/S": 0.5
+        }
+      },
+      "cross_population_pairs": {
+        "PNP1 minus BGTC1": {
+          "L": {
+            "estimate": 0.7184468155329187,
+            "variance_independent_cells": 0.01396477036833842,
+            "variance_Cauchy_upper_cells": 0.027822663873951537,
+            "normal95_independent_cells": [
+              0.48683271770979053,
+              0.9500609133560468
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.39152233258035835,
+              1.045371298485479
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.8220987091916383,
+            "variance_independent_cells": 0.01680748030152706,
+            "variance_Cauchy_upper_cells": 0.03361150298118551,
+            "normal95_independent_cells": [
+              0.5680017917409461,
+              1.0761956266423305
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.46276988401355446,
+              1.181427534369722
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP1 minus BGTC2": {
+          "L": {
+            "estimate": 0.6028907756153989,
+            "variance_independent_cells": 0.014801209815351086,
+            "variance_Cauchy_upper_cells": 0.029379201737280067,
+            "normal95_independent_cells": [
+              0.3644411205472381,
+              0.8413404306835598
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.266945849089299,
+              0.9388357021414988
+            ],
+            "weights": {
+              "PNP1/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.730840355320268,
+            "variance_independent_cells": 0.02122777312948356,
+            "variance_Cauchy_upper_cells": 0.04191470988159836,
+            "normal95_independent_cells": [
+              0.4452784245032413,
+              1.0164022861372948
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.3295753157373245,
+              1.1321053949032116
+            ],
+            "weights": {
+              "PNP1/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC1": {
+          "L": {
+            "estimate": 0.7370822839750968,
+            "variance_independent_cells": 0.01433294314940953,
+            "variance_Cauchy_upper_cells": 0.028601575624550638,
+            "normal95_independent_cells": [
+              0.5024348657327332,
+              0.9717297022174604
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.40561316781390727,
+              1.0685514001362864
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC1/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.8984987276726901,
+            "variance_independent_cells": 0.015949452842027145,
+            "variance_Cauchy_upper_cells": 0.031853779553743945,
+            "normal95_independent_cells": [
+              0.6509726355020865,
+              1.1460248198432939
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.5486916630796836,
+              1.2483057922656966
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC1/S": -1
+            }
+          }
+        },
+        "PNP2 minus BGTC2": {
+          "L": {
+            "estimate": 0.6215262440575771,
+            "variance_independent_cells": 0.015169382596422198,
+            "variance_Cauchy_upper_cells": 0.030179456737584202,
+            "normal95_independent_cells": [
+              0.3801291467686701,
+              0.8629233413464841
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.28103668432284806,
+              0.9620158037923061
+            ],
+            "weights": {
+              "PNP2/L": 1,
+              "BGTC2/L": -1
+            }
+          },
+          "S": {
+            "estimate": 0.8072403738013199,
+            "variance_independent_cells": 0.020369745669983647,
+            "variance_Cauchy_upper_cells": 0.03994909324897314,
+            "normal95_independent_cells": [
+              0.5275091828710723,
+              1.0869715647315674
+            ],
+            "normal95_Cauchy_upper_cells": [
+              0.4154970948034537,
+              1.198983652799186
+            ],
+            "weights": {
+              "PNP2/S": 1,
+              "BGTC2/S": -1
+            }
+          }
+        }
+      }
+    }
+  },
+  "natural_and_hand_pollination_morph_ratios": {
+    "BGTC1": {
+      "C": {
+        "total_seed_L_over_S": 1.0541066202348757,
+        "seed_per_flower_L_over_S": 1.042850810088214
+      },
+      "HP": {
+        "total_seed_L_over_S": 0.9486355509821618,
+        "seed_per_flower_L_over_S": 1.007830409363449
+      }
+    },
+    "BGTC2": {
+      "C": {
+        "total_seed_L_over_S": 1.589237110195194,
+        "seed_per_flower_L_over_S": 1.7114861186717472
+      },
+      "HP": {
+        "total_seed_L_over_S": 1.395890019283197,
+        "seed_per_flower_L_over_S": 1.210563329359775
+      }
+    },
+    "PNP1": {
+      "C": {
+        "total_seed_L_over_S": 1.1034220242853336,
+        "seed_per_flower_L_over_S": 1.1455016777538423
+      },
+      "HP": {
+        "total_seed_L_over_S": 1.101468163575846,
+        "seed_per_flower_L_over_S": 1.0560546909743542
+      }
+    },
+    "PNP2": {
+      "C": {
+        "total_seed_L_over_S": 0.9342263542743824,
+        "seed_per_flower_L_over_S": 1.0358442326284476
+      },
+      "HP": {
+        "total_seed_L_over_S": 0.9880279731469982,
+        "seed_per_flower_L_over_S": 1.0182140011451337
+      }
+    }
+  },
+  "summary": {
+    "cross_population_morph_contrasts": 8,
+    "positive_cross_population_morph_contrasts_upper_working_interval": 8,
+    "opposing_conversion_fill_point_bias_sites": [
+      "BGTC1",
+      "PNP1",
+      "PNP2"
+    ],
+    "natural_seed_per_flower_L_gt_S_sites": 4,
+    "natural_total_seed_L_gt_S_sites": 3
+  },
+  "scope": "Derived from authenticated original 1485-plant fit and its archived joint within-cell bootstrap covariance. No new raw fit. Natural and HP morph ratios are point estimates only; conditional normal working intervals for contrasts of log response ratios use independent cell variance and Cauchy upper bound sensitivity for unknown across-cell covariance. These do not account for missing plants, geographic sampling, normal approximation errors or source dependence. Two locations confounded with dominant upper-contact visitor group; cannot estimate actual route mixture or causal visitor effect. All contrasts post-open, descriptive nominal intervals not simultaneous; no equivalence, male fitness, structural BALANCE or V4 claim."
+}

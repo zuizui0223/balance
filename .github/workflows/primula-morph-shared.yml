@@ -1,0 +1,29 @@
+name: Primula shared versus morph-specific response audit
+on:
+  push:
+    branches: [analysis/primula-morph-shared-1202]
+    paths:
+      - scripts/audit_primula_morph_shared.py
+      - tests/test_primula_morph_shared.py
+      - data/primula_route_population/PRIMULA_ROUTE_OBSERVATION_SCOPE_20261202.json
+      - .github/workflows/primula-morph-shared.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install pytest
+      - run: python -m pytest -q tests/test_primula_morph_shared.py
+      - run: python -m scripts.audit_primula_morph_shared --out artifacts/primula_morph_shared/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: primula-morph-shared
+          path: artifacts/primula_morph_shared/RESULT.json
+          if-no-files-found: error
