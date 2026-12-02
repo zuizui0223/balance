@@ -1,0 +1,42 @@
+{
+  "sources": [
+    {
+      "doi": "10.1038/srep07721",
+      "year": 2015,
+      "url": "https://www.nature.com/articles/srep07721",
+      "grain": "single-flower visits and separate six-population natural fecundity; 2011–2012",
+      "reported": {
+        "robbery_seed_set": "S only",
+        "syrphid_seed_output_L_over_S": "approximately fourfold",
+        "legitimate_bumblebee_morph_tests": "no detected difference, not equivalence",
+        "natural_fecundity": "L greater in B1/B3; S greater in N1/N2/PNP; no detected difference B2"
+      }
+    },
+    {
+      "doi": "10.1093/aobpla/ply059",
+      "year": 2018,
+      "url": "https://academic.oup.com/aobpla/article/10/5/ply059/5113273",
+      "grain": "2017 census, 16.5 hours per population, pollinator counts per plot/hour",
+      "count_definition": "Only visitors contacting upper-position sexual organs (L stigma or S anthers) were considered. No total lower-route robbery exposure or morph-specific visit frequency in recovered workbook.",
+      "dominant_count_share": {
+        "BGTC1": {
+          "guild": "syrphid",
+          "fraction": 0.825
+        },
+        "BGTC2": {
+          "guild": "syrphid",
+          "fraction": 0.894
+        },
+        "PNP1": {
+          "guild": "bumblebee",
+          "fraction": 0.959
+        },
+        "PNP2": {
+          "guild": "bumblebee",
+          "fraction": 0.91
+        }
+      }
+    }
+  ],
+  "scope": "Published source descriptions and exact printed proportions, not row-level census. Earlier six-population outcome pattern is prior art, not independent validation; the later four populations are from the same two geographic areas and selected for pollinator dominance. Do not equate upper-contact census share with per-flower visit shares or the proportion of robbing visits."
+}
