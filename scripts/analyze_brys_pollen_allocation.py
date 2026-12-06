@@ -14,10 +14,13 @@ def num(x):return isinstance(x,(float,int)) and not isinstance(x,bool) and math.
 def load(b):
     w=load_workbook(io.BytesIO(b),read_only=True,data_only=True);rows=list(w.active.values);w.close()
     if list(rows[5][:8])!=HEAD:raise ValueError('source header mismatch')
-    g=collections.defaultdict(list);other=[];invalid=[];mismatch=[]
+    g=collections.defaultdict(list);other=[];invalid=[];mismatch=[];habitat_labels=collections.Counter()
     for i,r in enumerate(rows[6:],7):
         if not any(x is not None for x in r):continue
         h,k,m,ma,fe,leg,ill,tot=r[:8]
+        habitat_labels[str(h)]+=1
+        # Original table spells the grassland site Grasland; first workbook and article use Grassland.
+        if h=='Grasland':h='Grassland'
         if h not in ('Forest','Grassland') or not num(k) or int(k)!=k or m not in ('L','S'):
             other.append({'row':i,'values':list(r[:8])});continue
         if not all(num(x) and x>=0 for x in (ma,fe,leg,ill,tot)):
@@ -31,10 +34,11 @@ def load(b):
             ambiguous.append({'habitat':h,'morph':m,'id':k,'rows':a});continue
         plants.append({'habitat':h,'morph':m,'id':k,'n_stigma_rows':len(a),'female':float(a[0]['female']),'male':float(a[0]['male']),**{f:float(np.mean([r[f] for r in a])) for f in ('legit','illegit','total')}})
     print('BRYS_PARSE '+json.dumps({'n_plants':len(plants),'n_invalid':len(invalid),'n_other':len(other),'n_ambiguous':len(ambiguous),'n_source_groups':len(g),'other':other[:20],'invalid':invalid[:20]},ensure_ascii=False,default=str))
-    return plants,{'nonstandard_rows':other,'invalid_numeric_rows':invalid,'ambiguous_plants':ambiguous,'n_parsed_stigma_rows':sum(len(a) for a in g.values()),'n_plant_records':len(plants),'n_retained_stigma_rows':sum(r['n_stigma_rows'] for r in plants)}
+    return plants,{'nonstandard_rows':other,'invalid_numeric_rows':invalid,'ambiguous_plants':ambiguous,'source_habitat_labels':dict(habitat_labels),'n_parsed_stigma_rows':sum(len(a) for a in g.values()),'n_plant_records':len(plants),'n_retained_stigma_rows':sum(r['n_stigma_rows'] for r in plants)}
 def fit(a,transform,adjust_male):
     # PPML count mean even when original microscopy estimates or plant means are fractional.
     # The same retained plant outcome vector supplies both models. No pollen-grain independent trials.
+    if len(a)<4:raise ValueError('insufficient source plants')
     z=np.asarray([[r['female'],r['male']] for r in a],float);z=np.log1p(z) if transform=='log1p' else z
     z=(z-z.mean(0))/z.std(0,ddof=1)
     X=np.column_stack([np.ones(len(z)),z[:,:2 if adjust_male else 1]])
