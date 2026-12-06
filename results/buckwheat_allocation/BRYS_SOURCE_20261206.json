@@ -1,0 +1,234 @@
+{
+  "provenance": {
+    "run": 47596409541,
+    "head": "64fd9e2dfe6e9b8f320806a6f29487ec0b501abf",
+    "artifacts": [
+      {
+        "id": 15964982683,
+        "name": "distyly-source-brys",
+        "digest": "sha256:3a39bf4439b03cfb1ae15e0a1da9d1686dce45d6d2d1c7b4390356054422b5d8"
+      },
+      {
+        "id": 15964777537,
+        "name": "buckwheat-allocation",
+        "digest": "sha256:e3b401f61b5aab04f6752e018adf4fdf20ea48802d57d3cea6ca1f7c03f0a7ab"
+      },
+      {
+        "id": 15964423281,
+        "name": "distyly-source-keller",
+        "digest": "sha256:4b447fde5087ca2857cf7c77c256a3051fe53d5d7df892dc1bca5909a10381ff"
+      }
+    ]
+  },
+  "doi": "10.5061/dryad.b9m3402",
+  "attempts": [],
+  "official_files": {
+    "Brys_Jacquemyn_JEcol_2019_1.xlsx": {
+      "size": 43395,
+      "algorithm": "md5",
+      "digest": "30d2fe23ad393a6a29112827034a17c7",
+      "id": "110779"
+    },
+    "Brys_Jacquemyn_JEcol_2019_2.xlsx": {
+      "size": 30332,
+      "algorithm": "md5",
+      "digest": "f976aab1a636df715ff7fe382732adc0",
+      "id": "110780"
+    }
+  },
+  "mirrors": [
+    {
+      "id": 4966540,
+      "files": [
+        {
+          "key": "Brys_Jacquemyn_JEcol_2019_1.xlsx",
+          "size": 43395,
+          "checksum": "md5:30d2fe23ad393a6a29112827034a17c7"
+        },
+        {
+          "key": "Brys_Jacquemyn_JEcol_2019_2.xlsx",
+          "size": 30332,
+          "checksum": "md5:f976aab1a636df715ff7fe382732adc0"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "Brys_Jacquemyn_JEcol_2019_1.xlsx",
+      "url": "https://datadryad.org/downloads/file_stream/110779",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Brys_Jacquemyn_JEcol_2019_2.xlsx",
+      "url": "https://datadryad.org/downloads/file_stream/110780",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Brys_Jacquemyn_JEcol_2019_1.xlsx",
+      "url": "https://zenodo.org/api/records/4966540/files/Brys_Jacquemyn_JEcol_2019_1.xlsx/content",
+      "sha256": "71151c2637ea35265d35efb6852da758adeea47bb54f1e0d91965f6c3f13952e",
+      "authenticated": true,
+      "schema": {
+        "Sheet1": {
+          "rows": 283,
+          "cols": 15,
+          "first_rows": [
+            [
+              "The impact of individual inaccuracy of reciprocal herkogamy on legitimate pollen deposition and seed set in a distylous self-incompatible herb ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Rein Brys, Hans Jacquemyn",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Individual inaccuracies of long- and short-styled individuals in forest and grassland population",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "Brys_Jacquemyn_JEcol_2019_2.xlsx",
+      "url": "https://zenodo.org/api/records/4966540/files/Brys_Jacquemyn_JEcol_2019_2.xlsx/content",
+      "sha256": "524cf8e92950d3fb753dabe8d5cee7bf0baef6b2b198eef35395a877d7bbd490",
+      "authenticated": true,
+      "schema": {
+        "Sheet1": {
+          "rows": 362,
+          "cols": 8,
+          "first_rows": [
+            [
+              "The impact of individual inaccuracy of reciprocal herkogamy on legitimate pollen deposition and seed set in a distylous self-incompatible herb ",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Rein Brys, Hans Jacquemyn",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Pollen deposition on stigmas of long- and short-styled indviduals of the distylous herb Primula veris in forest and grassland population",
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "all_expected_authenticated": true
+}

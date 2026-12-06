@@ -1,0 +1,972 @@
+{
+  "provenance": {
+    "run": 47596409541,
+    "head": "64fd9e2dfe6e9b8f320806a6f29487ec0b501abf",
+    "artifacts": [
+      {
+        "id": 15964982683,
+        "name": "distyly-source-brys",
+        "digest": "sha256:3a39bf4439b03cfb1ae15e0a1da9d1686dce45d6d2d1c7b4390356054422b5d8"
+      },
+      {
+        "id": 15964777537,
+        "name": "buckwheat-allocation",
+        "digest": "sha256:e3b401f61b5aab04f6752e018adf4fdf20ea48802d57d3cea6ca1f7c03f0a7ab"
+      },
+      {
+        "id": 15964423281,
+        "name": "distyly-source-keller",
+        "digest": "sha256:4b447fde5087ca2857cf7c77c256a3051fe53d5d7df892dc1bca5909a10381ff"
+      }
+    ]
+  },
+  "scope": "Single buckwheat field, donor morph pollen on captured insects, not destination stigma or fecundity. d=P(head | short-style donor,head+proboscis)-P(head | long-style donor,head+proboscis) within insect. Equal species weighting, no grain-level independence. Within-species resampling conditional on observed species and sampled insects; common dates and related taxa not independent geographic studies. Pooled grain sensitivity can reverse individual-weighted direction. Morphology association observational post-open, genus-cluster sandwich small G, leave-genus-out descriptive. No SVD rows in author repository; body load not pollination success. No causal geometry effect or structural BALANCE/V4 promotion.",
+  "counts": {
+    "specimens": 156,
+    "species": 16,
+    "genera": 12,
+    "dates": 9,
+    "matched_body": 68,
+    "unmatched_body": [
+      {
+        "id": "213",
+        "species": "C001",
+        "same_id_other_species": []
+      },
+      {
+        "id": "139",
+        "species": "C002",
+        "same_id_other_species": []
+      },
+      {
+        "id": "22",
+        "species": "C009",
+        "same_id_other_species": []
+      },
+      {
+        "id": "170",
+        "species": "C112",
+        "same_id_other_species": []
+      },
+      {
+        "id": "28",
+        "species": "C150",
+        "same_id_other_species": []
+      },
+      {
+        "id": "32",
+        "species": "C150",
+        "same_id_other_species": []
+      },
+      {
+        "id": "66",
+        "species": "C151",
+        "same_id_other_species": []
+      },
+      {
+        "id": "80",
+        "species": "C163",
+        "same_id_other_species": []
+      },
+      {
+        "id": "56",
+        "species": "C173",
+        "same_id_other_species": []
+      },
+      {
+        "id": "13",
+        "species": "C181",
+        "same_id_other_species": []
+      },
+      {
+        "id": "2",
+        "species": "C181",
+        "same_id_other_species": []
+      },
+      {
+        "id": "14",
+        "species": "C181",
+        "same_id_other_species": []
+      },
+      {
+        "id": "71",
+        "species": "C183",
+        "same_id_other_species": []
+      },
+      {
+        "id": "77",
+        "species": "C183",
+        "same_id_other_species": []
+      }
+    ]
+  },
+  "individual": {
+    "n": 156,
+    "mean_d": 0.13394549251854806,
+    "positive": 130,
+    "negative": 24,
+    "ties": 2,
+    "mean_log_or_half": 0.7959630414787789,
+    "mean_total": 746.8525641025641,
+    "mean_head_prob_total": 309.5897435897436,
+    "mean_tv": 0.2471247437639144,
+    "pooled_grain_d": 0.14421807633973788
+  },
+  "species": {
+    "C001": {
+      "n": 10,
+      "mean_d": 0.08789944152037525,
+      "positive": 7,
+      "negative": 3,
+      "ties": 0,
+      "mean_log_or_half": 0.3858602956302114,
+      "mean_total": 933.3,
+      "mean_head_prob_total": 238.1,
+      "mean_tv": 0.1468705611218099,
+      "pooled_grain_d": 0.08677578041739892,
+      "genus": "Apis",
+      "date_equal_d": 0.09139842435458748
+    },
+    "C002": {
+      "n": 11,
+      "mean_d": 0.1250213638240991,
+      "positive": 9,
+      "negative": 2,
+      "ties": 0,
+      "mean_log_or_half": 0.5491063010398752,
+      "mean_total": 1745.6363636363637,
+      "mean_head_prob_total": 309.27272727272725,
+      "mean_tv": 0.09788325271157339,
+      "pooled_grain_d": 0.0847159595758285,
+      "genus": "Apis",
+      "date_equal_d": 0.1250213638240991
+    },
+    "C009": {
+      "n": 10,
+      "mean_d": 0.0929065829137192,
+      "positive": 9,
+      "negative": 1,
+      "ties": 0,
+      "mean_log_or_half": 0.5830850035566332,
+      "mean_total": 689.4,
+      "mean_head_prob_total": 451,
+      "mean_tv": 0.21584526627679565,
+      "pooled_grain_d": 0.01424877496787011,
+      "genus": "Vespula",
+      "date_equal_d": 0.13998113744884572
+    },
+    "C024": {
+      "n": 12,
+      "mean_d": 0.17281160922186692,
+      "positive": 12,
+      "negative": 0,
+      "ties": 0,
+      "mean_log_or_half": 1.0653168299486628,
+      "mean_total": 894.9166666666666,
+      "mean_head_prob_total": 594.5833333333334,
+      "mean_tv": 0.2422904594059235,
+      "pooled_grain_d": 0.17748358037184753,
+      "genus": "Dolichovespula",
+      "date_equal_d": 0.18125566380620528
+    },
+    "C060": {
+      "n": 8,
+      "mean_d": 0.1889210345731469,
+      "positive": 8,
+      "negative": 0,
+      "ties": 0,
+      "mean_log_or_half": 1.060521861215512,
+      "mean_total": 1070.375,
+      "mean_head_prob_total": 654.375,
+      "mean_tv": 0.203377816589716,
+      "pooled_grain_d": 0.10686518403069178,
+      "genus": "Polistes",
+      "date_equal_d": 0.20470886247328277
+    },
+    "C112": {
+      "n": 10,
+      "mean_d": 0.21518176491656144,
+      "positive": 9,
+      "negative": 1,
+      "ties": 0,
+      "mean_log_or_half": 1.0469960897335098,
+      "mean_total": 1934.1,
+      "mean_head_prob_total": 553.5,
+      "mean_tv": 0.22100279618570876,
+      "pooled_grain_d": 0.2538876206731465,
+      "genus": "Tiphia",
+      "date_equal_d": 0.22124514514517662
+    },
+    "C150": {
+      "n": 8,
+      "mean_d": 0.21310264535424756,
+      "positive": 7,
+      "negative": 1,
+      "ties": 0,
+      "mean_log_or_half": 1.0877536223682753,
+      "mean_total": 500.625,
+      "mean_head_prob_total": 351.875,
+      "mean_tv": 0.2998051106140454,
+      "pooled_grain_d": 0.2864017906534679,
+      "genus": "Polistes",
+      "date_equal_d": 0.15828299685672256
+    },
+    "C151": {
+      "n": 10,
+      "mean_d": 0.035965453815978904,
+      "positive": 6,
+      "negative": 4,
+      "ties": 0,
+      "mean_log_or_half": 0.3093144425872772,
+      "mean_total": 787.9,
+      "mean_head_prob_total": 285.5,
+      "mean_tv": 0.18958758099861034,
+      "pooled_grain_d": 0.061259123601082,
+      "genus": "Eristalis",
+      "date_equal_d": 0.03814262322079004
+    },
+    "C156": {
+      "n": 10,
+      "mean_d": 0.04783553607762031,
+      "positive": 8,
+      "negative": 2,
+      "ties": 0,
+      "mean_log_or_half": 0.4612655857194361,
+      "mean_total": 605.6,
+      "mean_head_prob_total": 290.5,
+      "mean_tv": 0.18238747076475956,
+      "pooled_grain_d": 0.026041922742842172,
+      "genus": "Eristalis",
+      "date_equal_d": 0.017706376399497376
+    },
+    "C163": {
+      "n": 8,
+      "mean_d": 0.13843314815726546,
+      "positive": 6,
+      "negative": 1,
+      "ties": 1,
+      "mean_log_or_half": 0.6892237640220911,
+      "mean_total": 325.625,
+      "mean_head_prob_total": 114.625,
+      "mean_tv": 0.36301404668189113,
+      "pooled_grain_d": 0.18879348516643246,
+      "genus": "Episyrphus",
+      "date_equal_d": 0.18683147147430693
+    },
+    "C166": {
+      "n": 9,
+      "mean_d": 0.08597471791590987,
+      "positive": 5,
+      "negative": 4,
+      "ties": 0,
+      "mean_log_or_half": 0.5134345056271941,
+      "mean_total": 120.22222222222223,
+      "mean_head_prob_total": 47.888888888888886,
+      "mean_tv": 0.34011978786946906,
+      "pooled_grain_d": -0.0015297202797202591,
+      "genus": "Sphaerophoria",
+      "date_equal_d": 0.07387673006919171
+    },
+    "C173": {
+      "n": 10,
+      "mean_d": 0.16854761711699054,
+      "positive": 8,
+      "negative": 2,
+      "ties": 0,
+      "mean_log_or_half": 1.239844916075376,
+      "mean_total": 316.9,
+      "mean_head_prob_total": 222,
+      "mean_tv": 0.3933938293712837,
+      "pooled_grain_d": 0.08460328979196903,
+      "genus": "Lucilia",
+      "date_equal_d": 0.16665999511819582
+    },
+    "C181": {
+      "n": 9,
+      "mean_d": 0.16394167566012458,
+      "positive": 9,
+      "negative": 0,
+      "ties": 0,
+      "mean_log_or_half": 1.1192151282846616,
+      "mean_total": 362.3333333333333,
+      "mean_head_prob_total": 151.88888888888889,
+      "mean_tv": 0.26808462526660337,
+      "pooled_grain_d": 0.17729282555983453,
+      "genus": "Parasarcophaga",
+      "date_equal_d": 0.1753052410818082
+    },
+    "C183": {
+      "n": 10,
+      "mean_d": 0.1335197765028196,
+      "positive": 9,
+      "negative": 1,
+      "ties": 0,
+      "mean_log_or_half": 0.7744220702091036,
+      "mean_total": 758.2,
+      "mean_head_prob_total": 328,
+      "mean_tv": 0.22487185874971255,
+      "pooled_grain_d": 0.07829144377158409,
+      "genus": "Eristalinus",
+      "date_equal_d": 0.12789247607871407
+    },
+    "C201": {
+      "n": 9,
+      "mean_d": 0.13330294511752355,
+      "positive": 7,
+      "negative": 2,
+      "ties": 0,
+      "mean_log_or_half": 0.7302640464258074,
+      "mean_total": 236.44444444444446,
+      "mean_head_prob_total": 86.11111111111111,
+      "mean_tv": 0.191085308131,
+      "pooled_grain_d": 0.13640868740842885,
+      "genus": "Linnaemya",
+      "date_equal_d": 0.17491603549017348
+    },
+    "C306": {
+      "n": 12,
+      "mean_d": 0.1546110098838378,
+      "positive": 11,
+      "negative": 0,
+      "ties": 1,
+      "mean_log_or_half": 1.114346838405455,
+      "mean_total": 389.1666666666667,
+      "mean_head_prob_total": 211.08333333333334,
+      "mean_tv": 0.3920401514413819,
+      "pooled_grain_d": 0.14987863773990942,
+      "genus": "Lucilia",
+      "date_equal_d": 0.15934459085522598
+    }
+  },
+  "genera": {
+    "Apis": {
+      "n_species": 2,
+      "mean_d": 0.10646040267223716
+    },
+    "Vespula": {
+      "n_species": 1,
+      "mean_d": 0.0929065829137192
+    },
+    "Dolichovespula": {
+      "n_species": 1,
+      "mean_d": 0.17281160922186692
+    },
+    "Polistes": {
+      "n_species": 2,
+      "mean_d": 0.20101183996369723
+    },
+    "Tiphia": {
+      "n_species": 1,
+      "mean_d": 0.21518176491656144
+    },
+    "Eristalis": {
+      "n_species": 2,
+      "mean_d": 0.04190049494679961
+    },
+    "Episyrphus": {
+      "n_species": 1,
+      "mean_d": 0.13843314815726546
+    },
+    "Sphaerophoria": {
+      "n_species": 1,
+      "mean_d": 0.08597471791590987
+    },
+    "Lucilia": {
+      "n_species": 2,
+      "mean_d": 0.16157931350041416
+    },
+    "Parasarcophaga": {
+      "n_species": 1,
+      "mean_d": 0.16394167566012458
+    },
+    "Eristalinus": {
+      "n_species": 1,
+      "mean_d": 0.1335197765028196
+    },
+    "Linnaemya": {
+      "n_species": 1,
+      "mean_d": 0.13330294511752355
+    }
+  },
+  "dates": {
+    "8/24/18": {
+      "n": 28,
+      "n_species": 13,
+      "species_equal_d": 0.11434356944130261
+    },
+    "8/30/18": {
+      "n": 13,
+      "n_species": 4,
+      "species_equal_d": 0.08372713304883818
+    },
+    "8/27/18": {
+      "n": 46,
+      "n_species": 11,
+      "species_equal_d": 0.09085817670472927
+    },
+    "8/21/18": {
+      "n": 25,
+      "n_species": 8,
+      "species_equal_d": 0.06678665839277792
+    },
+    "8/22/18": {
+      "n": 6,
+      "n_species": 4,
+      "species_equal_d": 0.15531263527445083
+    },
+    "8/23/18": {
+      "n": 10,
+      "n_species": 7,
+      "species_equal_d": 0.1775136009400479
+    },
+    "8/26/18": {
+      "n": 15,
+      "n_species": 8,
+      "species_equal_d": 0.18676054072641635
+    },
+    "8/20/18": {
+      "n": 7,
+      "n_species": 3,
+      "species_equal_d": 0.2401930511294048
+    },
+    "8/25/18": {
+      "n": 6,
+      "n_species": 5,
+      "species_equal_d": 0.19027998923865838
+    }
+  },
+  "leave_date_out": {
+    "8/24/18": {
+      "n_species": 16,
+      "positive_species": 16,
+      "species_equal_d": 0.13830438914057683
+    },
+    "8/30/18": {
+      "n_species": 16,
+      "positive_species": 16,
+      "species_equal_d": 0.1364487617660725
+    },
+    "8/27/18": {
+      "n_species": 15,
+      "positive_species": 15,
+      "species_equal_d": 0.1535378901313641
+    },
+    "8/21/18": {
+      "n_species": 16,
+      "positive_species": 16,
+      "species_equal_d": 0.1517233699550805
+    },
+    "8/22/18": {
+      "n_species": 16,
+      "positive_species": 16,
+      "species_equal_d": 0.13146044878977592
+    },
+    "8/23/18": {
+      "n_species": 16,
+      "positive_species": 16,
+      "species_equal_d": 0.13103029280857548
+    },
+    "8/26/18": {
+      "n_species": 16,
+      "positive_species": 16,
+      "species_equal_d": 0.12460527563062555
+    },
+    "8/20/18": {
+      "n_species": 16,
+      "positive_species": 16,
+      "species_equal_d": 0.1271279296752145
+    },
+    "8/25/18": {
+      "n_species": 16,
+      "positive_species": 16,
+      "species_equal_d": 0.13187398553281954
+    }
+  },
+  "species_equal_d": 0.13487352016075543,
+  "species_equal_d_conditional_percentile95": [
+    0.10975541243971122,
+    0.1602519290812794
+  ],
+  "species_positive": 16,
+  "species_pooled_grain_positive": 15,
+  "genus_positive": 12,
+  "date_positive": 9,
+  "total_range_species_mean": [
+    120.22222222222223,
+    1934.1
+  ],
+  "spearman_species_total_vs_d": 0.16176470588235295,
+  "morphology_within_species": {
+    "n": 68,
+    "n_species": 16,
+    "n_genus": 12,
+    "df_working": 11,
+    "slopes": {
+      "proboscis_mm": {
+        "estimate": -0.3156450984280793,
+        "se_CR1": 0.14353481845081445,
+        "working_t95": [
+          -0.6315631037935221,
+          0.00027290693736353733
+        ],
+        "p_nominal": 0.05016631857322515
+      },
+      "body_mm": {
+        "estimate": -0.013318023831739214,
+        "se_CR1": 0.03404142304113539,
+        "working_t95": [
+          -0.08824269077338397,
+          0.06160664310990553
+        ],
+        "p_nominal": 0.7030990693394206
+      },
+      "ln_total": {
+        "estimate": -0.03460588547261999,
+        "se_CR1": 0.03409062173346343,
+        "working_t95": [
+          -0.10963883800597425,
+          0.040427067060734276
+        ],
+        "p_nominal": 0.3318591719436186
+      }
+    }
+  },
+  "leave_genus_out": {
+    "Apis": {
+      "n": 60,
+      "n_species": 14,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.289602401946202,
+          "se_CR1": 0.17417661165046366,
+          "working_t95": [
+            -0.6776920774682091,
+            0.09848727357580506
+          ],
+          "p_nominal": 0.12735255791446196
+        },
+        "body_mm": {
+          "estimate": -0.020604151456336154,
+          "se_CR1": 0.03397728229238168,
+          "working_t95": [
+            -0.0963102542161721,
+            0.055101951303499805
+          ],
+          "p_nominal": 0.5577572371529544
+        },
+        "ln_total": {
+          "estimate": -0.02613012070126688,
+          "se_CR1": 0.03268937799650221,
+          "working_t95": [
+            -0.09896659386184124,
+            0.046706352459307474
+          ],
+          "p_nominal": 0.4426623908026066
+        }
+      }
+    },
+    "Dolichovespula": {
+      "n": 63,
+      "n_species": 15,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.3089677685387664,
+          "se_CR1": 0.14614758267250685,
+          "working_t95": [
+            -0.6346048756121367,
+            0.01666933853460395
+          ],
+          "p_nominal": 0.060624553103112655
+        },
+        "body_mm": {
+          "estimate": -0.009081261969653009,
+          "se_CR1": 0.03885328263137836,
+          "working_t95": [
+            -0.09565177052700168,
+            0.07748924658769567
+          ],
+          "p_nominal": 0.8199082745883888
+        },
+        "ln_total": {
+          "estimate": -0.03306287054265923,
+          "se_CR1": 0.03715556007312322,
+          "working_t95": [
+            -0.11585061750810231,
+            0.04972487642278385
+          ],
+          "p_nominal": 0.39444990094163257
+        }
+      }
+    },
+    "Episyrphus": {
+      "n": 64,
+      "n_species": 15,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.29702869468809867,
+          "se_CR1": 0.13806769189541324,
+          "working_t95": [
+            -0.6046626832013935,
+            0.010605293825196205
+          ],
+          "p_nominal": 0.056936897739387
+        },
+        "body_mm": {
+          "estimate": 0.008139421238741288,
+          "se_CR1": 0.030768420478622605,
+          "working_t95": [
+            -0.0604168918432714,
+            0.07669573432075397
+          ],
+          "p_nominal": 0.7967376078203264
+        },
+        "ln_total": {
+          "estimate": -0.041390082926462415,
+          "se_CR1": 0.03988670491096774,
+          "working_t95": [
+            -0.13026319981545037,
+            0.047483033962525525
+          ],
+          "p_nominal": 0.32385432692182714
+        }
+      }
+    },
+    "Eristalinus": {
+      "n": 65,
+      "n_species": 15,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.31338793836452283,
+          "se_CR1": 0.1450998004709861,
+          "working_t95": [
+            -0.6366904412062875,
+            0.009914564477241816
+          ],
+          "p_nominal": 0.056127576032467326
+        },
+        "body_mm": {
+          "estimate": -0.015191494919321544,
+          "se_CR1": 0.035955156110392475,
+          "working_t95": [
+            -0.09530457517735158,
+            0.06492158533870848
+          ],
+          "p_nominal": 0.6815920376505964
+        },
+        "ln_total": {
+          "estimate": -0.030866039307928233,
+          "se_CR1": 0.03363773854928012,
+          "working_t95": [
+            -0.105815591461818,
+            0.04408351284596153
+          ],
+          "p_nominal": 0.3804261903985312
+        }
+      }
+    },
+    "Eristalis": {
+      "n": 59,
+      "n_species": 14,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.3408369192271464,
+          "se_CR1": 0.18299632541403266,
+          "working_t95": [
+            -0.7485781416489714,
+            0.06690430319467866
+          ],
+          "p_nominal": 0.09213090576903596
+        },
+        "body_mm": {
+          "estimate": -0.013272747772436038,
+          "se_CR1": 0.03825082147767592,
+          "working_t95": [
+            -0.09850088922642067,
+            0.0719553936815486
+          ],
+          "p_nominal": 0.7357883935587999
+        },
+        "ln_total": {
+          "estimate": -0.034398795206740454,
+          "se_CR1": 0.037834633864752595,
+          "working_t95": [
+            -0.11869961287066409,
+            0.049902022457183184
+          ],
+          "p_nominal": 0.384639996670356
+        }
+      }
+    },
+    "Linnaemya": {
+      "n": 63,
+      "n_species": 15,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.3122092921671345,
+          "se_CR1": 0.15083403874793733,
+          "working_t95": [
+            -0.6482884741001986,
+            0.02386988976592963
+          ],
+          "p_nominal": 0.06529623272477456
+        },
+        "body_mm": {
+          "estimate": -0.015042813467412581,
+          "se_CR1": 0.034239854156422944,
+          "working_t95": [
+            -0.09133396279895173,
+            0.06124833586412656
+          ],
+          "p_nominal": 0.6697594612673345
+        },
+        "ln_total": {
+          "estimate": -0.03495344957230761,
+          "se_CR1": 0.03452554612118271,
+          "working_t95": [
+            -0.11188116027022219,
+            0.04197426112560696
+          ],
+          "p_nominal": 0.33521835933362243
+        }
+      }
+    },
+    "Lucilia": {
+      "n": 59,
+      "n_species": 14,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.44505274767253306,
+          "se_CR1": 0.15894597119876722,
+          "working_t95": [
+            -0.7992064414638065,
+            -0.09089905388125968
+          ],
+          "p_nominal": 0.018793731243245043
+        },
+        "body_mm": {
+          "estimate": -0.026501090363763368,
+          "se_CR1": 0.03211959107806339,
+          "working_t95": [
+            -0.09806799915402283,
+            0.04506581842649608
+          ],
+          "p_nominal": 0.42857151246137204
+        },
+        "ln_total": {
+          "estimate": -0.022682511552335492,
+          "se_CR1": 0.034155095205199416,
+          "working_t95": [
+            -0.09878480617160171,
+            0.053419783066930716
+          ],
+          "p_nominal": 0.5216413415097609
+        }
+      }
+    },
+    "Parasarcophaga": {
+      "n": 65,
+      "n_species": 15,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.29241143186872864,
+          "se_CR1": 0.13816511569762688,
+          "working_t95": [
+            -0.6002624941408419,
+            0.015439630403384641
+          ],
+          "p_nominal": 0.06038929297269427
+        },
+        "body_mm": {
+          "estimate": -0.0038187048106265845,
+          "se_CR1": 0.035386312232857355,
+          "working_t95": [
+            -0.08266432192441824,
+            0.07502691230316506
+          ],
+          "p_nominal": 0.9161978323984228
+        },
+        "ln_total": {
+          "estimate": -0.033137980165813014,
+          "se_CR1": 0.034546784026554464,
+          "working_t95": [
+            -0.11011301186582076,
+            0.04383705153419473
+          ],
+          "p_nominal": 0.3600651984234129
+        }
+      }
+    },
+    "Polistes": {
+      "n": 60,
+      "n_species": 14,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.3346632351973874,
+          "se_CR1": 0.15334640607953431,
+          "working_t95": [
+            -0.6763403203923902,
+            0.007013849997615451
+          ],
+          "p_nominal": 0.05402582242856818
+        },
+        "body_mm": {
+          "estimate": -0.02401066296423101,
+          "se_CR1": 0.033760379725589346,
+          "working_t95": [
+            -0.09923347668790605,
+            0.051212150759444026
+          ],
+          "p_nominal": 0.49321056028332766
+        },
+        "ln_total": {
+          "estimate": -0.030602775209105523,
+          "se_CR1": 0.03530859882244438,
+          "working_t95": [
+            -0.10927523605383732,
+            0.048069685635626275
+          ],
+          "p_nominal": 0.40640966548593815
+        }
+      }
+    },
+    "Sphaerophoria": {
+      "n": 63,
+      "n_species": 15,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.240667271304915,
+          "se_CR1": 0.10816924423649961,
+          "working_t95": [
+            -0.48168336697594427,
+            0.00034882436611427536
+          ],
+          "p_nominal": 0.05027408941849192
+        },
+        "body_mm": {
+          "estimate": -0.020146761738826915,
+          "se_CR1": 0.03480320715726663,
+          "working_t95": [
+            -0.09769313977891693,
+            0.0573996163012631
+          ],
+          "p_nominal": 0.5754783902323917
+        },
+        "ln_total": {
+          "estimate": -0.0264468708874134,
+          "se_CR1": 0.03153791434933914,
+          "working_t95": [
+            -0.09671772315911847,
+            0.043823981384291666
+          ],
+          "p_nominal": 0.4213009241164518
+        }
+      }
+    },
+    "Tiphia": {
+      "n": 63,
+      "n_species": 15,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.31017478813896704,
+          "se_CR1": 0.14333182638785438,
+          "working_t95": [
+            -0.6295379992368388,
+            0.009188422958904707
+          ],
+          "p_nominal": 0.055728776254805094
+        },
+        "body_mm": {
+          "estimate": -0.010481243283856379,
+          "se_CR1": 0.044756279180791905,
+          "working_t95": [
+            -0.11020444779596834,
+            0.08924196122825558
+          ],
+          "p_nominal": 0.8195663962833992
+        },
+        "ln_total": {
+          "estimate": -0.059014950192044356,
+          "se_CR1": 0.04151399508357065,
+          "working_t95": [
+            -0.15151389553802957,
+            0.033483995153940856
+          ],
+          "p_nominal": 0.18558029360962758
+        }
+      }
+    },
+    "Vespula": {
+      "n": 64,
+      "n_species": 15,
+      "n_genus": 11,
+      "df_working": 10,
+      "slopes": {
+        "proboscis_mm": {
+          "estimate": -0.34044599925934527,
+          "se_CR1": 0.14561829891720074,
+          "working_t95": [
+            -0.6649037886338042,
+            -0.015988209884886362
+          ],
+          "p_nominal": 0.04148540206889245
+        },
+        "body_mm": {
+          "estimate": -0.005129174941364625,
+          "se_CR1": 0.03590388731399678,
+          "working_t95": [
+            -0.08512802120225194,
+            0.07486967131952268
+          ],
+          "p_nominal": 0.8892394504646445
+        },
+        "ln_total": {
+          "estimate": -0.0503917215381805,
+          "se_CR1": 0.036310868910815,
+          "working_t95": [
+            -0.13129737930697322,
+            0.030513936230612215
+          ],
+          "p_nominal": 0.19534502982585208
+        }
+      }
+    }
+  },
+  "source": {
+    "doi": "10.1093/botlinnean/boae030",
+    "url": "https://raw.githubusercontent.com/YiZou01/Liu_data/c0a9794eb00eed69760b5f780c8d503e871da22b/",
+    "git_blobs": {
+      "Pollen_load.csv": "e5feb0d85fa755f78832df2d8e56daa98ec92772",
+      "Body_length.csv": "4ef9b5a11d661d446f5c8bcf85be5801068622c5",
+      "Species_name.csv": "0adf539f4f6ca3c818406e88f1d87e786388e580",
+      "README.md": "da7fe0ba501fb83f2459d7ab79941be316b4bb6a"
+    },
+    "sha256": {
+      "Pollen_load.csv": "11b60be8e9a65ca7fcb23d4dc2e1ad73422e006dc8f4ffaa92bde6951e5807f7",
+      "Body_length.csv": "3fd69637335b1773f603f4d473ddd88d41744626c2ea08a8d4ee3d137acfbcf0",
+      "Species_name.csv": "b921f0cb4bd1be82d9974567712f9578f2a3bf0311d4269dff9b0078a9661f9e",
+      "README.md": "717b1d73fded5dc049ba74578a837c260e7f18d66b9717ccfa7a74a4c9c2cad7"
+    }
+  }
+}
