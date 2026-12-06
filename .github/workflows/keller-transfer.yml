@@ -1,0 +1,26 @@
+name: Keller original paired destination pollen transfer
+on:
+  push:
+    branches: [analysis/pollen-allocation-buckwheat-1206]
+    paths:
+      - scripts/analyze_keller_transfer.py
+      - .github/workflows/keller-transfer.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6 openpyxl==3.1.5
+      - run: python -m scripts.analyze_keller_transfer --out artifacts/keller_transfer
+      - uses: actions/upload-artifact@v4
+        with:
+          name: keller-transfer
+          path: artifacts/keller_transfer/RESULT.json
+          if-no-files-found: error

@@ -1,0 +1,1282 @@
+{
+  "provenance": {
+    "run": 47596623998,
+    "job": 145914998630,
+    "head": "186de342a435831c80ee7982045a2c9953535046",
+    "artifact_id": 15965370738,
+    "artifact_digest": "sha256:9138370fa61576677cd32312814bc01f20b403e02743d78b9cc3a00b8619a237"
+  },
+  "sha256": "265d8d5a28cbe819fa2e4401a814d5085d222ac56d836150f8a09941b53b325b",
+  "A": {
+    "n_source_nonempty_rows": 164,
+    "n_complete_runs": 41,
+    "incomplete_runs": [],
+    "excluded_nonstandard_rows": [],
+    "run_records": [
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 1,
+        "reciprocal": [
+          214,
+          133
+        ],
+        "nonreciprocal": [
+          15,
+          12
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 3,
+        "reciprocal": [
+          277,
+          216
+        ],
+        "nonreciprocal": [
+          637,
+          156
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 5,
+        "reciprocal": [
+          593,
+          1387
+        ],
+        "nonreciprocal": [
+          41,
+          349
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 7,
+        "reciprocal": [
+          2125,
+          478
+        ],
+        "nonreciprocal": [
+          2025,
+          845
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 8,
+        "reciprocal": [
+          541,
+          1795
+        ],
+        "nonreciprocal": [
+          1777,
+          725
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 11,
+        "reciprocal": [
+          747,
+          178
+        ],
+        "nonreciprocal": [
+          315,
+          354
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 12,
+        "reciprocal": [
+          121,
+          333
+        ],
+        "nonreciprocal": [
+          356,
+          245
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 17,
+        "reciprocal": [
+          1318,
+          125
+        ],
+        "nonreciprocal": [
+          345,
+          821
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 20,
+        "reciprocal": [
+          638,
+          808
+        ],
+        "nonreciprocal": [
+          506,
+          111
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "L-Morph",
+        "run": 21,
+        "reciprocal": [
+          1146,
+          314
+        ],
+        "nonreciprocal": [
+          226,
+          139
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "S-Morph",
+        "run": 2,
+        "reciprocal": [
+          206,
+          195
+        ],
+        "nonreciprocal": [
+          146,
+          198
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "S-Morph",
+        "run": 4,
+        "reciprocal": [
+          591,
+          41
+        ],
+        "nonreciprocal": [
+          248,
+          11
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "S-Morph",
+        "run": 6,
+        "reciprocal": [
+          2778,
+          2320
+        ],
+        "nonreciprocal": [
+          27,
+          273
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "S-Morph",
+        "run": 10,
+        "reciprocal": [
+          805,
+          1366
+        ],
+        "nonreciprocal": [
+          29,
+          40
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "S-Morph",
+        "run": 13,
+        "reciprocal": [
+          2176,
+          1401
+        ],
+        "nonreciprocal": [
+          128,
+          121
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "S-Morph",
+        "run": 14,
+        "reciprocal": [
+          1232,
+          66
+        ],
+        "nonreciprocal": [
+          21,
+          55
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "S-Morph",
+        "run": 15,
+        "reciprocal": [
+          764,
+          777
+        ],
+        "nonreciprocal": [
+          297,
+          269
+        ]
+      },
+      {
+        "species": "P. elatior",
+        "morph": "S-Morph",
+        "run": 19,
+        "reciprocal": [
+          693,
+          310
+        ],
+        "nonreciprocal": [
+          28,
+          10
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 20,
+        "reciprocal": [
+          611,
+          524
+        ],
+        "nonreciprocal": [
+          1227,
+          4745
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 22,
+        "reciprocal": [
+          281,
+          199
+        ],
+        "nonreciprocal": [
+          220,
+          140
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 23,
+        "reciprocal": [
+          347,
+          140
+        ],
+        "nonreciprocal": [
+          107,
+          23
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 25,
+        "reciprocal": [
+          644,
+          208
+        ],
+        "nonreciprocal": [
+          1167,
+          790
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 28,
+        "reciprocal": [
+          184,
+          148
+        ],
+        "nonreciprocal": [
+          1234,
+          20
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 30,
+        "reciprocal": [
+          149,
+          297
+        ],
+        "nonreciprocal": [
+          923,
+          9
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 32,
+        "reciprocal": [
+          620,
+          214
+        ],
+        "nonreciprocal": [
+          558,
+          370
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 34,
+        "reciprocal": [
+          266,
+          1209
+        ],
+        "nonreciprocal": [
+          2126,
+          734
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 36,
+        "reciprocal": [
+          750,
+          537
+        ],
+        "nonreciprocal": [
+          797,
+          125
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 38,
+        "reciprocal": [
+          292,
+          163
+        ],
+        "nonreciprocal": [
+          999,
+          617
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 40,
+        "reciprocal": [
+          644,
+          249
+        ],
+        "nonreciprocal": [
+          553,
+          921
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "L-Morph",
+        "run": 41,
+        "reciprocal": [
+          700,
+          83
+        ],
+        "nonreciprocal": [
+          41,
+          115
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 19,
+        "reciprocal": [
+          430,
+          113
+        ],
+        "nonreciprocal": [
+          9,
+          74
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 21,
+        "reciprocal": [
+          340,
+          992
+        ],
+        "nonreciprocal": [
+          220,
+          23
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 24,
+        "reciprocal": [
+          1163,
+          785
+        ],
+        "nonreciprocal": [
+          12,
+          27
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 26,
+        "reciprocal": [
+          1295,
+          1321
+        ],
+        "nonreciprocal": [
+          80,
+          37
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 27,
+        "reciprocal": [
+          374,
+          1459
+        ],
+        "nonreciprocal": [
+          18,
+          10
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 29,
+        "reciprocal": [
+          1061,
+          535
+        ],
+        "nonreciprocal": [
+          13,
+          29
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 31,
+        "reciprocal": [
+          1301,
+          338
+        ],
+        "nonreciprocal": [
+          74,
+          21
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 33,
+        "reciprocal": [
+          3340,
+          661
+        ],
+        "nonreciprocal": [
+          67,
+          14
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 35,
+        "reciprocal": [
+          2096,
+          629
+        ],
+        "nonreciprocal": [
+          105,
+          9
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 37,
+        "reciprocal": [
+          1265,
+          2063
+        ],
+        "nonreciprocal": [
+          10,
+          2
+        ]
+      },
+      {
+        "species": "P. vulgaris",
+        "morph": "S-Morph",
+        "run": 39,
+        "reciprocal": [
+          167,
+          250
+        ],
+        "nonreciprocal": [
+          33,
+          17
+        ]
+      }
+    ],
+    "groups": {
+      "P. elatior": {
+        "L-Morph": {
+          "n_runs": 10,
+          "n_positive_total": 10,
+          "mean_total": 2348.7,
+          "mean_reciprocal": 1348.7,
+          "grain_weighted_reciprocal_fraction": 0.5742325541789075,
+          "equal_run_reciprocal_fraction": 0.6169700801446145
+        },
+        "S-Morph": {
+          "n_runs": 8,
+          "n_positive_total": 8,
+          "mean_total": 2202.75,
+          "mean_reciprocal": 1965.125,
+          "grain_weighted_reciprocal_fraction": 0.8921234820111225,
+          "equal_run_reciprocal_fraction": 0.8419581219522099
+        }
+      },
+      "P. vulgaris": {
+        "L-Morph": {
+          "n_runs": 12,
+          "n_positive_total": 12,
+          "mean_total": 2335,
+          "mean_reciprocal": 788.25,
+          "grain_weighted_reciprocal_fraction": 0.33758029978586723,
+          "equal_run_reciprocal_fraction": 0.4319805499467915
+        },
+        "S-Morph": {
+          "n_runs": 11,
+          "n_positive_total": 11,
+          "mean_total": 2080.181818181818,
+          "mean_reciprocal": 1998,
+          "grain_weighted_reciprocal_fraction": 0.9604929639017569,
+          "equal_run_reciprocal_fraction": 0.9440507303548856
+        }
+      }
+    },
+    "S_vs_L_contrasts": {
+      "P. elatior": {
+        "total_transferred": {
+          "lnRR": -0.06415540383513818,
+          "run_bootstrap_percentile95": [
+            -0.7339061180446826,
+            0.5523531130321573
+          ]
+        },
+        "reciprocal_fraction": {
+          "lnRR": 0.4405700948240051,
+          "run_bootstrap_percentile95": [
+            0.22449331660691965,
+            0.5927386287708216
+          ]
+        },
+        "reciprocal_count": {
+          "lnRR": 0.3764146909888657,
+          "run_bootstrap_percentile95": [
+            -0.3433041164388107,
+            0.9863565836331729
+          ]
+        }
+      },
+      "P. vulgaris": {
+        "total_transferred": {
+          "lnRR": -0.11555658864047924,
+          "run_bootstrap_percentile95": [
+            -0.630304676372604,
+            0.4057482490853056
+          ]
+        },
+        "reciprocal_fraction": {
+          "lnRR": 1.0456432494238077,
+          "run_bootstrap_percentile95": [
+            0.7241712328264951,
+            1.343119644382949
+          ]
+        },
+        "reciprocal_count": {
+          "lnRR": 0.9300866607833278,
+          "run_bootstrap_percentile95": [
+            0.5061417657889777,
+            1.3211576660729845
+          ]
+        }
+      }
+    }
+  },
+  "B": {
+    "groups": [
+      {
+        "pollen_type": "Pollen of L-flowers",
+        "bee": "Bee01",
+        "counts": {
+          "Distal Part": 162,
+          "Middle Part": 3423,
+          "Proximal Part": 2223
+        }
+      },
+      {
+        "pollen_type": "Pollen of L-flowers",
+        "bee": "Bee02",
+        "counts": {
+          "Distal Part": 549,
+          "Middle Part": 6098,
+          "Proximal Part": 1668
+        }
+      },
+      {
+        "pollen_type": "Pollen of L-flowers",
+        "bee": "Bee03",
+        "counts": {
+          "Distal Part": 1924,
+          "Middle Part": 6933,
+          "Proximal Part": 3008
+        }
+      },
+      {
+        "pollen_type": "Pollen of L-flowers",
+        "bee": "BeeL",
+        "counts": {
+          "Distal Part": 1850,
+          "Middle Part": 5115,
+          "Proximal Part": 3138
+        }
+      },
+      {
+        "pollen_type": "Pollen of S-flowers",
+        "bee": "Bee01",
+        "counts": {
+          "Distal Part": 25,
+          "Middle Part": 748,
+          "Proximal Part": 2746
+        }
+      },
+      {
+        "pollen_type": "Pollen of S-flowers",
+        "bee": "Bee02",
+        "counts": {
+          "Distal Part": 246,
+          "Middle Part": 4032,
+          "Proximal Part": 5987
+        }
+      },
+      {
+        "pollen_type": "Pollen of S-flowers",
+        "bee": "Bee03",
+        "counts": {
+          "Distal Part": 303,
+          "Middle Part": 1231,
+          "Proximal Part": 1546
+        }
+      },
+      {
+        "pollen_type": "Pollen of S-flowers",
+        "bee": "BeeS",
+        "counts": {
+          "Distal Part": 681,
+          "Middle Part": 4969,
+          "Proximal Part": 8408
+        }
+      }
+    ],
+    "unparsed": [],
+    "source_part_labels": [
+      "Distal Part",
+      "Middle Part",
+      "Proximal Part"
+    ],
+    "shared_bee_labels": [
+      "Bee01",
+      "Bee02",
+      "Bee03"
+    ],
+    "scope": "Body-part raw schema/bee label audit; no cross-morph pairing or correspondence to Experiment A inferred."
+  },
+  "scope": "Source donor-run groups with four recipient cells; no missing counts filled. Total measured grains reaching two reciprocal and two nonreciprocal recipient positions, not total grains removed from donor. Compatible fraction of measured transfer; same counts form exact log(total)+log(fraction)=log(compatible count). Separate donor morph arms; resample complete runs, conditional on experiment and unknown bee reuse. Not mating success, seed set, independent replicate plant systems, or novel proof of previously published disassortative transfer.",
+  "Brys_schema": {
+    "Brys_Jacquemyn_JEcol_2019_1.xlsx": {
+      "Sheet1": {
+        "n_rows": 283,
+        "first_rows": [
+          [
+            "The impact of individual inaccuracy of reciprocal herkogamy on legitimate pollen deposition and seed set in a distylous self-incompatible herb ",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Rein Brys, Hans Jacquemyn",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Individual inaccuracies of long- and short-styled individuals in forest and grassland population",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Forest",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            "Grassland",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Individual",
+            "Morph",
+            "Position style",
+            "Position anther",
+            "Herkogamy",
+            "Male inaccuracy",
+            "Female inaccuracy",
+            null,
+            "Individual",
+            "Morph",
+            "Position style",
+            "Position anther",
+            "Herkogamy",
+            "Male inaccuracy",
+            "Female inaccuracy"
+          ],
+          [
+            5,
+            "L",
+            10.6335,
+            7.796,
+            2.8374999999999995,
+            5.24690306103809,
+            11.013333805357579,
+            null,
+            1,
+            "L",
+            11.619499999999999,
+            6.3665,
+            5.252999999999998,
+            0.47085108583990276,
+            0.9737008639464212
+          ],
+          [
+            9,
+            "L",
+            9.781500000000001,
+            8.5975,
+            1.184000000000001,
+            9.561156251336596,
+            17.394190700879964,
+            null,
+            2,
+            "L",
+            12.9495,
+            5.5635,
+            7.386,
+            0.013645534557857544,
+            0.11781176138231403
+          ],
+          [
+            16,
+            "L",
+            12.0325,
+            9.366999999999999,
+            2.6655000000000015,
+            14.91204677745599,
+            3.6849959546112907,
+            null,
+            3,
+            "L",
+            12.619,
+            5.9475,
+            6.6715,
+            0.07138830378862362,
+            0.00016223574128859954
+          ],
+          [
+            18,
+            "L",
+            12.794,
+            8.685500000000001,
+            4.108499999999999,
+            10.113111952829138,
+            1.3412751225217314,
+            null,
+            4,
+            "L",
+            14.4425,
+            6.279999999999999,
+            8.162500000000001,
+            0.35962317558349205,
+            3.3717669793310323
+          ],
+          [
+            20,
+            "L",
+            9.568,
+            8.376999999999999,
+            1.1910000000000007,
+            8.246155135664948,
+            19.220633809088934,
+            null,
+            6,
+            "L",
+            12.9555,
+            5.987500000000001,
+            6.968,
+            0.09436317558349563,
+            0.12196660753616033
+          ],
+          [
+            21,
+            "L",
+            12.459,
+            6.865500000000001,
+            5.593499999999999,
+            1.8499044901425705,
+            2.229450122521737,
+            null,
+            7,
+            "L",
+            12.605,
+            6.675,
+            5.930000000000001,
+            0.9894000345578482,
+            0.0000015947156476012274
+          ],
+          [
+            23,
+            "L",
+            11.974499999999999,
+            8.1855,
+            3.7889999999999997,
+            7.183000012530622,
+            3.91103753670085,
+            null,
+            9,
+            "L",
+            13.17,
+            6.2935,
+            6.8765,
+            0.37599694481426177,
+            0.31779960753615943
+          ],
+          [
+            26,
+            "L",
+            11.585,
+            8.4305,
+            3.1545000000000005,
+            8.556279863276895,
+            5.603324928491891,
+            null,
+            13,
+            "L",
+            13.511000000000001,
+            6.3455,
+            7.165500000000001,
+            0.4424722781475953,
+            0.8185493639464172
+          ],
+          [
+            30,
+            "L",
+            11.932500000000001,
+            8.397499999999999,
+            3.535000000000002,
+            8.364311475217187,
+            4.078922820282932,
+            null,
+            14,
+            "L",
+            13.525500000000001,
+            7.7165,
+            5.809000000000001,
+            4.146053008916814,
+            0.8449969921515453
+          ],
+          [
+            34,
+            "L",
+            10.2065,
+            7.5945,
+            2.612,
+            4.364388699097791,
+            14.02977652177549,
+            null,
+            17,
+            "L",
+            11.801499999999999,
+            6.0545,
+            5.746999999999999,
+            0.1400150858399049,
+            0.6476431972797531
+          ],
+          [
+            35,
+            "L",
+            10.612,
+            7.8715,
+            2.7405,
+            5.598485714023164,
+            11.156497331476979,
+            null,
+            18,
+            "L",
+            13.766,
+            6.1345,
+            7.6315,
+            0.2062848294296479,
+            1.3449903254848765
+          ],
+          [
+            36,
+            "L",
+            10.585999999999999,
+            7.939,
+            2.6469999999999985,
+            5.922467075963462,
+            11.330860316551618,
+            null,
+            21,
+            "L",
+            16.2375,
+            8.403,
+            7.8345,
+            7.413018496096298,
+            13.185883453690005
+          ]
+        ]
+      }
+    },
+    "Brys_Jacquemyn_JEcol_2019_2.xlsx": {
+      "Sheet1": {
+        "n_rows": 362,
+        "first_rows": [
+          [
+            "The impact of individual inaccuracy of reciprocal herkogamy on legitimate pollen deposition and seed set in a distylous self-incompatible herb ",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Rein Brys, Hans Jacquemyn",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Pollen deposition on stigmas of long- and short-styled indviduals of the distylous herb Primula veris in forest and grassland population",
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            "Habitat",
+            "Individual",
+            "Morph",
+            "Male inaccuracy",
+            "Female inaccuracy",
+            "Legitimate pollen deposition",
+            "Illegitimate pollen deposition",
+            "Total pollen deposition"
+          ],
+          [
+            "Forest",
+            16,
+            "L",
+            15.67861579,
+            3.660747392,
+            75,
+            312.5,
+            387.5
+          ],
+          [
+            "Forest",
+            23,
+            "L",
+            7.71796845,
+            3.886055117,
+            25,
+            112.5,
+            137.5
+          ],
+          [
+            "Forest",
+            26,
+            "L",
+            9.139273812,
+            5.573414276,
+            100,
+            475,
+            575
+          ],
+          [
+            "Forest",
+            30,
+            "L",
+            8.940836682,
+            4.053408986,
+            125,
+            387.5,
+            512.5
+          ],
+          [
+            "Forest",
+            30,
+            "L",
+            8.940836682,
+            4.053408986,
+            100,
+            337.5,
+            437.5
+          ],
+          [
+            "Forest",
+            34,
+            "L",
+            4.783507841,
+            13.9824241,
+            12.5,
+            337.5,
+            350
+          ],
+          [
+            "Forest",
+            35,
+            "L",
+            6.071903088,
+            11.11427559,
+            50,
+            487.5,
+            537.5
+          ],
+          [
+            "Forest",
+            36,
+            "L",
+            6.409115968,
+            11.2883096,
+            50,
+            537.5,
+            587.5
+          ],
+          [
+            "Forest",
+            40,
+            "L",
+            1.089149359,
+            5.535705348,
+            12.5,
+            300,
+            312.5
+          ],
+          [
+            "Forest",
+            42,
+            "L",
+            20.10736077,
+            10.26438552,
+            0,
+            137.5,
+            137.5
+          ],
+          [
+            "Forest",
+            50,
+            "L",
+            4.058706591,
+            3.095164537,
+            12.5,
+            512.5,
+            525
+          ],
+          [
+            "Forest",
+            59,
+            "L",
+            4.539555171,
+            0.156968124,
+            75,
+            175,
+            250
+          ],
+          [
+            "Forest",
+            59,
+            "L",
+            4.539555171,
+            0.156968124,
+            87.5,
+            187.5,
+            275
+          ],
+          [
+            "Forest",
+            60,
+            "L",
+            6.857187403,
+            20.5463481,
+            25,
+            225,
+            250
+          ]
+        ]
+      }
+    }
+  }
+}

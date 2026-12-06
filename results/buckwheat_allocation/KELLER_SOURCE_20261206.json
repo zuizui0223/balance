@@ -1,0 +1,287 @@
+{
+  "provenance": {
+    "run": 47596409541,
+    "head": "64fd9e2dfe6e9b8f320806a6f29487ec0b501abf",
+    "artifacts": [
+      {
+        "id": 15964982683,
+        "name": "distyly-source-brys",
+        "digest": "sha256:3a39bf4439b03cfb1ae15e0a1da9d1686dce45d6d2d1c7b4390356054422b5d8"
+      },
+      {
+        "id": 15964777537,
+        "name": "buckwheat-allocation",
+        "digest": "sha256:e3b401f61b5aab04f6752e018adf4fdf20ea48802d57d3cea6ca1f7c03f0a7ab"
+      },
+      {
+        "id": 15964423281,
+        "name": "distyly-source-keller",
+        "digest": "sha256:4b447fde5087ca2857cf7c77c256a3051fe53d5d7df892dc1bca5909a10381ff"
+      }
+    ]
+  },
+  "doi": "10.5061/dryad.mn6np",
+  "attempts": [],
+  "official_files": {
+    "FE-2013-00720.xlsx": {
+      "size": 25620,
+      "algorithm": "md5",
+      "digest": "50d0fc5474a47fc3f135cfcac936302c",
+      "id": "56218"
+    }
+  },
+  "mirrors": [
+    {
+      "id": 5003457,
+      "files": [
+        {
+          "key": "FE-2013-00720.xlsx",
+          "size": 25620,
+          "checksum": "md5:50d0fc5474a47fc3f135cfcac936302c"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "FE-2013-00720.xlsx",
+      "url": "https://datadryad.org/downloads/file_stream/56218",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "FE-2013-00720.xlsx",
+      "url": "https://zenodo.org/api/records/5003457/files/FE-2013-00720.xlsx/content",
+      "sha256": "265d8d5a28cbe819fa2e4401a814d5085d222ac56d836150f8a09941b53b325b",
+      "authenticated": true,
+      "schema": {
+        "Raw Data  Experiment A": {
+          "rows": 165,
+          "cols": 7,
+          "first_rows": [
+            [
+              "Species Membership",
+              "Donor-Morph Type",
+              "Organ Type",
+              "Run Number",
+              "Recipient Position",
+              "Number of  Pollen Grains",
+              "Anther-Stigma Distance Between Flowers"
+            ],
+            [
+              "P. elatior",
+              "L-Morph",
+              "Reciprocal (compatible)",
+              1,
+              "First recipient flower",
+              214,
+              0.93529
+            ],
+            [
+              "P. elatior",
+              "L-Morph",
+              "Reciprocal (compatible)",
+              1,
+              "Second recipient flower",
+              133,
+              1.181911
+            ],
+            [
+              "P. elatior",
+              "L-Morph",
+              "Non-reciprocal (incompatible)",
+              1,
+              "First recipient flower",
+              15,
+              4.537053
+            ],
+            [
+              "P. elatior",
+              "L-Morph",
+              "Non-reciprocal (incompatible)",
+              1,
+              "Second recipient flower",
+              12,
+              4.510069
+            ]
+          ]
+        },
+        "Raw Data Experiment B": {
+          "rows": 25,
+          "cols": 9,
+          "first_rows": [
+            [
+              "Pollen Type",
+              "Bee Identity",
+              "Pollen-Carrying Parts of Bees",
+              "Number of Pollen Grains",
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Pollen of L-flowers",
+              "Bee01",
+              "Distal Part",
+              162,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Pollen of L-flowers",
+              "Bee02",
+              "Distal Part",
+              549,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Pollen of L-flowers",
+              "Bee03",
+              "Distal Part",
+              1924,
+              null,
+              null,
+              null,
+              null,
+              null
+            ],
+            [
+              "Pollen of L-flowers",
+              "BeeL",
+              "Distal Part",
+              1850,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          ]
+        },
+        "Raw Data Experiment C": {
+          "rows": 39,
+          "cols": 4,
+          "first_rows": [
+            [
+              "Experimental Run No",
+              "Pollination Type",
+              "Morph Type",
+              "Number of Pollen Grains"
+            ],
+            [
+              1,
+              "self-pollination",
+              "L-morph",
+              2416
+            ],
+            [
+              1,
+              "intra-morph transfer",
+              "L-morph",
+              15
+            ],
+            [
+              3,
+              "self-pollination",
+              "L-morph",
+              2835
+            ],
+            [
+              3,
+              "intra-morph transfer",
+              "L-morph",
+              637
+            ]
+          ]
+        },
+        "Raw Data Experiment D": {
+          "rows": 80,
+          "cols": 5,
+          "first_rows": [
+            [
+              "Flower Provenance",
+              "Plant Identity",
+              "Morph Type",
+              "Anther-Stigma Distance within Flowers",
+              "Number of Pollen Grains"
+            ],
+            [
+              "EL09",
+              21,
+              "S-morph",
+              8.783,
+              967
+            ],
+            [
+              "EL09",
+              22,
+              "S-morph",
+              7.645,
+              375
+            ],
+            [
+              "EL09",
+              23,
+              "S-morph",
+              6.182,
+              629
+            ],
+            [
+              "EL09",
+              24,
+              "S-morph",
+              8.061,
+              290
+            ]
+          ]
+        },
+        "Raw Data Experiment E": {
+          "rows": 108,
+          "cols": 4,
+          "first_rows": [
+            [
+              "Pollination Treatment",
+              "Morph Type",
+              "Plant Identity",
+              "Number of Developing Seeds"
+            ],
+            [
+              "self",
+              "S-morph",
+              "S-morph1",
+              29
+            ],
+            [
+              "self",
+              "S-morph",
+              "S-morph2",
+              7
+            ],
+            [
+              "self",
+              "S-morph",
+              "S-morph3",
+              0
+            ],
+            [
+              "self",
+              "S-morph",
+              "S-morph4",
+              1
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "all_expected_authenticated": true
+}
