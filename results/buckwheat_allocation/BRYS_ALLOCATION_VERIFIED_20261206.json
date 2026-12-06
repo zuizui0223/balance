@@ -1,0 +1,610 @@
+{
+  "provenance": {
+    "run": 47596969724,
+    "job": 145916114560,
+    "head": "b69c72ba1160f0a99cdb2c4ad69e4f80ad8d8481",
+    "artifact_id": 15964249751,
+    "artifact_digest": "sha256:8318a715da1b5884f6eb42cfb1d88b10b43683d0a8ea294e8013cc47b1854907"
+  },
+  "doi": "10.1111/1365-2745.13258",
+  "source_sha256": "524cf8e92950d3fb753dabe8d5cee7bf0baef6b2b198eef35395a877d7bbd490",
+  "audit": {
+    "nonstandard_rows": [],
+    "invalid_numeric_rows": [],
+    "ambiguous_plants": [],
+    "source_habitat_labels": {
+      "Forest": 174,
+      "Grasland": 182
+    },
+    "n_parsed_stigma_rows": 356,
+    "n_plant_records": 318,
+    "n_retained_stigma_rows": 356
+  },
+  "fits": {
+    "Forest/L": {
+      "primary": {
+        "n_plants": 77,
+        "transform": "log1p",
+        "adjust_male": false,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.06616636488474399,
+            "se_HC1": 0.049177504765740315,
+            "working_t95": [
+              -0.16413297805703078,
+              0.0318002482875428
+            ],
+            "p_nominal": 0.1825305099160905,
+            "p_Holm_12": 0.9126525495804525
+          },
+          "legitimate_count": {
+            "estimate": -0.2883389908785799,
+            "se_HC1": 0.04565793425629214,
+            "working_t95": [
+              -0.3792942600578322,
+              -0.1973837216993276
+            ],
+            "p_nominal": 1.7299857671463985e-8,
+            "p_Holm_12": 2.0759829205756783e-7
+          },
+          "legitimate_fraction": {
+            "estimate": -0.22217262599383591,
+            "se_HC1": 0.06469149263967633,
+            "working_t95": [
+              -0.3510446878269553,
+              -0.09330056416071653
+            ],
+            "p_nominal": 0.0009708184546983136,
+            "p_Holm_12": 0.006795729182888195
+          },
+          "allocation_minus_total": {
+            "estimate": -0.1560062611090919,
+            "se_HC1": 0.10546177236001451,
+            "working_t95": [
+              -0.3660968849923709,
+              0.05408436277418707
+            ],
+            "p_nominal": 0.1432567439478906
+          }
+        },
+        "legitimate_zero_plants": 3,
+        "total_zero_plants": 0,
+        "observed_mean_total": 411.15584415584414,
+        "observed_legitimate_fraction": 0.13808079850911273
+      },
+      "adjust_male": {
+        "n_plants": 77,
+        "transform": "log1p",
+        "adjust_male": true,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.06658962997398502,
+            "se_HC1": 0.04926387645430892,
+            "working_t95": [
+              -0.16475004655041536,
+              0.03157078660244532
+            ],
+            "p_nominal": 0.18059099698255573
+          },
+          "legitimate_count": {
+            "estimate": -0.28944733342177664,
+            "se_HC1": 0.045845857498057106,
+            "working_t95": [
+              -0.3807971985605223,
+              -0.198097468283031
+            ],
+            "p_nominal": 1.817815919485245e-8
+          },
+          "legitimate_fraction": {
+            "estimate": -0.22285770344779163,
+            "se_HC1": 0.06576311594198628,
+            "working_t95": [
+              -0.35389357234082586,
+              -0.0918218345547574
+            ],
+            "p_nominal": 0.0011281486003340208
+          },
+          "allocation_minus_total": {
+            "estimate": -0.1562680734738066,
+            "se_HC1": 0.10677823389472654,
+            "working_t95": [
+              -0.3690283488476521,
+              0.056492201900038896
+            ],
+            "p_nominal": 0.14757032338184958
+          }
+        },
+        "legitimate_zero_plants": 3,
+        "total_zero_plants": 0,
+        "observed_mean_total": 411.15584415584414,
+        "observed_legitimate_fraction": 0.13808079850911273
+      },
+      "raw_scale": {
+        "n_plants": 77,
+        "transform": "raw",
+        "adjust_male": false,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.03994550419420746,
+            "se_HC1": 0.06244965844317927,
+            "working_t95": [
+              -0.16435160329556917,
+              0.08446059490715424
+            ],
+            "p_nominal": 0.5243536151933919
+          },
+          "legitimate_count": {
+            "estimate": -0.38628729834206,
+            "se_HC1": 0.07923090991473271,
+            "working_t95": [
+              -0.5441233646467566,
+              -0.2284512320373634
+            ],
+            "p_nominal": 0.00000591967592488405
+          },
+          "legitimate_fraction": {
+            "estimate": -0.34634179414785254,
+            "se_HC1": 0.08946361566088508,
+            "working_t95": [
+              -0.5245624556107304,
+              -0.1681211326849747
+            ],
+            "p_nominal": 0.00022934686652133497
+          },
+          "allocation_minus_total": {
+            "estimate": -0.3063962899536451,
+            "se_HC1": 0.13240037631238114,
+            "working_t95": [
+              -0.570151364796247,
+              -0.04264121511104324
+            ],
+            "p_nominal": 0.023399124137080486
+          }
+        },
+        "legitimate_zero_plants": 3,
+        "total_zero_plants": 0,
+        "observed_mean_total": 411.15584415584414,
+        "observed_legitimate_fraction": 0.13808079850911273
+      }
+    },
+    "Forest/S": {
+      "primary": {
+        "n_plants": 59,
+        "transform": "log1p",
+        "adjust_male": false,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.2550624706213916,
+            "se_HC1": 0.0690393208715266,
+            "working_t95": [
+              -0.39331132599953234,
+              -0.11681361524325087
+            ],
+            "p_nominal": 0.0004958036258526625,
+            "p_Holm_12": 0.0039664290068213
+          },
+          "legitimate_count": {
+            "estimate": -0.3323865377196525,
+            "se_HC1": 0.05420852788889534,
+            "working_t95": [
+              -0.44093724241617865,
+              -0.22383583302312632
+            ],
+            "p_nominal": 8.747132811609566e-8,
+            "p_Holm_12": 9.621846092770522e-7
+          },
+          "legitimate_fraction": {
+            "estimate": -0.0773240670982609,
+            "se_HC1": 0.05283583868289141,
+            "working_t95": [
+              -0.1831260090734226,
+              0.028477874876900816
+            ],
+            "p_nominal": 0.14882978020425752,
+            "p_Holm_12": 0.8929786812255451
+          },
+          "allocation_minus_total": {
+            "estimate": 0.1777384035231307,
+            "se_HC1": 0.11035190463046445,
+            "working_t95": [
+              -0.043237473866349685,
+              0.3987142809126111
+            ],
+            "p_nominal": 0.1127803355071331
+          }
+        },
+        "legitimate_zero_plants": 0,
+        "total_zero_plants": 0,
+        "observed_mean_total": 156.5550847457627,
+        "observed_legitimate_fraction": 0.6698784745716838
+      },
+      "adjust_male": {
+        "n_plants": 59,
+        "transform": "log1p",
+        "adjust_male": true,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.2682517768797111,
+            "se_HC1": 0.0675084344067538,
+            "working_t95": [
+              -0.403487421548991,
+              -0.13301613221043118
+            ],
+            "p_nominal": 0.0002045736060903158
+          },
+          "legitimate_count": {
+            "estimate": -0.34541232529158145,
+            "se_HC1": 0.05455918926817973,
+            "working_t95": [
+              -0.4547075148209269,
+              -0.23611713576223597
+            ],
+            "p_nominal": 4.377646515595277e-8
+          },
+          "legitimate_fraction": {
+            "estimate": -0.07716054841187037,
+            "se_HC1": 0.049585719501733426,
+            "working_t95": [
+              -0.17649268079111177,
+              0.02217158396737104
+            ],
+            "p_nominal": 0.12531724783501894
+          },
+          "allocation_minus_total": {
+            "estimate": 0.1910912284678407,
+            "se_HC1": 0.10514542051611224,
+            "working_t95": [
+              -0.019540359310417726,
+              0.4017228162460992
+            ],
+            "p_nominal": 0.07450752570781978
+          }
+        },
+        "legitimate_zero_plants": 0,
+        "total_zero_plants": 0,
+        "observed_mean_total": 156.5550847457627,
+        "observed_legitimate_fraction": 0.6698784745716838
+      },
+      "raw_scale": {
+        "n_plants": 59,
+        "transform": "raw",
+        "adjust_male": false,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.24842229219354,
+            "se_HC1": 0.09136886845371048,
+            "working_t95": [
+              -0.43138529532659897,
+              -0.06545928906048107
+            ],
+            "p_nominal": 0.008664376301791293
+          },
+          "legitimate_count": {
+            "estimate": -0.38392855740964943,
+            "se_HC1": 0.09414904899807122,
+            "working_t95": [
+              -0.5724587760533837,
+              -0.19539833876591522
+            ],
+            "p_nominal": 0.0001426606885992374
+          },
+          "legitimate_fraction": {
+            "estimate": -0.13550626521610942,
+            "se_HC1": 0.09016150346012831,
+            "working_t95": [
+              -0.316051561652763,
+              0.045039031220544146
+            ],
+            "p_nominal": 0.13837807430942672
+          },
+          "allocation_minus_total": {
+            "estimate": 0.11291602697743058,
+            "se_HC1": 0.15521175931662892,
+            "working_t95": [
+              -0.197890159929908,
+              0.42372221388476916
+            ],
+            "p_nominal": 0.46989954508827947
+          }
+        },
+        "legitimate_zero_plants": 0,
+        "total_zero_plants": 0,
+        "observed_mean_total": 156.5550847457627,
+        "observed_legitimate_fraction": 0.6698784745716838
+      }
+    },
+    "Grassland/L": {
+      "primary": {
+        "n_plants": 108,
+        "transform": "log1p",
+        "adjust_male": false,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": 0.00046791085035393054,
+            "se_HC1": 0.047295505943096776,
+            "working_t95": [
+              -0.09330002972363252,
+              0.09423585142434038
+            ],
+            "p_nominal": 0.9921249759962782,
+            "p_Holm_12": 1
+          },
+          "legitimate_count": {
+            "estimate": -0.04967451546754264,
+            "se_HC1": 0.05166197128294565,
+            "working_t95": [
+              -0.15209939826766636,
+              0.05275036733258107
+            ],
+            "p_nominal": 0.3384742211012549,
+            "p_Holm_12": 1
+          },
+          "legitimate_fraction": {
+            "estimate": -0.05014242631789657,
+            "se_HC1": 0.05479949534327907,
+            "working_t95": [
+              -0.15878775572858747,
+              0.058502903092794344
+            ],
+            "p_nominal": 0.36225995493676666,
+            "p_Holm_12": 1
+          },
+          "allocation_minus_total": {
+            "estimate": -0.0506103371682505,
+            "se_HC1": 0.08837839027580913,
+            "working_t95": [
+              -0.22582909172343307,
+              0.12460841738693207
+            ],
+            "p_nominal": 0.5680909229730529
+          }
+        },
+        "legitimate_zero_plants": 0,
+        "total_zero_plants": 0,
+        "observed_mean_total": 366.7824074074074,
+        "observed_legitimate_fraction": 0.1857052698011991
+      },
+      "adjust_male": {
+        "n_plants": 108,
+        "transform": "log1p",
+        "adjust_male": true,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.03422718377242759,
+            "se_HC1": 0.05255802860051418,
+            "working_t95": [
+              -0.13844004563904128,
+              0.06998567809418611
+            ],
+            "p_nominal": 0.5163229799572115
+          },
+          "legitimate_count": {
+            "estimate": -0.043435020051846226,
+            "se_HC1": 0.05351273929593088,
+            "working_t95": [
+              -0.1495408968673324,
+              0.06267085676363994
+            ],
+            "p_nominal": 0.41881365212690913
+          },
+          "legitimate_fraction": {
+            "estimate": -0.009207836279418638,
+            "se_HC1": 0.05343090799449741,
+            "working_t95": [
+              -0.11515145674055272,
+              0.09673578418171544
+            ],
+            "p_nominal": 0.8635085355625434
+          },
+          "allocation_minus_total": {
+            "estimate": 0.02501934749300895,
+            "se_HC1": 0.09149209436898666,
+            "working_t95": [
+              -0.15639257464801887,
+              0.2064312696340368
+            ],
+            "p_nominal": 0.785037483035535
+          }
+        },
+        "legitimate_zero_plants": 0,
+        "total_zero_plants": 0,
+        "observed_mean_total": 366.7824074074074,
+        "observed_legitimate_fraction": 0.1857052698011991
+      },
+      "raw_scale": {
+        "n_plants": 108,
+        "transform": "raw",
+        "adjust_male": false,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": 0.002502316725172037,
+            "se_HC1": 0.04231572233426448,
+            "working_t95": [
+              -0.08139271850203371,
+              0.08639735195237778
+            ],
+            "p_nominal": 0.9529563641913797
+          },
+          "legitimate_count": {
+            "estimate": -0.07270285458734467,
+            "se_HC1": 0.04948039993680789,
+            "working_t95": [
+              -0.17080256001039001,
+              0.025396850835700688
+            ],
+            "p_nominal": 0.1447060162882787
+          },
+          "legitimate_fraction": {
+            "estimate": -0.07520517131251671,
+            "se_HC1": 0.06282558962960315,
+            "working_t95": [
+              -0.19976301327750234,
+              0.04935267065246893
+            ],
+            "p_nominal": 0.2339585729822203
+          },
+          "allocation_minus_total": {
+            "estimate": -0.07770748803768875,
+            "se_HC1": 0.09501073707770757,
+            "working_t95": [
+              -0.2660755152010282,
+              0.11066053912565067
+            ],
+            "p_nominal": 0.41525977101940525
+          }
+        },
+        "legitimate_zero_plants": 0,
+        "total_zero_plants": 0,
+        "observed_mean_total": 366.7824074074074,
+        "observed_legitimate_fraction": 0.1857052698011991
+      }
+    },
+    "Grassland/S": {
+      "primary": {
+        "n_plants": 74,
+        "transform": "log1p",
+        "adjust_male": false,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.22273312729720882,
+            "se_HC1": 0.04543389412385167,
+            "working_t95": [
+              -0.31330393992468003,
+              -0.1321623146697376
+            ],
+            "p_nominal": 0.000005665913018196304,
+            "p_Holm_12": 0.00005665913018196304
+          },
+          "legitimate_count": {
+            "estimate": -0.23082481671756985,
+            "se_HC1": 0.05303140416060379,
+            "working_t95": [
+              -0.3365409888006543,
+              -0.1251086446344854
+            ],
+            "p_nominal": 0.00004367907037776174,
+            "p_Holm_12": 0.00039311163339985565
+          },
+          "legitimate_fraction": {
+            "estimate": -0.008091689420361037,
+            "se_HC1": 0.04020806417285692,
+            "working_t95": [
+              -0.0882450004349538,
+              0.07206162159423173
+            ],
+            "p_nominal": 0.8410741202640759,
+            "p_Holm_12": 1
+          },
+          "allocation_minus_total": {
+            "estimate": 0.21464143787684778,
+            "se_HC1": 0.06745016302668647,
+            "working_t95": [
+              0.08018199531774467,
+              0.3491008804359509
+            ],
+            "p_nominal": 0.002158049146934102
+          }
+        },
+        "legitimate_zero_plants": 0,
+        "total_zero_plants": 0,
+        "observed_mean_total": 135.30405405405406,
+        "observed_legitimate_fraction": 0.6048689138576779
+      },
+      "adjust_male": {
+        "n_plants": 74,
+        "transform": "log1p",
+        "adjust_male": true,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.2244261192785847,
+            "se_HC1": 0.04662768676714915,
+            "working_t95": [
+              -0.31739908606592493,
+              -0.13145315249124442
+            ],
+            "p_nominal": 0.000008109480302906847
+          },
+          "legitimate_count": {
+            "estimate": -0.23170767506783185,
+            "se_HC1": 0.05408721261499456,
+            "working_t95": [
+              -0.3395545139467565,
+              -0.12386083618890723
+            ],
+            "p_nominal": 0.00005666122222426612
+          },
+          "legitimate_fraction": {
+            "estimate": -0.007281555789247163,
+            "se_HC1": 0.040257629583470296,
+            "working_t95": [
+              -0.0875529893023936,
+              0.07298987772389927
+            ],
+            "p_nominal": 0.8569818510495295
+          },
+          "allocation_minus_total": {
+            "estimate": 0.21714456348933753,
+            "se_HC1": 0.06829501634388069,
+            "working_t95": [
+              0.08096816859354805,
+              0.353320958385127
+            ],
+            "p_nominal": 0.0021867839971549375
+          }
+        },
+        "legitimate_zero_plants": 0,
+        "total_zero_plants": 0,
+        "observed_mean_total": 135.30405405405406,
+        "observed_legitimate_fraction": 0.6048689138576779
+      },
+      "raw_scale": {
+        "n_plants": 74,
+        "transform": "raw",
+        "adjust_male": false,
+        "female_inaccuracy_effect_per_SD": {
+          "total": {
+            "estimate": -0.24997474108454898,
+            "se_HC1": 0.0781867983989333,
+            "working_t95": [
+              -0.40583727508675926,
+              -0.09411220708233867
+            ],
+            "p_nominal": 0.0020627282127104324
+          },
+          "legitimate_count": {
+            "estimate": -0.24406258577639217,
+            "se_HC1": 0.1025669058655778,
+            "working_t95": [
+              -0.44852597576465936,
+              -0.03959919578812501
+            ],
+            "p_nominal": 0.01998579639305322
+          },
+          "legitimate_fraction": {
+            "estimate": 0.005912155308156808,
+            "se_HC1": 0.05031105486100026,
+            "working_t95": [
+              -0.09438109955757386,
+              0.10620541017388747
+            ],
+            "p_nominal": 0.9067814935284901
+          },
+          "allocation_minus_total": {
+            "estimate": 0.2558868963927058,
+            "se_HC1": 0.08227262723023822,
+            "working_t95": [
+              0.0918794114756725,
+              0.4198943813097391
+            ],
+            "p_nominal": 0.002678528495433615
+          }
+        },
+        "legitimate_zero_plants": 0,
+        "total_zero_plants": 0,
+        "observed_mean_total": 135.30405405405406,
+        "observed_legitimate_fraction": 0.6048689138576779
+      }
+    }
+  },
+  "scope": "Original P. veris pollen sheet, no cross-workbook merge (reported inaccuracy values differ for overlapping IDs). Equal plant means within habitat/morph, repeated stigma rows averaged within source plant. Source pollen counts estimated by microscopy; no grain-level binomial independence. Same two working PPML log-mean fits with stacked plant sandwich; log legitimate fraction = log(mean legit)-log(mean total) of fitted means, not average plant probability or causal mediation. Primary female inaccuracy log1p scaled within habitat/morph, two sensitivity specifications. Traits observational, two habitats are two populations, not independent habitat replicates. No seed data in this sheet; no fit of seed outcome. Post-open exploratory nominal and Holm results; no V4/structural promotion."
+}
