@@ -104,6 +104,44 @@ def fit_hand(rows,fields,between,within,rng):
     if np.all(np.isfinite(point)):
         result['log_closure_error']=float(point[-1]-sum(point[:-1]))
     return result
+def sowing_audit(rows):
+    published={'EL':{'seeds':1177,'L-morph':15,'S-morph':24},'VU':{'seeds':1143,'L-morph':16,'S-morph':18}}
+    out={}
+    for sp in SP:
+        a=[r for r in rows if r['species']==sp]
+        observed=[r for r in a if r['seedling'] is not None]
+        z={'recorded_rows':len(observed),'missing_seedling_rows':len(a)-len(observed),
+           'recorded_total_seeds':sum(r['seed'] for r in observed),'recorded_filled_seeds':sum(r['filled'] for r in observed),
+           'recorded_seedlings':sum(r['seedling'] for r in observed),
+           'observed_morph_plants':{m:len({r['plant'] for r in observed if r['morph']==m}) for m in M},
+           'missing_rows_within_partly_observed_plant':sum(r['seedling'] is None and r['plant'] in {q['plant'] for q in observed} for r in a),
+           'published_sown_seeds':published[sp]['seeds'],'published_germination_plant_counts':{m:published[sp][m] for m in M}}
+        z['sown_seed_count_matches_total_seed_sum']=z['recorded_total_seeds']==z['published_sown_seeds']
+        z['sown_seed_count_matches_filled_seed_sum']=z['recorded_filled_seeds']==z['published_sown_seeds']
+        z['all_plant_counts_match_published']=z['observed_morph_plants']==z['published_germination_plant_counts']
+        out[sp]=z
+    return {'by_species':out,'scope':'Aggregate consistency only. No separately recorded seed-sowing denominator per flower. Matching totals would support, but not prove, per-flower sowing completeness. No germination-probability claim.'}
+def interaction_audit(rows,fields,between,within,seed):
+    # Direct differences of log response ratios across disjoint mother-plant strata.
+    rng=np.random.default_rng(seed);samples={};obs={}
+    names=['fruit_per_flower']+['seed_per_fruit','filled_per_seed','recorded_seedlings_per_filled'][:len(fields)-1]+[fields[-1]+'_per_flower']
+    for (sp,m),a in sorted(group(rows,lambda r:(r['species'],r['morph'])).items()):
+        a=[r for r in a if r['treatment'] in (between,within) and all(r[f] is not None for f in fields)]
+        p=plant_means(a,fields);ids=sorted({i for i,t in p if t==between}&{i for i,t in p if t==within})
+        x=np.array([p[i,between] for i in ids]);y=np.array([p[i,within] for i in ids])
+        idx=rng.integers(len(ids),size=(B,len(ids)))
+        obs[sp,m]=decomp(x.mean(0),fields)-decomp(y.mean(0),fields)
+        samples[sp,m]=decomp(x[idx].mean(1),fields)-decomp(y[idx].mean(1),fields)
+    contrasts={}
+    terms={'S_minus_L_EL':[(('EL','S-morph'),1),(('EL','L-morph'),-1)],
+           'S_minus_L_VU':[(('VU','S-morph'),1),(('VU','L-morph'),-1)],
+           'VU_minus_EL_L':[(('VU','L-morph'),1),(('EL','L-morph'),-1)],
+           'VU_minus_EL_S':[(('VU','S-morph'),1),(('EL','S-morph'),-1)],
+           'species_by_morph':[(('VU','S-morph'),1),(('VU','L-morph'),-1),(('EL','S-morph'),-1),(('EL','L-morph'),1)]}
+    for name,t in terms.items():
+        u=sum(w*obs[k] for k,w in t);z=sum(w*samples[k] for k,w in t)
+        contrasts[name]={n:stat(u[i],z[:,i]) for i,n in enumerate(names)}
+    return {'contrasts':contrasts,'scope':'Nominal percentile intervals for direct contrasts, independent resampling of mother plants within each species×morph stratum. Exploratory, no adjustment across stages or contrasts, no replicate species pairs.'}
 def hand_result(rows):
     if len(rows)!=369:raise ValueError('pinned workbook has 369 observed hand pollinations, got '+str(len(rows)))
     groups=group(rows,lambda r:(r['species'],r['morph']))
@@ -119,7 +157,7 @@ def hand_result(rows):
         for t,v in group(a,lambda r:r['treatment']).items():
             audit['counts'][key][t]={'n_flowers':len(v),'n_plants':len({r['plant'] for r in v}),'missing':{f:sum(r[f] is None for r in v) for f in ('seed','filled','seedling')},'sums':{f:sum(r[f] for r in v if r[f] is not None) for f in ('fruit','seed','filled','seedling')},'zero_seedlings_with_positive_filled':sum(r['seedling']==0 and r['filled'] is not None and r['filled']>0 for r in v)}
         fits[key]={'through_filled':fit_hand(a,['fruit','seed','filled'],TR[1],TR[0],rng),'through_recorded_seedlings':fit_hand(a,['fruit','seed','filled','seedling'],TR[1],TR[0],rng),'intramorph_inter_vs_intra':fit_hand(a,['fruit','seed','filled'],TR[3],TR[2],rng)}
-    return {'audit':audit,'stage_budgets':fits,'scope':'Published allocation 389 flowers/91 plants versus pinned workbook 369 flowers/86 plants; 20 flower records absent and 56 seedling records explicitly missing. Paired maternal plant means, separate complete rows for fruit/seed/filled and recorded seedling analyses. No missing entries replaced by zeros. Ratios of means telescope exactly; cumulative seedling counts only reflect recorded germination experiment. Original study germinated a subset of seeds and plants; no number sown per fruit in this table, recorded seedlings/filled cannot be interpreted as germination probability. No direct link to transport experiment. Intermorph vs intramorph identities and species kept distinct. Conditional bootstrap, no new independent species or causal partition of physiological barriers.'}
+    return {'audit':audit,'sowing_audit':sowing_audit(rows),'stage_budgets':fits,'direct_interactions':{'through_filled':interaction_audit(rows,['fruit','seed','filled'],TR[1],TR[0],20261211),'through_recorded_seedlings':interaction_audit(rows,['fruit','seed','filled','seedling'],TR[1],TR[0],20261212)},'scope':'Published allocation 389 flowers/91 plants versus pinned workbook 369 flowers/86 plants; 20 flower records absent and 56 seedling records explicitly missing. Paired maternal plant means, separate complete rows for fruit/seed/filled and recorded seedling analyses. No missing entries replaced by zeros. Ratios of means telescope exactly; cumulative seedling counts only reflect recorded germination experiment. Original study germinated a subset of seeds and plants; no number sown per fruit in this table, recorded seedlings/filled cannot be interpreted as germination probability. No direct link to transport experiment. Intermorph vs intramorph identities and species kept distinct. Conditional bootstrap, no new independent species or causal partition of physiological barriers.'}
 def main():
     p=argparse.ArgumentParser();p.add_argument('--out',type=pathlib.Path,required=True);a=p.parse_args()
     w=load_workbook(io.BytesIO(fetch(SRC,SHA,MD5,1204586)),read_only=True,data_only=True)
