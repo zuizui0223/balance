@@ -69,12 +69,12 @@ def hand(w):
         if p in g[int(k),m,b,t,a]:raise ValueError('duplicate treatment type')
         g[int(k),m,b,t,a][p]=[x,y,z]
     # Keep exact raw labels; mixed rows paired only when both compatible and incompatible recorded.
-    mixed=[];unpaired=[]
+    mixed=[];unpaired=[];input_count_exceedances=[]
     for (k,m,b,t,a),v in sorted(g.items()):
         if a.lower().strip()!='mixed':continue
         if set(v)!={'Compatible','Incompatible'}:
             unpaired.append({'plant':k,'morph':m,'block':b,'time':t,'labels':list(v)});continue
-        if any(x[0]>5 for x in v.values()):raise ValueError('mixed input count exceeds 5')
+        if any(x[0]>5 for x in v.values()):input_count_exceedances.append({'plant':k,'morph':m,'block':b,'time':t,'counts':v})
         mixed.append({'plant':k,'morph':m,'block':b,'time':t,'compatible':v['Compatible'],'incompatible':v['Incompatible']})
     if not mixed:return {'status':'HOLD_MIXED_KEYS','labels':dict(labels),'other':other,'invalid':invalid,'unpaired':unpaired}
     def summ(q):
@@ -83,11 +83,11 @@ def hand(w):
         by=collections.defaultdict(list)
         for r,v in zip(q,z):by[r['plant'],r['morph']].append(v)
         x=np.array([np.mean(v,axis=0) for v in by.values()]);mu=x.mean(0);rng=np.random.default_rng(20261209);boot=x[rng.integers(0,len(x),(20000,len(x)))].mean(1)
-        diff=(mu[:3]-mu[3:])/5;bd=(boot[:,:3]-boot[:,3:])/5
+        diff=mu[:3]-mu[3:];bd=boot[:,:3]-boot[:,3:]
         return {'n_pairs':len(q),'n_plants':len(x),'mean_compatible_counts':mu[:3].tolist(),'mean_incompatible_counts':mu[3:].tolist(),
-          'per_applied_grain_difference':diff.tolist(),'bootstrap95':np.quantile(bd,[.025,.975],axis=0).T.tolist()}
-    return {'status':'PAIRED_MIXED','labels':dict(labels),'n_parsed_groups':len(g),'other':other,'invalid':invalid,'unpaired':unpaired,'n_mixed':len(mixed),'mixed':summ(mixed),'by_morph_time':{m+'/'+t:summ([r for r in mixed if r['morph']==m and r['time']==t]) for m in MORPHS for t in ('1h','3h') if any(r['morph']==m and r['time']==t for r in mixed)},'scope':'Original experiment applied five compatible and five self grains to each mixed-treatment stigma. Retention, germination and tube counts divided by known applied five; plant vector resampling with repeated block/time observations averaged, conditional on greenhouse experiment. Compatible vs self (not nonself intramorph), post-open; previously established selective adhesion, new absolute budget. No assignment of effect to pollinator transport or seed success.'}
+          'compatible_minus_self_observed_counts':diff.tolist(),'bootstrap95':np.quantile(bd,[.025,.975],axis=0).T.tolist()}
+    return {'status':'PAIRED_MIXED','labels':dict(labels),'n_parsed_groups':len(g),'other':other,'invalid':invalid,'unpaired':unpaired,'n_mixed':len(mixed),'mixed':summ(mixed),'input_count_exceedances':input_count_exceedances,'within_nominal_count_sensitivity':summ([r for r in mixed if max(r['compatible'][0],r['incompatible'][0])<=5]) if any(max(r['compatible'][0],r['incompatible'][0])<=5 for r in mixed) else None,'by_morph_time':{m+'/'+t:summ([r for r in mixed if r['morph']==m and r['time']==t]) for m in MORPHS for t in ('1h','3h') if any(r['morph']==m and r['time']==t for r in mixed)},'scope':'Original experiment applied five compatible and five self grains to each mixed-treatment stigma. Some source retained counts exceed the nominal five applied per type. Preserve all paired observed counts, report count differences without dividing by five, and separately show the subset meeting nominal count cap (potential selection, not primary). No per-applied-grain probabilities; plant vector resampling with repeated block/time observations averaged, conditional on greenhouse experiment. Compatible vs self (not nonself intramorph), post-open; previously established selective adhesion, new absolute budget. No assignment of effect to pollinator transport or seed success.'}
 def main():
     p=argparse.ArgumentParser();p.add_argument('--out',required=True,type=pathlib.Path);a=p.parse_args();a.out.mkdir(parents=True,exist_ok=False)
-    w=load('Pollen loads.xlsx');f=field(w);w.close();w=load('Hand pollination experiments.xlsx');h=hand(w);w.close();d={'source':'10.5061/dryad.r48vj','field':f,'hand':h};(a.out/'RESULT.json').write_text(json.dumps(d,indent=2,ensure_ascii=False,allow_nan=False)+'\n');print('COSTA_ORIGINAL '+json.dumps(d,ensure_ascii=False,allow_nan=False))
+    w=load('Pollen loads.xlsx');f=field(w);w.close();print('COSTA_FIELD '+json.dumps(f,ensure_ascii=False,allow_nan=False));w=load('Hand pollination experiments.xlsx');h=hand(w);w.close();d={'source':'10.5061/dryad.r48vj','field':f,'hand':h};(a.out/'RESULT.json').write_text(json.dumps(d,indent=2,ensure_ascii=False,allow_nan=False)+'\n');print('COSTA_ORIGINAL '+json.dumps(d,ensure_ascii=False,allow_nan=False))
 if __name__=='__main__':main()
