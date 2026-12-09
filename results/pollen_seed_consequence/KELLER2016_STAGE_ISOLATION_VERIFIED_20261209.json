@@ -1,0 +1,2012 @@
+{
+  "provenance": {
+    "run": 48317592804,
+    "job": 148351080978,
+    "head": "0e93b477ab7b87396879cbf6178e83b34128d846",
+    "artifact_id": 16292771148,
+    "artifact_digest": "sha256:a2bac44aebf63ea28076f89a3d2a17fce3db8fc3da64255df358a32cf693df77"
+  },
+  "source_sha256": "bb738aaed1e2ce2c1b24615894c040349e6693673e2b77d896be171caab81906",
+  "transfer": {
+    "n_source_rows": 160,
+    "triad_labels": [
+      "I",
+      "II",
+      "III",
+      "IV",
+      "V",
+      "VI",
+      "VII",
+      "VIII"
+    ],
+    "n_donor_keys": 40,
+    "donor_paired": {
+      "EL/High": {
+        "n_donors": 10,
+        "ids": [
+          "EL11_S-morph",
+          "EL18_S-morph",
+          "EL19_S-morph",
+          "EL22_S-morph",
+          "EL24_S-morph",
+          "EL27_S-morph",
+          "EL2_S-morph",
+          "EL40_S-morph",
+          "EL4_S-morph",
+          "EL9_S-morph"
+        ],
+        "unmatched_donors": [],
+        "mean_within_pollen": 1469.6,
+        "mean_between_pollen": 1278.05,
+        "mean_within_distance_mm": 1.55165,
+        "mean_between_distance_mm": 1.91565,
+        "inter_vs_intra": {
+          "lnRR": -0.13965477609807206,
+          "valid_draws": 20000,
+          "percentile95": [
+            -0.535274878174723,
+            0.2508986141204232
+          ]
+        }
+      },
+      "EL/Low": {
+        "n_donors": 10,
+        "ids": [
+          "EL12_L-morph",
+          "EL17_L-morph",
+          "EL1_L-morph",
+          "EL23_L-morph",
+          "EL25_L-morph",
+          "EL29_L-morph",
+          "EL38_L-morph",
+          "EL3_L-morph",
+          "EL6_L-morph",
+          "EL8_L-morph"
+        ],
+        "unmatched_donors": [],
+        "mean_within_pollen": 216.5,
+        "mean_between_pollen": 262.15,
+        "mean_within_distance_mm": 1.4531,
+        "mean_between_distance_mm": 1.39095,
+        "inter_vs_intra": {
+          "lnRR": 0.19132631157599714,
+          "valid_draws": 20000,
+          "percentile95": [
+            -0.6027384238379462,
+            0.8112313927348638
+          ]
+        }
+      },
+      "VU/High": {
+        "n_donors": 10,
+        "ids": [
+          "VU13_S-morph",
+          "VU16_S-morph",
+          "VU21_S-morph",
+          "VU26_S-morph",
+          "VU31_S-morph",
+          "VU32_S-morph",
+          "VU34_S-morph",
+          "VU35_S-morph",
+          "VU37_S-morph",
+          "VU7_S-morph"
+        ],
+        "unmatched_donors": [],
+        "mean_within_pollen": 1741.15,
+        "mean_between_pollen": 1191.6,
+        "mean_within_distance_mm": 3.5722499999999995,
+        "mean_between_distance_mm": 4.75435,
+        "inter_vs_intra": {
+          "lnRR": -0.3792488725985436,
+          "valid_draws": 20000,
+          "percentile95": [
+            -0.6695928827703462,
+            -0.0370251044354197
+          ]
+        }
+      },
+      "VU/Low": {
+        "n_donors": 10,
+        "ids": [
+          "VU10_L-morph",
+          "VU14_L-morph",
+          "VU15_L-morph",
+          "VU20_L-morph",
+          "VU28_L-morph",
+          "VU30_L-morph",
+          "VU33_L-morph",
+          "VU36_L-morph",
+          "VU39_L-morph",
+          "VU5_L-morph"
+        ],
+        "unmatched_donors": [],
+        "mean_within_pollen": 179.65,
+        "mean_between_pollen": 341.9,
+        "mean_within_distance_mm": 2.32225,
+        "mean_between_distance_mm": 4.2086,
+        "inter_vs_intra": {
+          "lnRR": 0.6435077830857278,
+          "valid_draws": 20000,
+          "percentile95": [
+            0.2613369019535997,
+            0.9890104299319828
+          ]
+        }
+      }
+    },
+    "recipient_standardized": {
+      "EL/L-morph": {
+        "mean_cross_species_pollen": 1191.6,
+        "mean_same_species_pollen": 1469.6,
+        "inter_vs_intra": {
+          "lnRR": -0.20969331306178865,
+          "valid_draws": 20000,
+          "percentile95": [
+            -0.559473098410728,
+            0.1659193907104111
+          ]
+        }
+      },
+      "EL/S-morph": {
+        "mean_cross_species_pollen": 341.9,
+        "mean_same_species_pollen": 216.5,
+        "inter_vs_intra": {
+          "lnRR": 0.45692774920271095,
+          "valid_draws": 20000,
+          "percentile95": [
+            -0.06465794939097164,
+            1.0090470889309282
+          ]
+        }
+      },
+      "VU/L-morph": {
+        "mean_cross_species_pollen": 1278.05,
+        "mean_same_species_pollen": 1741.15,
+        "inter_vs_intra": {
+          "lnRR": -0.309210335634827,
+          "valid_draws": 20000,
+          "percentile95": [
+            -0.7118697534946178,
+            0.12343879219712106
+          ]
+        }
+      },
+      "VU/S-morph": {
+        "mean_cross_species_pollen": 262.15,
+        "mean_same_species_pollen": 179.65,
+        "inter_vs_intra": {
+          "lnRR": 0.377906345459014,
+          "valid_draws": 20000,
+          "percentile95": [
+            -0.39737772050375764,
+            1.0156968120450183
+          ]
+        }
+      }
+    },
+    "scope": "Donor plant mean over observed reciprocal recipients, within donor species/organ comparison paired by donor ID; receiving-species ratios compare different donor groups, equal donor weight; donor resampling conditional on observed trials, bee identity absent and 35 bees reused. Table 2 confirms high organs are L recipients. Not matched to hand pollination, no causal mediation."
+  },
+  "hand": {
+    "audit": {
+      "n_rows": 369,
+      "n_plants": 86,
+      "published_n_rows": 389,
+      "published_n_plants": 91,
+      "missing_from_published_flower_count": 20,
+      "counts": {
+        "EL/L-morph": {
+          "intra-morph-intraspecific": {
+            "n_flowers": 18,
+            "n_plants": 16,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 1
+            },
+            "sums": {
+              "fruit": 7,
+              "seed": 7,
+              "filled": 3,
+              "seedling": 2
+            },
+            "zero_seedlings_with_positive_filled": 0
+          },
+          "inter-morph-intraspecific": {
+            "n_flowers": 19,
+            "n_plants": 16,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 3
+            },
+            "sums": {
+              "fruit": 16,
+              "seed": 171,
+              "filled": 156,
+              "seedling": 25
+            },
+            "zero_seedlings_with_positive_filled": 3
+          },
+          "intra-morph-interspecific": {
+            "n_flowers": 16,
+            "n_plants": 16,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 1
+            },
+            "sums": {
+              "fruit": 11,
+              "seed": 73,
+              "filled": 29,
+              "seedling": 18
+            },
+            "zero_seedlings_with_positive_filled": 1
+          },
+          "inter-morph-interspecific": {
+            "n_flowers": 18,
+            "n_plants": 16,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 2
+            },
+            "sums": {
+              "fruit": 15,
+              "seed": 101,
+              "filled": 33,
+              "seedling": 14
+            },
+            "zero_seedlings_with_positive_filled": 2
+          }
+        },
+        "EL/S-morph": {
+          "inter-morph-intraspecific": {
+            "n_flowers": 30,
+            "n_plants": 27,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 3
+            },
+            "sums": {
+              "fruit": 26,
+              "seed": 434,
+              "filled": 397,
+              "seedling": 77
+            },
+            "zero_seedlings_with_positive_filled": 5
+          },
+          "intra-morph-intraspecific": {
+            "n_flowers": 27,
+            "n_plants": 27,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 3
+            },
+            "sums": {
+              "fruit": 9,
+              "seed": 18,
+              "filled": 18,
+              "seedling": 7
+            },
+            "zero_seedlings_with_positive_filled": 3
+          },
+          "inter-morph-interspecific": {
+            "n_flowers": 29,
+            "n_plants": 27,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 3
+            },
+            "sums": {
+              "fruit": 25,
+              "seed": 379,
+              "filled": 155,
+              "seedling": 55
+            },
+            "zero_seedlings_with_positive_filled": 2
+          },
+          "intra-morph-interspecific": {
+            "n_flowers": 28,
+            "n_plants": 27,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 3
+            },
+            "sums": {
+              "fruit": 14,
+              "seed": 25,
+              "filled": 14,
+              "seedling": 9
+            },
+            "zero_seedlings_with_positive_filled": 1
+          }
+        },
+        "VU/L-morph": {
+          "intra-morph-interspecific": {
+            "n_flowers": 22,
+            "n_plants": 22,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 6
+            },
+            "sums": {
+              "fruit": 2,
+              "seed": 14,
+              "filled": 3,
+              "seedling": 3
+            },
+            "zero_seedlings_with_positive_filled": 0
+          },
+          "inter-morph-interspecific": {
+            "n_flowers": 25,
+            "n_plants": 22,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 6
+            },
+            "sums": {
+              "fruit": 10,
+              "seed": 99,
+              "filled": 70,
+              "seedling": 21
+            },
+            "zero_seedlings_with_positive_filled": 1
+          },
+          "intra-morph-intraspecific": {
+            "n_flowers": 22,
+            "n_plants": 22,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 6
+            },
+            "sums": {
+              "fruit": 6,
+              "seed": 48,
+              "filled": 46,
+              "seedling": 19
+            },
+            "zero_seedlings_with_positive_filled": 2
+          },
+          "inter-morph-intraspecific": {
+            "n_flowers": 23,
+            "n_plants": 22,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 6
+            },
+            "sums": {
+              "fruit": 21,
+              "seed": 407,
+              "filled": 393,
+              "seedling": 161
+            },
+            "zero_seedlings_with_positive_filled": 2
+          }
+        },
+        "VU/S-morph": {
+          "inter-morph-interspecific": {
+            "n_flowers": 21,
+            "n_plants": 21,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 3
+            },
+            "sums": {
+              "fruit": 15,
+              "seed": 303,
+              "filled": 290,
+              "seedling": 72
+            },
+            "zero_seedlings_with_positive_filled": 0
+          },
+          "intra-morph-interspecific": {
+            "n_flowers": 24,
+            "n_plants": 21,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 3
+            },
+            "sums": {
+              "fruit": 2,
+              "seed": 8,
+              "filled": 8,
+              "seedling": 2
+            },
+            "zero_seedlings_with_positive_filled": 1
+          },
+          "inter-morph-intraspecific": {
+            "n_flowers": 25,
+            "n_plants": 21,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 4
+            },
+            "sums": {
+              "fruit": 20,
+              "seed": 348,
+              "filled": 345,
+              "seedling": 180
+            },
+            "zero_seedlings_with_positive_filled": 1
+          },
+          "intra-morph-intraspecific": {
+            "n_flowers": 22,
+            "n_plants": 21,
+            "missing": {
+              "seed": 0,
+              "filled": 0,
+              "seedling": 3
+            },
+            "sums": {
+              "fruit": 5,
+              "seed": 19,
+              "filled": 19,
+              "seedling": 8
+            },
+            "zero_seedlings_with_positive_filled": 2
+          }
+        }
+      },
+      "count_inconsistencies": []
+    },
+    "sowing_audit": {
+      "by_species": {
+        "EL": {
+          "recorded_rows": 166,
+          "missing_seedling_rows": 19,
+          "recorded_total_seeds": 1177,
+          "recorded_filled_seeds": 781,
+          "recorded_seedlings": 207,
+          "observed_morph_plants": {
+            "L-morph": 15,
+            "S-morph": 24
+          },
+          "missing_rows_within_partly_observed_plant": 3,
+          "published_sown_seeds": 1177,
+          "published_germination_plant_counts": {
+            "L-morph": 15,
+            "S-morph": 24
+          },
+          "sown_seed_count_matches_total_seed_sum": true,
+          "sown_seed_count_matches_filled_seed_sum": false,
+          "all_plant_counts_match_published": true
+        },
+        "VU": {
+          "recorded_rows": 147,
+          "missing_seedling_rows": 37,
+          "recorded_total_seeds": 1143,
+          "recorded_filled_seeds": 1081,
+          "recorded_seedlings": 466,
+          "observed_morph_plants": {
+            "L-morph": 16,
+            "S-morph": 18
+          },
+          "missing_rows_within_partly_observed_plant": 0,
+          "published_sown_seeds": 1143,
+          "published_germination_plant_counts": {
+            "L-morph": 16,
+            "S-morph": 18
+          },
+          "sown_seed_count_matches_total_seed_sum": true,
+          "sown_seed_count_matches_filled_seed_sum": false,
+          "all_plant_counts_match_published": true
+        }
+      },
+      "scope": "Aggregate consistency only. No separately recorded seed-sowing denominator per flower. Matching totals would support, but not prove, per-flower sowing completeness. No germination-probability claim."
+    },
+    "stage_budgets": {
+      "EL/L-morph": {
+        "through_filled": {
+          "n_pairs": 16,
+          "n_rows_inter": 18,
+          "n_rows_intra": 19,
+          "paired_ids": [
+            "EL_L-morph_1",
+            "EL_L-morph_11",
+            "EL_L-morph_14",
+            "EL_L-morph_15",
+            "EL_L-morph_16",
+            "EL_L-morph_18",
+            "EL_L-morph_19",
+            "EL_L-morph_2",
+            "EL_L-morph_20",
+            "EL_L-morph_21",
+            "EL_L-morph_23",
+            "EL_L-morph_24",
+            "EL_L-morph_25",
+            "EL_L-morph_4",
+            "EL_L-morph_6",
+            "EL_L-morph_8"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.875,
+              "intra": 0.875,
+              "inter_over_intra": 1
+            },
+            "seed": {
+              "inter": 5.40625,
+              "intra": 9.8125,
+              "inter_over_intra": 0.5509554140127388
+            },
+            "filled": {
+              "inter": 1.65625,
+              "intra": 9.166666666666666,
+              "inter_over_intra": 0.1806818181818182
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": 0,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.2231435513142097,
+                0.2231435513142097
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.5961013914104742,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.471024605551722,
+                0.07316533740764047
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -1.114916313841546,
+              "valid_draws": 19998,
+              "percentile95": [
+                -1.885967503076858,
+                -0.6286081800804149
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": -1.7110177052520203,
+              "valid_draws": 19998,
+              "percentile95": [
+                -2.9338568698359038,
+                -0.7519876805828789
+              ]
+            }
+          },
+          "finite_joint_draws": 19998,
+          "log_closure_error": 0
+        },
+        "through_recorded_seedlings": {
+          "n_pairs": 15,
+          "n_rows_inter": 16,
+          "n_rows_intra": 16,
+          "paired_ids": [
+            "EL_L-morph_1",
+            "EL_L-morph_11",
+            "EL_L-morph_14",
+            "EL_L-morph_15",
+            "EL_L-morph_16",
+            "EL_L-morph_18",
+            "EL_L-morph_19",
+            "EL_L-morph_2",
+            "EL_L-morph_20",
+            "EL_L-morph_21",
+            "EL_L-morph_24",
+            "EL_L-morph_25",
+            "EL_L-morph_4",
+            "EL_L-morph_6",
+            "EL_L-morph_8"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.8666666666666667,
+              "intra": 0.8666666666666667,
+              "inter_over_intra": 1
+            },
+            "seed": {
+              "inter": 6.666666666666667,
+              "intra": 10.933333333333334,
+              "inter_over_intra": 0.6097560975609756
+            },
+            "filled": {
+              "inter": 2.1333333333333333,
+              "intra": 10.266666666666667,
+              "inter_over_intra": 0.20779220779220778
+            },
+            "seedling": {
+              "inter": 0.9333333333333333,
+              "intra": 1.6666666666666667,
+              "inter_over_intra": 0.5599999999999999
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": 0,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.24116205681688818,
+                0.24116205681688818
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.49469624183610694,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.3862943611198906,
+                0.1447411482007505
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -1.0765204577777956,
+              "valid_draws": 19999,
+              "percentile95": [
+                -1.8447026180203216,
+                -0.677877863717024
+              ]
+            },
+            "recorded_seedlings_per_filled": {
+              "lnRR": 0.9913982043609606,
+              "valid_draws": 19958,
+              "percentile95": [
+                0.020362650074657578,
+                2.17380383517964
+              ]
+            },
+            "seedling_per_flower": {
+              "lnRR": -0.5798184952529422,
+              "valid_draws": 19958,
+              "percentile95": [
+                -2.197224577336219,
+                0.8329091229351041
+              ]
+            }
+          },
+          "finite_joint_draws": 19958,
+          "log_closure_error": -2.220446049250313e-16
+        },
+        "intramorph_inter_vs_intra": {
+          "n_pairs": 16,
+          "n_rows_inter": 16,
+          "n_rows_intra": 18,
+          "paired_ids": [
+            "EL_L-morph_1",
+            "EL_L-morph_11",
+            "EL_L-morph_14",
+            "EL_L-morph_15",
+            "EL_L-morph_16",
+            "EL_L-morph_18",
+            "EL_L-morph_19",
+            "EL_L-morph_2",
+            "EL_L-morph_20",
+            "EL_L-morph_21",
+            "EL_L-morph_23",
+            "EL_L-morph_24",
+            "EL_L-morph_25",
+            "EL_L-morph_4",
+            "EL_L-morph_6",
+            "EL_L-morph_8"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.6875,
+              "intra": 0.375,
+              "inter_over_intra": 1.8333333333333333
+            },
+            "seed": {
+              "inter": 4.5625,
+              "intra": 0.4375,
+              "inter_over_intra": 10.428571428571429
+            },
+            "filled": {
+              "inter": 1.8125,
+              "intra": 0.1875,
+              "inter_over_intra": 9.666666666666666
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": 0.6061358035703155,
+              "valid_draws": 19992,
+              "percentile95": [
+                0,
+                1.6094379124341
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 1.7384134885227625,
+              "valid_draws": 19235,
+              "percentile95": [
+                -0.09446060452120382,
+                3.450170584292369
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -0.07586575077471347,
+              "valid_draws": 17590,
+              "percentile95": [
+                -0.9947029637130155,
+                0.4745777792049381
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": 2.2686835413183646,
+              "valid_draws": 17590,
+              "percentile95": [
+                -0.4700036292457356,
+                3.828641396489095
+              ]
+            }
+          },
+          "finite_joint_draws": 17590,
+          "log_closure_error": 0
+        }
+      },
+      "EL/S-morph": {
+        "through_filled": {
+          "n_pairs": 27,
+          "n_rows_inter": 29,
+          "n_rows_intra": 30,
+          "paired_ids": [
+            "EL_S-morph_1",
+            "EL_S-morph_11",
+            "EL_S-morph_12",
+            "EL_S-morph_13",
+            "EL_S-morph_15",
+            "EL_S-morph_16",
+            "EL_S-morph_18",
+            "EL_S-morph_19",
+            "EL_S-morph_2",
+            "EL_S-morph_20",
+            "EL_S-morph_22",
+            "EL_S-morph_23",
+            "EL_S-morph_24",
+            "EL_S-morph_26",
+            "EL_S-morph_29",
+            "EL_S-morph_3",
+            "EL_S-morph_31",
+            "EL_S-morph_32",
+            "EL_S-morph_34",
+            "EL_S-morph_35",
+            "EL_S-morph_38",
+            "EL_S-morph_39",
+            "EL_S-morph_4",
+            "EL_S-morph_41",
+            "EL_S-morph_6",
+            "EL_S-morph_7",
+            "EL_S-morph_9"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.8703703703703703,
+              "intra": 0.8703703703703703,
+              "inter_over_intra": 1
+            },
+            "seed": {
+              "inter": 13.38888888888889,
+              "intra": 15.018518518518519,
+              "inter_over_intra": 0.8914919852034525
+            },
+            "filled": {
+              "inter": 5.462962962962963,
+              "intra": 14.037037037037036,
+              "inter_over_intra": 0.3891820580474934
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": 0,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.18232155679395465,
+                0.18232155679395465
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.11485883195664792,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.43751789302319966,
+                0.21074768976347974
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -0.8288491973459036,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.262833291532632,
+                -0.521414430044886
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": -0.9437080293025517,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.5310245288307127,
+                -0.466442569133595
+              ]
+            }
+          },
+          "finite_joint_draws": 20000,
+          "log_closure_error": -2.220446049250313e-16
+        },
+        "through_recorded_seedlings": {
+          "n_pairs": 24,
+          "n_rows_inter": 26,
+          "n_rows_intra": 27,
+          "paired_ids": [
+            "EL_S-morph_1",
+            "EL_S-morph_11",
+            "EL_S-morph_12",
+            "EL_S-morph_13",
+            "EL_S-morph_15",
+            "EL_S-morph_18",
+            "EL_S-morph_19",
+            "EL_S-morph_2",
+            "EL_S-morph_20",
+            "EL_S-morph_22",
+            "EL_S-morph_24",
+            "EL_S-morph_26",
+            "EL_S-morph_29",
+            "EL_S-morph_3",
+            "EL_S-morph_31",
+            "EL_S-morph_32",
+            "EL_S-morph_34",
+            "EL_S-morph_35",
+            "EL_S-morph_39",
+            "EL_S-morph_4",
+            "EL_S-morph_41",
+            "EL_S-morph_6",
+            "EL_S-morph_7",
+            "EL_S-morph_9"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.8958333333333334,
+              "intra": 0.8541666666666666,
+              "inter_over_intra": 1.048780487804878
+            },
+            "seed": {
+              "inter": 14.9375,
+              "intra": 16.0625,
+              "inter_over_intra": 0.9299610894941635
+            },
+            "filled": {
+              "inter": 6.104166666666667,
+              "intra": 14.958333333333334,
+              "inter_over_intra": 0.40807799442896936
+            },
+            "seedling": {
+              "inter": 2.0833333333333335,
+              "intra": 3.0625,
+              "inter_over_intra": 0.6802721088435375
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": 0.04762804898925471,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.12062798778861468,
+                0.23922968906583403
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.12024058195296394,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.44534877855945604,
+                0.201933033560126
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -0.8236844270674477,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.2648214098992416,
+                -0.5164841843713902
+              ]
+            },
+            "recorded_seedlings_per_filled": {
+              "lnRR": 0.5110345592405121,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.02426432976020511,
+                1.1681104646232259
+              ]
+            },
+            "seedling_per_flower": {
+              "lnRR": -0.3852624007906448,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.0531652097891377,
+                0.29399744742886763
+              ]
+            }
+          },
+          "finite_joint_draws": 20000,
+          "log_closure_error": 1.1102230246251565e-16
+        },
+        "intramorph_inter_vs_intra": {
+          "n_pairs": 27,
+          "n_rows_inter": 28,
+          "n_rows_intra": 27,
+          "paired_ids": [
+            "EL_S-morph_1",
+            "EL_S-morph_11",
+            "EL_S-morph_12",
+            "EL_S-morph_13",
+            "EL_S-morph_15",
+            "EL_S-morph_16",
+            "EL_S-morph_18",
+            "EL_S-morph_19",
+            "EL_S-morph_2",
+            "EL_S-morph_20",
+            "EL_S-morph_22",
+            "EL_S-morph_23",
+            "EL_S-morph_24",
+            "EL_S-morph_26",
+            "EL_S-morph_29",
+            "EL_S-morph_3",
+            "EL_S-morph_31",
+            "EL_S-morph_32",
+            "EL_S-morph_34",
+            "EL_S-morph_35",
+            "EL_S-morph_38",
+            "EL_S-morph_39",
+            "EL_S-morph_4",
+            "EL_S-morph_41",
+            "EL_S-morph_6",
+            "EL_S-morph_7",
+            "EL_S-morph_9"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.5185185185185185,
+              "intra": 0.3333333333333333,
+              "inter_over_intra": 1.5555555555555556
+            },
+            "seed": {
+              "inter": 0.9259259259259259,
+              "intra": 0.6666666666666666,
+              "inter_over_intra": 1.388888888888889
+            },
+            "filled": {
+              "inter": 0.5185185185185185,
+              "intra": 0.6666666666666666,
+              "inter_over_intra": 0.7777777777777778
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": 0.4418327522790393,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.07410797215372189,
+                1.0986122886681098
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.11332868530700313,
+              "valid_draws": 19998,
+              "percentile95": [
+                -0.7332137646666362,
+                0.5232481437645478
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -0.5798184952529423,
+              "valid_draws": 19992,
+              "percentile95": [
+                -1.0986122886681098,
+                -0.2876820724517809
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": -0.25131442828090605,
+              "valid_draws": 19992,
+              "percentile95": [
+                -1.2331829441102984,
+                0.653926467406664
+              ]
+            }
+          },
+          "finite_joint_draws": 19992,
+          "log_closure_error": 5.551115123125783e-17
+        }
+      },
+      "VU/L-morph": {
+        "through_filled": {
+          "n_pairs": 22,
+          "n_rows_inter": 25,
+          "n_rows_intra": 23,
+          "paired_ids": [
+            "VU_L-morph_1",
+            "VU_L-morph_10",
+            "VU_L-morph_12",
+            "VU_L-morph_13",
+            "VU_L-morph_14",
+            "VU_L-morph_16",
+            "VU_L-morph_17",
+            "VU_L-morph_2",
+            "VU_L-morph_21",
+            "VU_L-morph_22",
+            "VU_L-morph_23",
+            "VU_L-morph_24",
+            "VU_L-morph_26",
+            "VU_L-morph_29",
+            "VU_L-morph_3",
+            "VU_L-morph_30",
+            "VU_L-morph_4",
+            "VU_L-morph_5",
+            "VU_L-morph_6",
+            "VU_L-morph_7",
+            "VU_L-morph_8",
+            "VU_L-morph_9"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.3409090909090909,
+              "intra": 0.9090909090909091,
+              "inter_over_intra": 0.375
+            },
+            "seed": {
+              "inter": 3.272727272727273,
+              "intra": 16.90909090909091,
+              "inter_over_intra": 0.1935483870967742
+            },
+            "filled": {
+              "inter": 2.159090909090909,
+              "intra": 16.272727272727273,
+              "inter_over_intra": 0.13268156424581007
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": -0.9808292530117263,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.7047480922384253,
+                -0.538996500732687
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.6613984822453651,
+              "valid_draws": 19995,
+              "percentile95": [
+                -1.2069586473583347,
+                -0.23868108454087056
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -0.37757554010301364,
+              "valid_draws": 19934,
+              "percentile95": [
+                -1.0656968040185393,
+                -0.04532923028067903
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": -2.019803275360105,
+              "valid_draws": 19934,
+              "percentile95": [
+                -3.2010800607834287,
+                -1.436530287020504
+              ]
+            }
+          },
+          "finite_joint_draws": 19934,
+          "log_closure_error": 0
+        },
+        "through_recorded_seedlings": {
+          "n_pairs": 16,
+          "n_rows_inter": 19,
+          "n_rows_intra": 17,
+          "paired_ids": [
+            "VU_L-morph_1",
+            "VU_L-morph_10",
+            "VU_L-morph_12",
+            "VU_L-morph_13",
+            "VU_L-morph_14",
+            "VU_L-morph_16",
+            "VU_L-morph_2",
+            "VU_L-morph_21",
+            "VU_L-morph_22",
+            "VU_L-morph_23",
+            "VU_L-morph_24",
+            "VU_L-morph_26",
+            "VU_L-morph_29",
+            "VU_L-morph_30",
+            "VU_L-morph_6",
+            "VU_L-morph_7"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.46875,
+              "intra": 0.875,
+              "inter_over_intra": 0.5357142857142857
+            },
+            "seed": {
+              "inter": 4.5,
+              "intra": 20.125,
+              "inter_over_intra": 0.2236024844720497
+            },
+            "filled": {
+              "inter": 2.96875,
+              "intra": 19.8125,
+              "inter_over_intra": 0.1498422712933754
+            },
+            "seedling": {
+              "inter": 1.03125,
+              "intra": 8.96875,
+              "inter_over_intra": 0.11498257839721254
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": -0.6241543090729939,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.252762968495368,
+                -0.24116205681688807
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.873731117455359,
+              "valid_draws": 19994,
+              "percentile95": [
+                -1.4299072733608738,
+                -0.49719592817511926
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -0.40028663630833217,
+              "valid_draws": 19942,
+              "percentile95": [
+                -1.0886974644688714,
+                -0.07465491112262336
+              ]
+            },
+            "recorded_seedlings_per_filled": {
+              "lnRR": -0.2648025914564558,
+              "valid_draws": 19942,
+              "percentile95": [
+                -1.4897080603890815,
+                0.5704748128639364
+              ]
+            },
+            "seedling_per_flower": {
+              "lnRR": -2.1629746542931407,
+              "valid_draws": 19942,
+              "percentile95": [
+                -3.7780628663526814,
+                -1.3707672670099533
+              ]
+            }
+          },
+          "finite_joint_draws": 19942,
+          "log_closure_error": 0
+        },
+        "intramorph_inter_vs_intra": {
+          "n_pairs": 22,
+          "n_rows_inter": 22,
+          "n_rows_intra": 22,
+          "paired_ids": [
+            "VU_L-morph_1",
+            "VU_L-morph_10",
+            "VU_L-morph_12",
+            "VU_L-morph_13",
+            "VU_L-morph_14",
+            "VU_L-morph_16",
+            "VU_L-morph_17",
+            "VU_L-morph_2",
+            "VU_L-morph_21",
+            "VU_L-morph_22",
+            "VU_L-morph_23",
+            "VU_L-morph_24",
+            "VU_L-morph_26",
+            "VU_L-morph_29",
+            "VU_L-morph_3",
+            "VU_L-morph_30",
+            "VU_L-morph_4",
+            "VU_L-morph_5",
+            "VU_L-morph_6",
+            "VU_L-morph_7",
+            "VU_L-morph_8",
+            "VU_L-morph_9"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.09090909090909091,
+              "intra": 0.2727272727272727,
+              "inter_over_intra": 0.33333333333333337
+            },
+            "seed": {
+              "inter": 0.6363636363636364,
+              "intra": 2.1818181818181817,
+              "inter_over_intra": 0.2916666666666667
+            },
+            "filled": {
+              "inter": 0.13636363636363635,
+              "intra": 2.090909090909091,
+              "inter_over_intra": 0.06521739130434782
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": -1.0986122886681098,
+              "valid_draws": 17546,
+              "percentile95": [
+                -2.197224577336219,
+                0.4054651081081644
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.13353139262452252,
+              "valid_draws": 17546,
+              "percentile95": [
+                -1.6341305250244718,
+                0.7357067949787413
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -1.4978854265283532,
+              "valid_draws": 17546,
+              "percentile95": [
+                -2.4849066497880004,
+                0.12516314295400605
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": -2.7300291078209855,
+              "valid_draws": 17546,
+              "percentile95": [
+                -4.234106504597259,
+                -1.0116009116784799
+              ]
+            }
+          },
+          "finite_joint_draws": 17546,
+          "log_closure_error": 0
+        }
+      },
+      "VU/S-morph": {
+        "through_filled": {
+          "n_pairs": 21,
+          "n_rows_inter": 21,
+          "n_rows_intra": 25,
+          "paired_ids": [
+            "VU_S-morph_1",
+            "VU_S-morph_10",
+            "VU_S-morph_11",
+            "VU_S-morph_12",
+            "VU_S-morph_13",
+            "VU_S-morph_16",
+            "VU_S-morph_17",
+            "VU_S-morph_18",
+            "VU_S-morph_19",
+            "VU_S-morph_2",
+            "VU_S-morph_20",
+            "VU_S-morph_21",
+            "VU_S-morph_23",
+            "VU_S-morph_24",
+            "VU_S-morph_26",
+            "VU_S-morph_3",
+            "VU_S-morph_4",
+            "VU_S-morph_5",
+            "VU_S-morph_7",
+            "VU_S-morph_8",
+            "VU_S-morph_9"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.7142857142857143,
+              "intra": 0.8571428571428571,
+              "inter_over_intra": 0.8333333333333334
+            },
+            "seed": {
+              "inter": 14.428571428571429,
+              "intra": 14.357142857142858,
+              "inter_over_intra": 1.0049751243781095
+            },
+            "filled": {
+              "inter": 13.80952380952381,
+              "intra": 14.238095238095237,
+              "inter_over_intra": 0.9698996655518396
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": -0.18232155679395454,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.5465437063680699,
+                0.11778303565638346
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.1872843461360838,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.16554157936028482,
+                0.5341543735813156
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -0.03552543975229562,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.13874216228965977,
+                0.013986241974739843
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": -0.030562650410166814,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.5409582070959361,
+                0.4163392844438102
+              ]
+            }
+          },
+          "finite_joint_draws": 20000,
+          "log_closure_error": -4.579669976578771e-16
+        },
+        "through_recorded_seedlings": {
+          "n_pairs": 18,
+          "n_rows_inter": 18,
+          "n_rows_intra": 21,
+          "paired_ids": [
+            "VU_S-morph_1",
+            "VU_S-morph_10",
+            "VU_S-morph_11",
+            "VU_S-morph_12",
+            "VU_S-morph_16",
+            "VU_S-morph_17",
+            "VU_S-morph_18",
+            "VU_S-morph_2",
+            "VU_S-morph_20",
+            "VU_S-morph_21",
+            "VU_S-morph_23",
+            "VU_S-morph_26",
+            "VU_S-morph_3",
+            "VU_S-morph_4",
+            "VU_S-morph_5",
+            "VU_S-morph_7",
+            "VU_S-morph_8",
+            "VU_S-morph_9"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.8333333333333334,
+              "intra": 0.8333333333333334,
+              "inter_over_intra": 1
+            },
+            "seed": {
+              "inter": 16.833333333333332,
+              "intra": 15.083333333333334,
+              "inter_over_intra": 1.1160220994475136
+            },
+            "filled": {
+              "inter": 16.11111111111111,
+              "intra": 14.972222222222221,
+              "inter_over_intra": 1.0760667903525047
+            },
+            "seedling": {
+              "inter": 4,
+              "intra": 9.333333333333334,
+              "inter_over_intra": 0.42857142857142855
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": 0,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.26826398659467937,
+                0.26826398659467937
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.109770666135379,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.2191176652449065,
+                0.4220939968618775
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": -0.03645813350391102,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.13778370236305285,
+                0.01401135159576791
+              ]
+            },
+            "recorded_seedlings_per_filled": {
+              "lnRR": -0.9206103930186718,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.28937579962478,
+                -0.5267481685258849
+              ]
+            },
+            "seedling_per_flower": {
+              "lnRR": -0.8472978603872037,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.2692426110809156,
+                -0.4497362635068151
+              ]
+            }
+          },
+          "finite_joint_draws": 20000,
+          "log_closure_error": 1.1102230246251565e-16
+        },
+        "intramorph_inter_vs_intra": {
+          "n_pairs": 21,
+          "n_rows_inter": 24,
+          "n_rows_intra": 22,
+          "paired_ids": [
+            "VU_S-morph_1",
+            "VU_S-morph_10",
+            "VU_S-morph_11",
+            "VU_S-morph_12",
+            "VU_S-morph_13",
+            "VU_S-morph_16",
+            "VU_S-morph_17",
+            "VU_S-morph_18",
+            "VU_S-morph_19",
+            "VU_S-morph_2",
+            "VU_S-morph_20",
+            "VU_S-morph_21",
+            "VU_S-morph_23",
+            "VU_S-morph_24",
+            "VU_S-morph_26",
+            "VU_S-morph_3",
+            "VU_S-morph_4",
+            "VU_S-morph_5",
+            "VU_S-morph_7",
+            "VU_S-morph_8",
+            "VU_S-morph_9"
+          ],
+          "cumulative_means": {
+            "fruit": {
+              "inter": 0.09523809523809523,
+              "intra": 0.21428571428571427,
+              "inter_over_intra": 0.4444444444444444
+            },
+            "seed": {
+              "inter": 0.38095238095238093,
+              "intra": 0.7619047619047619,
+              "inter_over_intra": 0.5
+            },
+            "filled": {
+              "inter": 0.38095238095238093,
+              "intra": 0.7619047619047619,
+              "inter_over_intra": 0.5
+            }
+          },
+          "components": {
+            "fruit_per_flower": {
+              "lnRR": -0.8109302162163285,
+              "valid_draws": 17398,
+              "percentile95": [
+                -2.014903020542265,
+                0.9162907318741549
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.11778303565638337,
+              "valid_draws": 17398,
+              "percentile95": [
+                -0.5108256237659905,
+                0.916290731874155
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0,
+              "valid_draws": 17398,
+              "percentile95": [
+                0,
+                0
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": -0.6931471805599454,
+              "valid_draws": 17398,
+              "percentile95": [
+                -2.079441541679836,
+                1.2039728043259361
+              ]
+            }
+          },
+          "finite_joint_draws": 17398,
+          "log_closure_error": -2.220446049250313e-16
+        }
+      }
+    },
+    "direct_interactions": {
+      "through_filled": {
+        "contrasts": {
+          "S_minus_L_EL": {
+            "fruit_per_flower": {
+              "lnRR": 0,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.28199862434833994,
+                0.2782833542619221
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.4812425594538263,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.27701106141533066,
+                1.3914288819812517
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.28606711649564254,
+              "valid_draws": 19998,
+              "percentile95": [
+                -0.37922141755412136,
+                1.1084441758752703
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": 0.7673096759494686,
+              "valid_draws": 19998,
+              "percentile95": [
+                -0.36197876195043754,
+                2.095868473366564
+              ]
+            }
+          },
+          "S_minus_L_VU": {
+            "fruit_per_flower": {
+              "lnRR": 0.7985076962177717,
+              "valid_draws": 20000,
+              "percentile95": [
+                0.22825865198098017,
+                1.615135933548738
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.8486828283814489,
+              "valid_draws": 19994,
+              "percentile95": [
+                0.2948442579783127,
+                1.4915806347780516
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.34205010035071803,
+              "valid_draws": 19916,
+              "percentile95": [
+                -0.014355044271654195,
+                1.0425281334100216
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": 1.9892406249499381,
+              "valid_draws": 19916,
+              "percentile95": [
+                1.218284521826406,
+                3.215866610827552
+              ]
+            }
+          },
+          "VU_minus_EL_L": {
+            "fruit_per_flower": {
+              "lnRR": -0.9808292530117263,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.7715567619105357,
+                -0.49062291644847134
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.06529709083489088,
+              "valid_draws": 19994,
+              "percentile95": [
+                -0.9377227902494529,
+                0.8767894208075135
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.7373407737385325,
+              "valid_draws": 19914,
+              "percentile95": [
+                -0.11038312316124675,
+                1.5947349175341579
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": -0.3087855701080846,
+              "valid_draws": 19914,
+              "percentile95": [
+                -1.7972459126373723,
+                1.0480830380974417
+              ]
+            }
+          },
+          "VU_minus_EL_S": {
+            "fruit_per_flower": {
+              "lnRR": -0.18232155679395454,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.5834735285911687,
+                0.1716873360473425
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.3021431780927317,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.18050438478953726,
+                0.7659895715454965
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.793323757593608,
+              "valid_draws": 20000,
+              "percentile95": [
+                0.46958764210442444,
+                1.2231076789290278
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": 0.9131453788923849,
+              "valid_draws": 20000,
+              "percentile95": [
+                0.21248147396339917,
+                1.6444626942571028
+              ]
+            }
+          },
+          "species_by_morph": {
+            "fruit_per_flower": {
+              "lnRR": 0.7985076962177717,
+              "valid_draws": 20000,
+              "percentile95": [
+                0.15878350993481288,
+                1.6657893809864015
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.3674402689276226,
+              "valid_draws": 19994,
+              "percentile95": [
+                -0.6885464863556583,
+                1.3578313188885656
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.055982983855075386,
+              "valid_draws": 19914,
+              "percentile95": [
+                -0.8526664493976757,
+                1.0143994660769349
+              ]
+            },
+            "filled_per_flower": {
+              "lnRR": 1.2219309490004697,
+              "valid_draws": 19914,
+              "percentile95": [
+                -0.27883877576847016,
+                2.900144012091417
+              ]
+            }
+          }
+        },
+        "scope": "Nominal percentile intervals for direct contrasts, independent resampling of mother plants within each species×morph stratum. Exploratory, no adjustment across stages or contrasts, no replicate species pairs."
+      },
+      "through_recorded_seedlings": {
+        "contrasts": {
+          "S_minus_L_EL": {
+            "fruit_per_flower": {
+              "lnRR": 0.04762804898925471,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.23989140861543254,
+                0.3447378925103963
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.374455659883143,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.3403248926175036,
+                1.322517648734909
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.2528360307103479,
+              "valid_draws": 19999,
+              "percentile95": [
+                -0.3668978378505003,
+                1.110066694971433
+              ]
+            },
+            "recorded_seedlings_per_filled": {
+              "lnRR": -0.4803636451204485,
+              "valid_draws": 19960,
+              "percentile95": [
+                -1.7483309440257655,
+                0.692462252176917
+              ]
+            },
+            "seedling_per_flower": {
+              "lnRR": 0.19455609446229738,
+              "valid_draws": 19960,
+              "percentile95": [
+                -1.346905881117606,
+                1.9914790228827888
+              ]
+            }
+          },
+          "S_minus_L_VU": {
+            "fruit_per_flower": {
+              "lnRR": 0.6241543090729939,
+              "valid_draws": 20000,
+              "percentile95": [
+                0.15068447185077205,
+                1.3122164189998071
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.983501783590738,
+              "valid_draws": 20000,
+              "percentile95": [
+                0.48536248341816535,
+                1.5993252844968127
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.36382850280442114,
+              "valid_draws": 19953,
+              "percentile95": [
+                0.02036787987051697,
+                1.0489889669849985
+              ]
+            },
+            "recorded_seedlings_per_filled": {
+              "lnRR": -0.655807801562216,
+              "valid_draws": 19953,
+              "percentile95": [
+                -1.5526529961341309,
+                0.6171575672685113
+              ]
+            },
+            "seedling_per_flower": {
+              "lnRR": 1.315676793905937,
+              "valid_draws": 19953,
+              "percentile95": [
+                0.42050147538337723,
+                2.969310100602437
+              ]
+            }
+          },
+          "VU_minus_EL_L": {
+            "fruit_per_flower": {
+              "lnRR": -0.6241543090729939,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.3062516534463542,
+                -0.18232155679395462
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": -0.3790348756192521,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.2094444440469716,
+                0.5936945806974424
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.6762338214694634,
+              "valid_draws": 19952,
+              "percentile95": [
+                -0.1290507610756282,
+                1.5219370568857697
+              ]
+            },
+            "recorded_seedlings_per_filled": {
+              "lnRR": -1.2562007958174164,
+              "valid_draws": 19913,
+              "percentile95": [
+                -2.9468889769833835,
+                0.02619768045552366
+              ]
+            },
+            "seedling_per_flower": {
+              "lnRR": -1.5831561590401986,
+              "valid_draws": 19913,
+              "percentile95": [
+                -3.6642117889207686,
+                0.17077516119376931
+              ]
+            }
+          },
+          "VU_minus_EL_S": {
+            "fruit_per_flower": {
+              "lnRR": -0.04762804898925471,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.3767156948221786,
+                0.2851277926466842
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.23001124808834295,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.2325042688969952,
+                0.6770721524969416
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.7872262935635367,
+              "valid_draws": 20000,
+              "percentile95": [
+                0.4636031482077034,
+                1.2221224936327224
+              ]
+            },
+            "recorded_seedlings_per_filled": {
+              "lnRR": -1.4316449522591839,
+              "valid_draws": 20000,
+              "percentile95": [
+                -2.161375978840761,
+                -0.7754384448762847
+              ]
+            },
+            "seedling_per_flower": {
+              "lnRR": -0.4620354595965589,
+              "valid_draws": 20000,
+              "percentile95": [
+                -1.2454175780958412,
+                0.3308230987354261
+              ]
+            }
+          },
+          "species_by_morph": {
+            "fruit_per_flower": {
+              "lnRR": 0.5765262600837391,
+              "valid_draws": 20000,
+              "percentile95": [
+                0.017522054039668892,
+                1.3206063479201988
+              ]
+            },
+            "seed_per_fruit": {
+              "lnRR": 0.609046123707595,
+              "valid_draws": 20000,
+              "percentile95": [
+                -0.455633488094541,
+                1.542466578709784
+              ]
+            },
+            "filled_per_seed": {
+              "lnRR": 0.11099247209407315,
+              "valid_draws": 19952,
+              "percentile95": [
+                -0.7873796606676495,
+                1.0228352741479814
+              ]
+            },
+            "recorded_seedlings_per_filled": {
+              "lnRR": -0.17544415644176747,
+              "valid_draws": 19913,
+              "percentile95": [
+                -1.6533442546205235,
+                1.6429183160054006
+              ]
+            },
+            "seedling_per_flower": {
+              "lnRR": 1.1211206994436398,
+              "valid_draws": 19913,
+              "percentile95": [
+                -0.8347485653003428,
+                3.325389415159725
+              ]
+            }
+          }
+        },
+        "scope": "Nominal percentile intervals for direct contrasts, independent resampling of mother plants within each species×morph stratum. Exploratory, no adjustment across stages or contrasts, no replicate species pairs."
+      }
+    },
+    "scope": "Published allocation 389 flowers/91 plants versus pinned workbook 369 flowers/86 plants; 20 flower records absent and 56 seedling records explicitly missing. Paired maternal plant means, separate complete rows for fruit/seed/filled and recorded seedling analyses. No missing entries replaced by zeros. Ratios of means telescope exactly; cumulative seedling counts only reflect recorded germination experiment. Original study germinated a subset of seeds and plants; no number sown per fruit in this table, recorded seedlings/filled cannot be interpreted as germination probability. No direct link to transport experiment. Intermorph vs intramorph identities and species kept distinct. Conditional bootstrap, no new independent species or causal partition of physiological barriers."
+  },
+  "derived_point_summary": [
+    {
+      "stratum": "EL/L-morph",
+      "n": 16,
+      "filled_per_flower_ratio": 0.1806818181818182,
+      "recorded_seedling_ratio": 0.5599999999999999,
+      "recorded_seedling_per_seed_ratio": 0.9183999999999999,
+      "full_filled_components": {
+        "fruit_per_flower": 0,
+        "seed_per_fruit": -0.5961013914104742,
+        "filled_per_seed": -1.114916313841546,
+        "filled_per_flower": -1.7110177052520203
+      },
+      "complete_seedling_components": {
+        "fruit_per_flower": 0,
+        "seed_per_fruit": -0.49469624183610694,
+        "filled_per_seed": -1.0765204577777956,
+        "recorded_seedlings_per_filled": 0.9913982043609606,
+        "seedling_per_flower": -0.5798184952529422
+      }
+    },
+    {
+      "stratum": "EL/S-morph",
+      "n": 27,
+      "filled_per_flower_ratio": 0.3891820580474934,
+      "recorded_seedling_ratio": 0.6802721088435375,
+      "recorded_seedling_per_seed_ratio": 0.7315059915179462,
+      "full_filled_components": {
+        "fruit_per_flower": 0,
+        "seed_per_fruit": -0.11485883195664792,
+        "filled_per_seed": -0.8288491973459036,
+        "filled_per_flower": -0.9437080293025517
+      },
+      "complete_seedling_components": {
+        "fruit_per_flower": 0.04762804898925471,
+        "seed_per_fruit": -0.12024058195296394,
+        "filled_per_seed": -0.8236844270674477,
+        "recorded_seedlings_per_filled": 0.5110345592405121,
+        "seedling_per_flower": -0.3852624007906448
+      }
+    },
+    {
+      "stratum": "VU/L-morph",
+      "n": 22,
+      "filled_per_flower_ratio": 0.13268156424581007,
+      "recorded_seedling_ratio": 0.11498257839721254,
+      "recorded_seedling_per_seed_ratio": 0.5142276422764227,
+      "full_filled_components": {
+        "fruit_per_flower": -0.9808292530117263,
+        "seed_per_fruit": -0.6613984822453651,
+        "filled_per_seed": -0.37757554010301364,
+        "filled_per_flower": -2.019803275360105
+      },
+      "complete_seedling_components": {
+        "fruit_per_flower": -0.6241543090729939,
+        "seed_per_fruit": -0.873731117455359,
+        "filled_per_seed": -0.40028663630833217,
+        "recorded_seedlings_per_filled": -0.2648025914564558,
+        "seedling_per_flower": -2.1629746542931407
+      }
+    },
+    {
+      "stratum": "VU/S-morph",
+      "n": 21,
+      "filled_per_flower_ratio": 0.9698996655518396,
+      "recorded_seedling_ratio": 0.42857142857142855,
+      "recorded_seedling_per_seed_ratio": 0.38401697312588406,
+      "full_filled_components": {
+        "fruit_per_flower": -0.18232155679395454,
+        "seed_per_fruit": 0.1872843461360838,
+        "filled_per_seed": -0.03552543975229562,
+        "filled_per_flower": -0.030562650410166814
+      },
+      "complete_seedling_components": {
+        "fruit_per_flower": 0,
+        "seed_per_fruit": 0.109770666135379,
+        "filled_per_seed": -0.03645813350391102,
+        "recorded_seedlings_per_filled": -0.9206103930186718,
+        "seedling_per_flower": -0.8472978603872037
+      }
+    }
+  ]
+}
