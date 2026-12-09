@@ -105,9 +105,9 @@ def fit_hand(rows,fields,between,within,rng):
         result['log_closure_error']=float(point[-1]-sum(point[:-1]))
     return result
 def hand_result(rows):
-    if len(rows)!=389:raise ValueError('expected 389 hand pollinations, got '+str(len(rows)))
+    if len(rows)!=369:raise ValueError('pinned workbook has 369 observed hand pollinations, got '+str(len(rows)))
     groups=group(rows,lambda r:(r['species'],r['morph']))
-    audit={'n_rows':len(rows),'n_plants':len({r['plant'] for r in rows}),'counts':{},'count_inconsistencies':[]}
+    audit={'n_rows':len(rows),'n_plants':len({(r['species'],r['morph'],r['plant']) for r in rows}),'published_n_rows':389,'published_n_plants':91,'missing_from_published_flower_count':389-len(rows),'counts':{},'count_inconsistencies':[]}
     for r in rows:
         f,s,b,g=(r[k] for k in ('fruit','seed','filled','seedling'))
         bad=(s is not None and f==0 and s>0) or (s is not None and b is not None and b>s) or (b is not None and g is not None and g>b)
@@ -119,7 +119,7 @@ def hand_result(rows):
         for t,v in group(a,lambda r:r['treatment']).items():
             audit['counts'][key][t]={'n_flowers':len(v),'n_plants':len({r['plant'] for r in v}),'missing':{f:sum(r[f] is None for r in v) for f in ('seed','filled','seedling')},'sums':{f:sum(r[f] for r in v if r[f] is not None) for f in ('fruit','seed','filled','seedling')},'zero_seedlings_with_positive_filled':sum(r['seedling']==0 and r['filled'] is not None and r['filled']>0 for r in v)}
         fits[key]={'through_filled':fit_hand(a,['fruit','seed','filled'],TR[1],TR[0],rng),'through_recorded_seedlings':fit_hand(a,['fruit','seed','filled','seedling'],TR[1],TR[0],rng),'intramorph_inter_vs_intra':fit_hand(a,['fruit','seed','filled'],TR[3],TR[2],rng)}
-    return {'audit':audit,'stage_budgets':fits,'scope':'Paired maternal plant means, separate complete rows for fruit/seed/filled and recorded seedling analyses. No missing entries replaced by zeros. Ratios of means telescope exactly; cumulative seedling counts only reflect recorded germination experiment. Original study germinated a subset of seeds and plants; no number sown per fruit in this table, recorded seedlings/filled cannot be interpreted as germination probability. No direct link to transport experiment. Intermorph vs intramorph identities and species kept distinct. Conditional bootstrap, no new independent species or causal partition of physiological barriers.'}
+    return {'audit':audit,'stage_budgets':fits,'scope':'Published allocation 389 flowers/91 plants versus pinned workbook 369 flowers/86 plants; 20 flower records absent and 56 seedling records explicitly missing. Paired maternal plant means, separate complete rows for fruit/seed/filled and recorded seedling analyses. No missing entries replaced by zeros. Ratios of means telescope exactly; cumulative seedling counts only reflect recorded germination experiment. Original study germinated a subset of seeds and plants; no number sown per fruit in this table, recorded seedlings/filled cannot be interpreted as germination probability. No direct link to transport experiment. Intermorph vs intramorph identities and species kept distinct. Conditional bootstrap, no new independent species or causal partition of physiological barriers.'}
 def main():
     p=argparse.ArgumentParser();p.add_argument('--out',type=pathlib.Path,required=True);a=p.parse_args()
     w=load_workbook(io.BytesIO(fetch(SRC,SHA,MD5,1204586)),read_only=True,data_only=True)
