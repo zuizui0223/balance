@@ -1,0 +1,318 @@
+{
+  "provenance": {
+    "run": 48308850054,
+    "head": "03f27eb282ba18a35041b502bf268145562aac3a",
+    "artifacts": [
+      {
+        "id": 16288410309,
+        "name": "costa_original",
+        "digest": "sha256:4986463c610907648e335e127681637e78e640bf171ba71886f48eb8f8eb0649"
+      },
+      {
+        "id": 16287681912,
+        "name": "parra_stigma",
+        "digest": "sha256:c97114a5076f647241328717927cbbb0c16f8cf92666f715de66a72b5c4f00da"
+      },
+      {
+        "id": 16287546861,
+        "name": "costa-macro",
+        "digest": "sha256:06129345bb41d383d31f2711fbdd224b916c69ebe200419f991af76026035dc2"
+      }
+    ]
+  },
+  "n_rows": 121,
+  "n_admitted": 115,
+  "n_species": 30,
+  "n_communities": 9,
+  "hold": [
+    {
+      "row": 43,
+      "values": [
+        "Chapo2",
+        "Atta",
+        "Nativa",
+        0,
+        1,
+        1,
+        0,
+        1,
+        null
+      ],
+      "reason": "unreconstructible total from CP and proportion"
+    },
+    {
+      "row": 64,
+      "values": [
+        "Charcas",
+        "Maph",
+        "Nativa",
+        0,
+        1,
+        3,
+        9,
+        0,
+        1
+      ],
+      "reason": "unreconstructible total from CP and proportion"
+    },
+    {
+      "row": 96,
+      "values": [
+        "Sisal",
+        "Crpu",
+        "Nativa",
+        0,
+        1,
+        5,
+        0,
+        0.606060606,
+        null
+      ],
+      "reason": "unreconstructible total from CP and proportion"
+    },
+    {
+      "row": 110,
+      "values": [
+        "Telchac",
+        "Crpu",
+        "Nativa",
+        0,
+        1,
+        1,
+        6,
+        0,
+        1
+      ],
+      "reason": "unreconstructible total from CP and proportion"
+    }
+  ],
+  "quarantined_duplicate_keys": [
+    {
+      "site": "Chapo2",
+      "species": "Eume",
+      "records": [
+        {
+          "row": 49,
+          "values": [
+            "Chapo2",
+            "Eume",
+            "Native",
+            4,
+            0.733333333,
+            2,
+            5,
+            0.818181818,
+            0.555555556
+          ]
+        },
+        {
+          "row": 50,
+          "values": [
+            "Chapo2",
+            "Eume",
+            "Nativa",
+            28,
+            0,
+            0,
+            20,
+            0,
+            0.416666667
+          ]
+        }
+      ]
+    }
+  ],
+  "site_rank_diagnostics": {
+    "Cancunito": {
+      "n_species": 11,
+      "total_vs_CP": {
+        "n_pairs": 55,
+        "opposite_order": 1,
+        "same_order": 54,
+        "ties": 0
+      },
+      "total_vs_tubes": {
+        "n_pairs": 55,
+        "opposite_order": 10,
+        "same_order": 45,
+        "ties": 0
+      },
+      "CP_vs_tubes": {
+        "n_pairs": 55,
+        "opposite_order": 11,
+        "same_order": 44,
+        "ties": 0
+      }
+    },
+    "Chabihau": {
+      "n_species": 16,
+      "total_vs_CP": {
+        "n_pairs": 120,
+        "opposite_order": 0,
+        "same_order": 120,
+        "ties": 0
+      },
+      "total_vs_tubes": {
+        "n_pairs": 120,
+        "opposite_order": 23,
+        "same_order": 96,
+        "ties": 1
+      },
+      "CP_vs_tubes": {
+        "n_pairs": 120,
+        "opposite_order": 23,
+        "same_order": 96,
+        "ties": 1
+      }
+    },
+    "Chapo1": {
+      "n_species": 13,
+      "total_vs_CP": {
+        "n_pairs": 78,
+        "opposite_order": 0,
+        "same_order": 78,
+        "ties": 0
+      },
+      "total_vs_tubes": {
+        "n_pairs": 78,
+        "opposite_order": 26,
+        "same_order": 52,
+        "ties": 0
+      },
+      "CP_vs_tubes": {
+        "n_pairs": 78,
+        "opposite_order": 26,
+        "same_order": 52,
+        "ties": 0
+      }
+    },
+    "Chapo2": {
+      "n_species": 10,
+      "total_vs_CP": {
+        "n_pairs": 45,
+        "opposite_order": 0,
+        "same_order": 45,
+        "ties": 0
+      },
+      "total_vs_tubes": {
+        "n_pairs": 45,
+        "opposite_order": 13,
+        "same_order": 32,
+        "ties": 0
+      },
+      "CP_vs_tubes": {
+        "n_pairs": 45,
+        "opposite_order": 13,
+        "same_order": 32,
+        "ties": 0
+      }
+    },
+    "Charcas": {
+      "n_species": 13,
+      "total_vs_CP": {
+        "n_pairs": 78,
+        "opposite_order": 1,
+        "same_order": 77,
+        "ties": 0
+      },
+      "total_vs_tubes": {
+        "n_pairs": 78,
+        "opposite_order": 28,
+        "same_order": 49,
+        "ties": 1
+      },
+      "CP_vs_tubes": {
+        "n_pairs": 78,
+        "opposite_order": 27,
+        "same_order": 50,
+        "ties": 1
+      }
+    },
+    "Maya": {
+      "n_species": 8,
+      "total_vs_CP": {
+        "n_pairs": 28,
+        "opposite_order": 1,
+        "same_order": 27,
+        "ties": 0
+      },
+      "total_vs_tubes": {
+        "n_pairs": 28,
+        "opposite_order": 4,
+        "same_order": 24,
+        "ties": 0
+      },
+      "CP_vs_tubes": {
+        "n_pairs": 28,
+        "opposite_order": 3,
+        "same_order": 25,
+        "ties": 0
+      }
+    },
+    "Meco": {
+      "n_species": 14,
+      "total_vs_CP": {
+        "n_pairs": 91,
+        "opposite_order": 3,
+        "same_order": 87,
+        "ties": 1
+      },
+      "total_vs_tubes": {
+        "n_pairs": 91,
+        "opposite_order": 22,
+        "same_order": 67,
+        "ties": 2
+      },
+      "CP_vs_tubes": {
+        "n_pairs": 91,
+        "opposite_order": 21,
+        "same_order": 68,
+        "ties": 2
+      }
+    },
+    "Sisal": {
+      "n_species": 11,
+      "total_vs_CP": {
+        "n_pairs": 55,
+        "opposite_order": 0,
+        "same_order": 55,
+        "ties": 0
+      },
+      "total_vs_tubes": {
+        "n_pairs": 55,
+        "opposite_order": 14,
+        "same_order": 35,
+        "ties": 6
+      },
+      "CP_vs_tubes": {
+        "n_pairs": 55,
+        "opposite_order": 14,
+        "same_order": 35,
+        "ties": 6
+      }
+    },
+    "Telchac": {
+      "n_species": 19,
+      "total_vs_CP": {
+        "n_pairs": 171,
+        "opposite_order": 11,
+        "same_order": 160,
+        "ties": 0
+      },
+      "total_vs_tubes": {
+        "n_pairs": 171,
+        "opposite_order": 25,
+        "same_order": 140,
+        "ties": 6
+      },
+      "CP_vs_tubes": {
+        "n_pairs": 171,
+        "opposite_order": 32,
+        "same_order": 133,
+        "ties": 6
+      }
+    }
+  },
+  "max_abs_reported_tube_fraction_discrepancy": 12.320175439,
+  "scope": "Community×species aggregate sums, ambiguous repeated keys excluded in their entirety, not individual plants or rates per stigma; total reconstructed from conspecific count/(1-heterospecific proportion), approximate because published proportions rounded. Species pairs share observations; no binomial independence, no meta-pool with heterostylous compatibility. Rankings may reflect sampling effort; no causal fitness or compatibility inference. Tube counts not seeds. Total-versus-CP rank diagnostic is descriptive and separate."
+}

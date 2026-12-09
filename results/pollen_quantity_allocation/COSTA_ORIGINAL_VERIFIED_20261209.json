@@ -1,0 +1,1848 @@
+{
+  "provenance": {
+    "run": 48308850054,
+    "head": "03f27eb282ba18a35041b502bf268145562aac3a",
+    "artifacts": [
+      {
+        "id": 16288410309,
+        "name": "costa_original",
+        "digest": "sha256:4986463c610907648e335e127681637e78e640bf171ba71886f48eb8f8eb0649"
+      },
+      {
+        "id": 16287681912,
+        "name": "parra_stigma",
+        "digest": "sha256:c97114a5076f647241328717927cbbb0c16f8cf92666f715de66a72b5c4f00da"
+      },
+      {
+        "id": 16287546861,
+        "name": "costa-macro",
+        "digest": "sha256:06129345bb41d383d31f2711fbdd224b916c69ebe200419f991af76026035dc2"
+      }
+    ]
+  },
+  "source": "10.5061/dryad.r48vj",
+  "field": {
+    "n_rows": 732,
+    "n_plants": 732,
+    "n_repeat_plant_keys": 0,
+    "nonstandard_rows": [],
+    "scopes": {
+      "all_stigmas": {
+        "n_populations": 11,
+        "n_reversal": 2,
+        "n_nominal_marginal_interval_reversal": 0,
+        "n_allocation_positive": 8,
+        "populations": {
+          "Armeria maritima/Cabedelo": {
+            "species": "Armeria maritima",
+            "population": "Cabedelo",
+            "A": {
+              "n_plants": 26,
+              "mean_total": 8.153846153846153,
+              "mean_compatible": 3.423076923076923,
+              "compatible_fraction": 0.419811320754717,
+              "zero_total_plants": 2,
+              "zero_compatible_plants": 13
+            },
+            "B": {
+              "n_plants": 21,
+              "mean_total": 8.333333333333332,
+              "mean_compatible": 7.333333333333333,
+              "compatible_fraction": 0.8800000000000001,
+              "zero_total_plants": 1,
+              "zero_compatible_plants": 3
+            },
+            "quantity": 0.021773799549560536,
+            "allocation": 0.7401165334299878,
+            "compatible": 0.7618903329795483,
+            "intervals": {
+              "quantity": [
+                -0.5072291932839695,
+                0.5027808472517814
+              ],
+              "allocation": [
+                0.3615009666915861,
+                1.2880364929778412
+              ],
+              "compatible": [
+                0.10821358464023279,
+                1.4636404687059894
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Armeria maritima/Darque": {
+            "species": "Armeria maritima",
+            "population": "Darque",
+            "A": {
+              "n_plants": 55,
+              "mean_total": 14.836363636363636,
+              "mean_compatible": 8.836363636363636,
+              "compatible_fraction": 0.5955882352941176,
+              "zero_total_plants": 5,
+              "zero_compatible_plants": 18
+            },
+            "B": {
+              "n_plants": 45,
+              "mean_total": 11.577777777777778,
+              "mean_compatible": 9.466666666666667,
+              "compatible_fraction": 0.817658349328215,
+              "zero_total_plants": 2,
+              "zero_compatible_plants": 10
+            },
+            "quantity": -0.24799361774858888,
+            "allocation": 0.3168950355796167,
+            "compatible": 0.0689014178310278,
+            "intervals": {
+              "quantity": [
+                -0.696558387128663,
+                0.2202425010477742
+              ],
+              "allocation": [
+                0.14225795178743714,
+                0.5075016254670999
+              ],
+              "compatible": [
+                -0.4198495796710794,
+                0.6070875644196133
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": true,
+            "interval_certified_reversal": false
+          },
+          "Armeria maritima/Foz do Rio Neiva": {
+            "species": "Armeria maritima",
+            "population": "Foz do Rio Neiva",
+            "A": {
+              "n_plants": 12,
+              "mean_total": 8.25,
+              "mean_compatible": 3.75,
+              "compatible_fraction": 0.45454545454545453,
+              "zero_total_plants": 2,
+              "zero_compatible_plants": 8
+            },
+            "B": {
+              "n_plants": 12,
+              "mean_total": 2.916666666666667,
+              "mean_compatible": 1,
+              "compatible_fraction": 0.3428571428571428,
+              "zero_total_plants": 4,
+              "zero_compatible_plants": 7
+            },
+            "quantity": -1.039771788645176,
+            "allocation": -0.28198405133714344,
+            "compatible": -1.3217558399823195,
+            "intervals": {
+              "quantity": [
+                -1.993565536157918,
+                0.2135741002980591
+              ],
+              "allocation": [
+                -1.504077396776274,
+                1.8225311278948089
+              ],
+              "compatible": [
+                -3.044522437723423,
+                1.704748092238425
+              ]
+            },
+            "valid_draws": 19815,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Armeria maritima/Fão": {
+            "species": "Armeria maritima",
+            "population": "Fão",
+            "A": {
+              "n_plants": 18,
+              "mean_total": 5.722222222222222,
+              "mean_compatible": 4.555555555555555,
+              "compatible_fraction": 0.7961165048543689,
+              "zero_total_plants": 3,
+              "zero_compatible_plants": 6
+            },
+            "B": {
+              "n_plants": 20,
+              "mean_total": 1.9,
+              "mean_compatible": 1.5,
+              "compatible_fraction": 0.7894736842105263,
+              "zero_total_plants": 7,
+              "zero_compatible_plants": 11
+            },
+            "quantity": -1.1025033441610763,
+            "allocation": -0.008379037098847686,
+            "compatible": -1.110882381259924,
+            "intervals": {
+              "quantity": [
+                -1.9155054607697772,
+                -0.3465225724747143
+              ],
+              "allocation": [
+                -0.48381708831029174,
+                0.41489426172410526
+              ],
+              "compatible": [
+                -2.269383565000978,
+                -0.10536051565782623
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Armeria pubigera/Areosa": {
+            "species": "Armeria pubigera",
+            "population": "Areosa",
+            "A": {
+              "n_plants": 50,
+              "mean_total": 8.76,
+              "mean_compatible": 5.74,
+              "compatible_fraction": 0.6552511415525114,
+              "zero_total_plants": 4,
+              "zero_compatible_plants": 30
+            },
+            "B": {
+              "n_plants": 50,
+              "mean_total": 6.96,
+              "mean_compatible": 4.46,
+              "compatible_fraction": 0.6408045977011494,
+              "zero_total_plants": 9,
+              "zero_compatible_plants": 27
+            },
+            "quantity": -0.23001643060197172,
+            "allocation": -0.02229401369753073,
+            "compatible": -0.25231044429950245,
+            "intervals": {
+              "quantity": [
+                -0.9442532037418971,
+                0.5102777170362011
+              ],
+              "allocation": [
+                -0.5329313933847141,
+                0.5748248572915332
+              ],
+              "compatible": [
+                -1.39246425613323,
+                1.019988731487666
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Armeria pubigera/Paçô": {
+            "species": "Armeria pubigera",
+            "population": "Paçô",
+            "A": {
+              "n_plants": 48,
+              "mean_total": 8.895833333333332,
+              "mean_compatible": 1.375,
+              "compatible_fraction": 0.1545667447306792,
+              "zero_total_plants": 4,
+              "zero_compatible_plants": 29
+            },
+            "B": {
+              "n_plants": 52,
+              "mean_total": 3.634615384615384,
+              "mean_compatible": 1.0769230769230769,
+              "compatible_fraction": 0.29629629629629634,
+              "zero_total_plants": 12,
+              "zero_compatible_plants": 41
+            },
+            "quantity": -0.8950797058425186,
+            "allocation": 0.6507339468777059,
+            "compatible": -0.24434575896481273,
+            "intervals": {
+              "quantity": [
+                -1.3696122348202737,
+                -0.4348555374150939
+              ],
+              "allocation": [
+                -0.3143544626869389,
+                1.4768501443741713
+              ],
+              "compatible": [
+                -1.3849914293394747,
+                0.7308875085427924
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Armeria pubigera/Vila Praia de Âncora": {
+            "species": "Armeria pubigera",
+            "population": "Vila Praia de Âncora",
+            "A": {
+              "n_plants": 53,
+              "mean_total": 28.471698113207548,
+              "mean_compatible": 18.28301886792453,
+              "compatible_fraction": 0.6421471172962226,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 6
+            },
+            "B": {
+              "n_plants": 45,
+              "mean_total": 12.866666666666667,
+              "mean_compatible": 8.933333333333334,
+              "compatible_fraction": 0.694300518134715,
+              "zero_total_plants": 1,
+              "zero_compatible_plants": 15
+            },
+            "quantity": -0.7942705574130515,
+            "allocation": 0.07808745792310845,
+            "compatible": -0.7161830994899431,
+            "intervals": {
+              "quantity": [
+                -1.3079781523528187,
+                -0.31736943059884154
+              ],
+              "allocation": [
+                -0.19983633756546978,
+                0.3241773874855852
+              ],
+              "compatible": [
+                -1.4498285971595561,
+                -0.060348603896467574
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Limonium vulgare/Boco": {
+            "species": "Limonium vulgare",
+            "population": "Boco",
+            "A": {
+              "n_plants": 18,
+              "mean_total": 13.555555555555555,
+              "mean_compatible": 5.5,
+              "compatible_fraction": 0.4057377049180328,
+              "zero_total_plants": 1,
+              "zero_compatible_plants": 4
+            },
+            "B": {
+              "n_plants": 16,
+              "mean_total": 9,
+              "mean_compatible": 8.125,
+              "compatible_fraction": 0.9027777777777778,
+              "zero_total_plants": 4,
+              "zero_compatible_plants": 7
+            },
+            "quantity": -0.40957189006081784,
+            "allocation": 0.7997695260381938,
+            "compatible": 0.39019763597737595,
+            "intervals": {
+              "quantity": [
+                -1.5479460753707557,
+                0.33867810470718784
+              ],
+              "allocation": [
+                0.49543757167064983,
+                1.2034676065381738
+              ],
+              "compatible": [
+                -0.8377284093710529,
+                1.3023481325935045
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": true,
+            "interval_certified_reversal": false
+          },
+          "Limonium vulgare/Gafanha da Encarnação": {
+            "species": "Limonium vulgare",
+            "population": "Gafanha da Encarnação",
+            "A": {
+              "n_plants": 43,
+              "mean_total": 11.69767441860465,
+              "mean_compatible": 2.6744186046511627,
+              "compatible_fraction": 0.2286282306163022,
+              "zero_total_plants": 8,
+              "zero_compatible_plants": 28
+            },
+            "B": {
+              "n_plants": 54,
+              "mean_total": 1.0925925925925926,
+              "mean_compatible": 0.4074074074074074,
+              "compatible_fraction": 0.3728813559322034,
+              "zero_total_plants": 25,
+              "zero_compatible_plants": 42
+            },
+            "quantity": -2.3708366570647317,
+            "allocation": 0.48916305118908543,
+            "compatible": -1.8816736058756462,
+            "intervals": {
+              "quantity": [
+                -2.905947745803901,
+                -1.8104501772109942
+              ],
+              "allocation": [
+                -0.3719435851405772,
+                1.8695648600353454
+              ],
+              "compatible": [
+                -3.0055792430040618,
+                -0.2703435452895079
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Limonium vulgare/Gafanha do Carmo": {
+            "species": "Limonium vulgare",
+            "population": "Gafanha do Carmo",
+            "A": {
+              "n_plants": 22,
+              "mean_total": 29.5,
+              "mean_compatible": 13.590909090909092,
+              "compatible_fraction": 0.46070878274268107,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 3
+            },
+            "B": {
+              "n_plants": 29,
+              "mean_total": 6.172413793103448,
+              "mean_compatible": 5.206896551724138,
+              "compatible_fraction": 0.8435754189944134,
+              "zero_total_plants": 11,
+              "zero_compatible_plants": 16
+            },
+            "quantity": -1.5643002874914933,
+            "allocation": 0.604883174287573,
+            "compatible": -0.9594171132039203,
+            "intervals": {
+              "quantity": [
+                -2.41392502755706,
+                -0.9275880671599868
+              ],
+              "allocation": [
+                0.25037754138814516,
+                1.14457576820482
+              ],
+              "compatible": [
+                -1.960127286362897,
+                -0.06899158196304349
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Limonium vulgare/Torreira": {
+            "species": "Limonium vulgare",
+            "population": "Torreira",
+            "A": {
+              "n_plants": 19,
+              "mean_total": 17.105263157894736,
+              "mean_compatible": 7.842105263157895,
+              "compatible_fraction": 0.4584615384615385,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 10
+            },
+            "B": {
+              "n_plants": 24,
+              "mean_total": 5.916666666666667,
+              "mean_compatible": 4.166666666666667,
+              "compatible_fraction": 0.7042253521126761,
+              "zero_total_plants": 8,
+              "zero_compatible_plants": 13
+            },
+            "quantity": -1.0616129759099817,
+            "allocation": 0.42922200477110883,
+            "compatible": -0.6323909711388729,
+            "intervals": {
+              "quantity": [
+                -2.358318129011678,
+                -0.13752719595189802
+              ],
+              "allocation": [
+                -0.024654596461434773,
+                1.0079677787638892
+              ],
+              "compatible": [
+                -2.2911006235805895,
+                0.6536883438193974
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          }
+        }
+      },
+      "positive_stigmas_only": {
+        "n_populations": 11,
+        "n_reversal": 3,
+        "n_nominal_marginal_interval_reversal": 0,
+        "n_allocation_positive": 8,
+        "populations": {
+          "Armeria maritima/Cabedelo": {
+            "species": "Armeria maritima",
+            "population": "Cabedelo",
+            "A": {
+              "n_plants": 24,
+              "mean_total": 8.833333333333334,
+              "mean_compatible": 3.7083333333333335,
+              "compatible_fraction": 0.41981132075471694,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 11
+            },
+            "B": {
+              "n_plants": 20,
+              "mean_total": 8.75,
+              "mean_compatible": 7.7,
+              "compatible_fraction": 0.88,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 2
+            },
+            "quantity": -0.009478743954543883,
+            "allocation": 0.7401165334299878,
+            "compatible": 0.730637789475444,
+            "intervals": {
+              "quantity": [
+                -0.5231486590442941,
+                0.44015697843038876
+              ],
+              "allocation": [
+                0.35808843089837583,
+                1.2867651736666357
+              ],
+              "compatible": [
+                0.09590766067449652,
+                1.415281897993143
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": true,
+            "interval_certified_reversal": false
+          },
+          "Armeria maritima/Darque": {
+            "species": "Armeria maritima",
+            "population": "Darque",
+            "A": {
+              "n_plants": 50,
+              "mean_total": 16.32,
+              "mean_compatible": 9.72,
+              "compatible_fraction": 0.5955882352941176,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 13
+            },
+            "B": {
+              "n_plants": 43,
+              "mean_total": 12.116279069767442,
+              "mean_compatible": 9.906976744186046,
+              "compatible_fraction": 0.8176583493282149,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 8
+            },
+            "quantity": -0.29784142347615644,
+            "allocation": 0.3168950355796166,
+            "compatible": 0.019053612103460186,
+            "intervals": {
+              "quantity": [
+                -0.7384820046714021,
+                0.16657186772044674
+              ],
+              "allocation": [
+                0.145867334310453,
+                0.5056524511323748
+              ],
+              "compatible": [
+                -0.4658940531357761,
+                0.5502107773167698
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": true,
+            "interval_certified_reversal": false
+          },
+          "Armeria maritima/Foz do Rio Neiva": {
+            "species": "Armeria maritima",
+            "population": "Foz do Rio Neiva",
+            "A": {
+              "n_plants": 10,
+              "mean_total": 9.9,
+              "mean_compatible": 4.5,
+              "compatible_fraction": 0.45454545454545453,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 6
+            },
+            "B": {
+              "n_plants": 8,
+              "mean_total": 4.375,
+              "mean_compatible": 1.5,
+              "compatible_fraction": 0.34285714285714286,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 3
+            },
+            "quantity": -0.8166282373309666,
+            "allocation": -0.2819840513371432,
+            "compatible": -1.0986122886681098,
+            "intervals": {
+              "quantity": [
+                -1.5686159179138452,
+                0.29546421289383584
+              ],
+              "allocation": [
+                -1.4877450435897193,
+                1.83833379182272
+              ],
+              "compatible": [
+                -2.686315143523877,
+                1.8971199848858813
+              ]
+            },
+            "valid_draws": 19868,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Armeria maritima/Fão": {
+            "species": "Armeria maritima",
+            "population": "Fão",
+            "A": {
+              "n_plants": 15,
+              "mean_total": 6.866666666666667,
+              "mean_compatible": 5.466666666666667,
+              "compatible_fraction": 0.7961165048543689,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 3
+            },
+            "B": {
+              "n_plants": 13,
+              "mean_total": 2.923076923076923,
+              "mean_compatible": 2.3076923076923075,
+              "compatible_fraction": 0.7894736842105263,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 4
+            },
+            "quantity": -0.8540419848625768,
+            "allocation": -0.008379037098847686,
+            "compatible": -0.8624210219614244,
+            "intervals": {
+              "quantity": [
+                -1.493244521713351,
+                -0.18774864194402852
+              ],
+              "allocation": [
+                -0.4637793152338287,
+                0.40560730327125577
+              ],
+              "compatible": [
+                -1.8493293210495327,
+                0.08483193551669777
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Armeria pubigera/Areosa": {
+            "species": "Armeria pubigera",
+            "population": "Areosa",
+            "A": {
+              "n_plants": 46,
+              "mean_total": 9.521739130434781,
+              "mean_compatible": 6.239130434782608,
+              "compatible_fraction": 0.6552511415525115,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 26
+            },
+            "B": {
+              "n_plants": 41,
+              "mean_total": 8.487804878048781,
+              "mean_compatible": 5.439024390243903,
+              "compatible_fraction": 0.6408045977011494,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 18
+            },
+            "quantity": -0.11494710081718439,
+            "allocation": -0.022294013697530632,
+            "compatible": -0.13724111451471502,
+            "intervals": {
+              "quantity": [
+                -0.8051223061465811,
+                0.617376185797363
+              ],
+              "allocation": [
+                -0.5220158756968655,
+                0.5680072904030243
+              ],
+              "compatible": [
+                -1.251530288245851,
+                1.1367311014171124
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Armeria pubigera/Paçô": {
+            "species": "Armeria pubigera",
+            "population": "Paçô",
+            "A": {
+              "n_plants": 44,
+              "mean_total": 9.704545454545455,
+              "mean_compatible": 1.5,
+              "compatible_fraction": 0.15456674473067916,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 25
+            },
+            "B": {
+              "n_plants": 40,
+              "mean_total": 4.725,
+              "mean_compatible": 1.4,
+              "compatible_fraction": 0.2962962962962963,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 29
+            },
+            "quantity": -0.7197268183646575,
+            "allocation": 0.6507339468777059,
+            "compatible": -0.06899287148695156,
+            "intervals": {
+              "quantity": [
+                -1.1443896564704834,
+                -0.29357360140887095
+              ],
+              "allocation": [
+                -0.30234889926487535,
+                1.4788502629096787
+              ],
+              "compatible": [
+                -1.184158601520318,
+                0.8815538213484369
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Armeria pubigera/Vila Praia de Âncora": {
+            "species": "Armeria pubigera",
+            "population": "Vila Praia de Âncora",
+            "A": {
+              "n_plants": 53,
+              "mean_total": 28.471698113207548,
+              "mean_compatible": 18.28301886792453,
+              "compatible_fraction": 0.6421471172962226,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 6
+            },
+            "B": {
+              "n_plants": 44,
+              "mean_total": 13.15909090909091,
+              "mean_compatible": 9.136363636363637,
+              "compatible_fraction": 0.694300518134715,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 14
+            },
+            "quantity": -0.7717977015609929,
+            "allocation": 0.07808745792310845,
+            "compatible": -0.6937102436378845,
+            "intervals": {
+              "quantity": [
+                -1.28177426048882,
+                -0.29399526162473427
+              ],
+              "allocation": [
+                -0.19909210418982884,
+                0.3241011252313331
+              ],
+              "compatible": [
+                -1.4132514105827287,
+                -0.0406022479087671
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Limonium vulgare/Boco": {
+            "species": "Limonium vulgare",
+            "population": "Boco",
+            "A": {
+              "n_plants": 17,
+              "mean_total": 14.352941176470587,
+              "mean_compatible": 5.823529411764706,
+              "compatible_fraction": 0.4057377049180328,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 3
+            },
+            "B": {
+              "n_plants": 12,
+              "mean_total": 12,
+              "mean_compatible": 10.833333333333334,
+              "compatible_fraction": 0.9027777777777778,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 3
+            },
+            "quantity": -0.17904823144898543,
+            "allocation": 0.7997695260381938,
+            "compatible": 0.6207212945892084,
+            "intervals": {
+              "quantity": [
+                -1.230827505278196,
+                0.5161649842673875
+              ],
+              "allocation": [
+                0.5020613875072268,
+                1.2067819017320605
+              ],
+              "compatible": [
+                -0.5294205393688505,
+                1.4767816191370067
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": true,
+            "interval_certified_reversal": false
+          },
+          "Limonium vulgare/Gafanha da Encarnação": {
+            "species": "Limonium vulgare",
+            "population": "Gafanha da Encarnação",
+            "A": {
+              "n_plants": 35,
+              "mean_total": 14.37142857142857,
+              "mean_compatible": 3.2857142857142856,
+              "compatible_fraction": 0.2286282306163022,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 20
+            },
+            "B": {
+              "n_plants": 29,
+              "mean_total": 2.0344827586206895,
+              "mean_compatible": 0.7586206896551724,
+              "compatible_fraction": 0.3728813559322034,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 17
+            },
+            "quantity": -1.95500049469108,
+            "allocation": 0.48916305118908543,
+            "compatible": -1.4658374435019945,
+            "intervals": {
+              "quantity": [
+                -2.3847198300817247,
+                -1.4687318015283592
+              ],
+              "allocation": [
+                -0.36210027338524303,
+                1.8657794615175216
+              ],
+              "compatible": [
+                -2.520095817082299,
+                0.1190593600159883
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Limonium vulgare/Gafanha do Carmo": {
+            "species": "Limonium vulgare",
+            "population": "Gafanha do Carmo",
+            "A": {
+              "n_plants": 22,
+              "mean_total": 29.5,
+              "mean_compatible": 13.590909090909092,
+              "compatible_fraction": 0.46070878274268107,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 3
+            },
+            "B": {
+              "n_plants": 18,
+              "mean_total": 9.944444444444445,
+              "mean_compatible": 8.38888888888889,
+              "compatible_fraction": 0.8435754189944135,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 5
+            },
+            "quantity": -1.0873762154011837,
+            "allocation": 0.6048831742875728,
+            "compatible": -0.4824930411136109,
+            "intervals": {
+              "quantity": [
+                -1.8071137717086758,
+                -0.5011127100916771
+              ],
+              "allocation": [
+                0.25379811265865376,
+                1.1308974542277848
+              ],
+              "compatible": [
+                -1.3754126684762429,
+                0.35997339421584623
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          },
+          "Limonium vulgare/Torreira": {
+            "species": "Limonium vulgare",
+            "population": "Torreira",
+            "A": {
+              "n_plants": 19,
+              "mean_total": 17.105263157894736,
+              "mean_compatible": 7.842105263157895,
+              "compatible_fraction": 0.4584615384615385,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 10
+            },
+            "B": {
+              "n_plants": 16,
+              "mean_total": 8.875,
+              "mean_compatible": 6.25,
+              "compatible_fraction": 0.704225352112676,
+              "zero_total_plants": 0,
+              "zero_compatible_plants": 5
+            },
+            "quantity": -0.6561478678018176,
+            "allocation": 0.42922200477110906,
+            "compatible": -0.2269258630307085,
+            "intervals": {
+              "quantity": [
+                -1.8430527636156053,
+                0.26507817001601425
+              ],
+              "allocation": [
+                -0.020165634369360277,
+                1.0248875494856369
+              ],
+              "compatible": [
+                -1.7560918407298818,
+                1.093839009915452
+              ]
+            },
+            "valid_draws": 20000,
+            "reversal": false,
+            "interval_certified_reversal": false
+          }
+        }
+      }
+    },
+    "scope": "B/papillate vs A/cob in each species/population. Armeria morphs are not L/S; Limonium appears in Costa thesis macro panel, not independent replication. All stigma records including zero primary; positive-only sensitivity reflects source published analyses. Nominal paired-endpoint plant bootstrap conditional on sampled populations; marginal intervals not simultaneous, no biological equivalence or causal morph effect."
+  },
+  "hand": {
+    "status": "PAIRED_MIXED",
+    "labels": {
+      "Legitimate|Compatible": 64,
+      "Self|Incompatible": 64,
+      "Mixed|Incompatible": 64,
+      "Mixed|Compatible": 64
+    },
+    "n_parsed_groups": 192,
+    "other": [],
+    "invalid": [],
+    "unpaired": [],
+    "n_mixed": 64,
+    "mixed": {
+      "n_pairs": 64,
+      "n_plants": 16,
+      "mean_compatible_counts": [
+        6.71875,
+        6.515625,
+        6.421875
+      ],
+      "mean_incompatible_counts": [
+        0.046875,
+        0,
+        0
+      ],
+      "compatible_minus_self_observed_counts": [
+        6.671875,
+        6.515625,
+        6.421875
+      ],
+      "bootstrap95": [
+        [
+          5.421875,
+          8.046875
+        ],
+        [
+          5.3125,
+          7.828125
+        ],
+        [
+          5.234375,
+          7.734375
+        ]
+      ]
+    },
+    "input_count_exceedances": [
+      {
+        "plant": 2,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            11,
+            11,
+            11
+          ]
+        }
+      },
+      {
+        "plant": 2,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            9,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "plant": 2,
+        "morph": "B/papillate",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            1,
+            0,
+            0
+          ],
+          "Compatible": [
+            6,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "plant": 3,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "plant": 3,
+        "morph": "B/papillate",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            9,
+            9,
+            9
+          ]
+        }
+      },
+      {
+        "plant": 7,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            7,
+            7,
+            7
+          ]
+        }
+      },
+      {
+        "plant": 7,
+        "morph": "B/papillate",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            7,
+            7,
+            7
+          ]
+        }
+      },
+      {
+        "plant": 8,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            10,
+            9,
+            6
+          ]
+        }
+      },
+      {
+        "plant": 8,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "plant": 9,
+        "morph": "A/cob",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            7,
+            7,
+            7
+          ]
+        }
+      },
+      {
+        "plant": 9,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            6,
+            4,
+            4
+          ]
+        }
+      },
+      {
+        "plant": 10,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            16,
+            15,
+            15
+          ]
+        }
+      },
+      {
+        "plant": 10,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            10,
+            10,
+            10
+          ]
+        }
+      },
+      {
+        "plant": 10,
+        "morph": "B/papillate",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            14,
+            14,
+            14
+          ]
+        }
+      },
+      {
+        "plant": 10,
+        "morph": "B/papillate",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            10,
+            10,
+            10
+          ]
+        }
+      },
+      {
+        "plant": 12,
+        "morph": "B/papillate",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            6,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "plant": 13,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            7,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "plant": 13,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            7,
+            7,
+            7
+          ]
+        }
+      },
+      {
+        "plant": 14,
+        "morph": "A/cob",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            9,
+            9,
+            9
+          ]
+        }
+      },
+      {
+        "plant": 14,
+        "morph": "A/cob",
+        "block": "A",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            16,
+            15,
+            15
+          ]
+        }
+      },
+      {
+        "plant": 14,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "plant": 14,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            6,
+            6,
+            4
+          ]
+        }
+      },
+      {
+        "plant": 15,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            6,
+            6,
+            6
+          ]
+        }
+      },
+      {
+        "plant": 15,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            7,
+            7,
+            6
+          ]
+        }
+      },
+      {
+        "plant": 15,
+        "morph": "B/papillate",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            1,
+            0,
+            0
+          ],
+          "Compatible": [
+            7,
+            7,
+            7
+          ]
+        }
+      },
+      {
+        "plant": 16,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            15,
+            12,
+            12
+          ]
+        }
+      },
+      {
+        "plant": 16,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            11,
+            11,
+            11
+          ]
+        }
+      },
+      {
+        "plant": 17,
+        "morph": "A/cob",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "plant": 17,
+        "morph": "A/cob",
+        "block": "A",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            10,
+            10,
+            10
+          ]
+        }
+      },
+      {
+        "plant": 17,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            14,
+            12,
+            12
+          ]
+        }
+      },
+      {
+        "plant": 17,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            9,
+            9,
+            9
+          ]
+        }
+      },
+      {
+        "plant": 18,
+        "morph": "A/cob",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            7,
+            7,
+            7
+          ]
+        }
+      },
+      {
+        "plant": 18,
+        "morph": "A/cob",
+        "block": "A",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            11,
+            11,
+            11
+          ]
+        }
+      },
+      {
+        "plant": 19,
+        "morph": "A/cob",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "plant": 19,
+        "morph": "A/cob",
+        "block": "A",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            14,
+            14,
+            14
+          ]
+        }
+      },
+      {
+        "plant": 19,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            10,
+            9,
+            9
+          ]
+        }
+      },
+      {
+        "plant": 19,
+        "morph": "A/cob",
+        "block": "B",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            8,
+            8,
+            8
+          ]
+        }
+      },
+      {
+        "plant": 20,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "1h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            10,
+            10,
+            10
+          ]
+        }
+      },
+      {
+        "plant": 20,
+        "morph": "B/papillate",
+        "block": "A",
+        "time": "3h",
+        "counts": {
+          "Incompatible": [
+            0,
+            0,
+            0
+          ],
+          "Compatible": [
+            9,
+            9,
+            9
+          ]
+        }
+      }
+    ],
+    "within_nominal_count_sensitivity": {
+      "n_pairs": 25,
+      "n_plants": 12,
+      "mean_compatible_counts": [
+        2.680555555555556,
+        2.680555555555556,
+        2.680555555555556
+      ],
+      "mean_incompatible_counts": [
+        0.041666666666666664,
+        0,
+        0
+      ],
+      "compatible_minus_self_observed_counts": [
+        2.6388888888888893,
+        2.680555555555556,
+        2.680555555555556
+      ],
+      "bootstrap95": [
+        [
+          1.8055555555555556,
+          3.444444444444444
+        ],
+        [
+          1.875,
+          3.4583333333333335
+        ],
+        [
+          1.875,
+          3.4583333333333335
+        ]
+      ]
+    },
+    "by_morph_time": {
+      "A/cob/1h": {
+        "n_pairs": 16,
+        "n_plants": 8,
+        "mean_compatible_counts": [
+          7.375,
+          6.875,
+          6.6875
+        ],
+        "mean_incompatible_counts": [
+          0,
+          0,
+          0
+        ],
+        "compatible_minus_self_observed_counts": [
+          7.375,
+          6.875,
+          6.6875
+        ],
+        "bootstrap95": [
+          [
+            5.875,
+            8.875
+          ],
+          [
+            5.5625,
+            8.25
+          ],
+          [
+            5.25,
+            8.125
+          ]
+        ]
+      },
+      "A/cob/3h": {
+        "n_pairs": 16,
+        "n_plants": 8,
+        "mean_compatible_counts": [
+          7.25,
+          7.0625,
+          6.9375
+        ],
+        "mean_incompatible_counts": [
+          0,
+          0,
+          0
+        ],
+        "compatible_minus_self_observed_counts": [
+          7.25,
+          7.0625,
+          6.9375
+        ],
+        "bootstrap95": [
+          [
+            5.25,
+            9.25
+          ],
+          [
+            5,
+            9.125
+          ],
+          [
+            4.9375,
+            8.9375
+          ]
+        ]
+      },
+      "B/papillate/1h": {
+        "n_pairs": 16,
+        "n_plants": 8,
+        "mean_compatible_counts": [
+          6.75,
+          6.6875,
+          6.6875
+        ],
+        "mean_incompatible_counts": [
+          0.125,
+          0,
+          0
+        ],
+        "compatible_minus_self_observed_counts": [
+          6.625,
+          6.6875,
+          6.6875
+        ],
+        "bootstrap95": [
+          [
+            4.4375,
+            9.4375
+          ],
+          [
+            4.5,
+            9.375
+          ],
+          [
+            4.5,
+            9.375
+          ]
+        ]
+      },
+      "B/papillate/3h": {
+        "n_pairs": 16,
+        "n_plants": 8,
+        "mean_compatible_counts": [
+          5.5,
+          5.4375,
+          5.375
+        ],
+        "mean_incompatible_counts": [
+          0.0625,
+          0,
+          0
+        ],
+        "compatible_minus_self_observed_counts": [
+          5.4375,
+          5.4375,
+          5.375
+        ],
+        "bootstrap95": [
+          [
+            3.9375,
+            7.125
+          ],
+          [
+            3.9375,
+            7.125
+          ],
+          [
+            3.9375,
+            7.0625
+          ]
+        ]
+      }
+    },
+    "scope": "Original experiment applied five compatible and five self grains to each mixed-treatment stigma. Some source retained counts exceed the nominal five applied per type. Preserve all paired observed counts, report count differences without dividing by five, and separately show the subset meeting nominal count cap (potential selection, not primary). No per-applied-grain probabilities; plant vector resampling with repeated block/time observations averaged, conditional on greenhouse experiment. Compatible vs self (not nonself intramorph), post-open; previously established selective adhesion, new absolute budget. No assignment of effect to pollinator transport or seed success."
+  }
+}

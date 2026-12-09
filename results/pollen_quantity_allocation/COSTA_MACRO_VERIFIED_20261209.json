@@ -1,0 +1,281 @@
+{
+  "provenance": {
+    "run": 48308404717,
+    "job": 148318773379,
+    "head": "ff3ca0cae16405ab14ec75ce30913596cbd36309",
+    "artifact_id": 16285959891,
+    "artifact_digest": "sha256:048d5fdaf1b27dad0c1a6cd9d90345010105e5a95d5aa792e6b7f55dddaf761d"
+  },
+  "source": "Joana Filipa Martinho da Costa 2017, The Function and Adaptive Significance of the Floral Polymorphism Heterostyly, Appendix 2.1, printed pp.43–45 (PDF pp.73–75). https://www.uc.pt/site/assets/files/430583/j_costa_2017.pdf",
+  "population": {
+    "n": 55,
+    "means": {
+      "quantity": -0.4361272181858293,
+      "allocation": 0.8225047561960427,
+      "compatible": 0.3863775380102134,
+      "supply_null": 0.36445161970915524,
+      "allocation_minus_supply": 0.45805313648688745
+    },
+    "allocation_positive": 49,
+    "supply_adjusted_positive": 41,
+    "ranking": {
+      "1": {
+        "L_quantity_S_compatible": 22,
+        "S_quantity_L_compatible": 1,
+        "same_L": 15,
+        "same_S": 15,
+        "within_deadband": 2
+      },
+      "1.1": {
+        "L_quantity_S_compatible": 21,
+        "S_quantity_L_compatible": 1,
+        "same_L": 12,
+        "same_S": 12,
+        "within_deadband": 9
+      },
+      "1.25": {
+        "L_quantity_S_compatible": 15,
+        "within_deadband": 20,
+        "S_quantity_L_compatible": 1,
+        "same_L": 9,
+        "same_S": 10
+      }
+    }
+  },
+  "species_equal_population": {
+    "n": 26,
+    "means": {
+      "quantity": -0.23681563990049898,
+      "allocation": 0.7512734242290934,
+      "compatible": 0.5144577843285943,
+      "supply_null": 0.3585580134542597,
+      "allocation_minus_supply": 0.39271541077483363
+    },
+    "allocation_positive": 23,
+    "supply_adjusted_positive": 18,
+    "ranking": {
+      "1": {
+        "L_quantity_S_compatible": 11,
+        "same_L": 9,
+        "same_S": 6
+      },
+      "1.1": {
+        "L_quantity_S_compatible": 10,
+        "same_L": 7,
+        "same_S": 6,
+        "within_deadband": 3
+      },
+      "1.25": {
+        "L_quantity_S_compatible": 7,
+        "within_deadband": 8,
+        "same_S": 6,
+        "same_L": 5
+      }
+    }
+  },
+  "genus_equal_species": {
+    "n": 15,
+    "means": {
+      "quantity": -0.2416933230825168,
+      "allocation": 0.6407607875841944,
+      "compatible": 0.3990674645016776,
+      "supply_null": 0.3195934261390174,
+      "allocation_minus_supply": 0.32116736144517694
+    },
+    "allocation_positive": 14,
+    "supply_adjusted_positive": 10,
+    "ranking": {
+      "1": {
+        "L_quantity_S_compatible": 4,
+        "same_L": 6,
+        "same_S": 5
+      },
+      "1.1": {
+        "L_quantity_S_compatible": 3,
+        "same_L": 5,
+        "same_S": 5,
+        "within_deadband": 2
+      },
+      "1.25": {
+        "L_quantity_S_compatible": 3,
+        "within_deadband": 6,
+        "same_L": 3,
+        "same_S": 3
+      }
+    }
+  },
+  "family_equal_species": {
+    "n": 11,
+    "means": {
+      "quantity": -0.3916690851510253,
+      "allocation": 0.6033541930651904,
+      "compatible": 0.2116851079141652,
+      "supply_null": 0.3207504840954138,
+      "allocation_minus_supply": 0.28260370896977666
+    },
+    "allocation_positive": 10,
+    "supply_adjusted_positive": 8,
+    "ranking": {
+      "1": {
+        "L_quantity_S_compatible": 3,
+        "same_L": 5,
+        "same_S": 3
+      },
+      "1.1": {
+        "L_quantity_S_compatible": 3,
+        "same_L": 4,
+        "same_S": 3,
+        "within_deadband": 1
+      },
+      "1.25": {
+        "within_deadband": 3,
+        "same_L": 3,
+        "same_S": 3,
+        "L_quantity_S_compatible": 2
+      }
+    }
+  },
+  "strict_population": {
+    "n": 54,
+    "means": {
+      "quantity": -0.4168580043416718,
+      "allocation": 0.8295019110122074,
+      "compatible": 0.41264390667053563,
+      "supply_null": 0.3594462111448017,
+      "allocation_minus_supply": 0.4700556998674057
+    },
+    "allocation_positive": 48,
+    "supply_adjusted_positive": 41,
+    "ranking": {
+      "1": {
+        "L_quantity_S_compatible": 22,
+        "S_quantity_L_compatible": 1,
+        "same_L": 14,
+        "same_S": 15,
+        "within_deadband": 2
+      },
+      "1.1": {
+        "L_quantity_S_compatible": 21,
+        "S_quantity_L_compatible": 1,
+        "same_L": 11,
+        "same_S": 12,
+        "within_deadband": 9
+      },
+      "1.25": {
+        "L_quantity_S_compatible": 15,
+        "within_deadband": 20,
+        "S_quantity_L_compatible": 1,
+        "same_L": 8,
+        "same_S": 10
+      }
+    }
+  },
+  "strict_species": {
+    "n": 26,
+    "means": {
+      "quantity": -0.24444787527740822,
+      "allocation": 0.7865493418705285,
+      "compatible": 0.5421014665931203,
+      "supply_null": 0.3585580134542597,
+      "allocation_minus_supply": 0.4279913284162688
+    },
+    "allocation_positive": 23,
+    "supply_adjusted_positive": 18,
+    "ranking": {
+      "1": {
+        "L_quantity_S_compatible": 12,
+        "same_L": 8,
+        "same_S": 6
+      },
+      "1.1": {
+        "L_quantity_S_compatible": 11,
+        "same_L": 6,
+        "same_S": 6,
+        "within_deadband": 3
+      },
+      "1.25": {
+        "L_quantity_S_compatible": 8,
+        "within_deadband": 8,
+        "same_S": 6,
+        "same_L": 4
+      }
+    }
+  },
+  "rounding_robust_reversal": 21,
+  "closure_flagged": [
+    {
+      "species": "Primula sieboldii",
+      "population": 1,
+      "morph_freq_L": 0.5,
+      "morph_freq_S": 0.5,
+      "pollen_production_L": 281198,
+      "pollen_production_S": 149055,
+      "total_L": 9895,
+      "total_S": 2260,
+      "compatible_L": 755,
+      "compatible_S": 269,
+      "incompatible_L": 9139.5,
+      "incompatible_S": 1991,
+      "source_ref_numbers": "13,9",
+      "genus": "Primula",
+      "family": "Primulaceae",
+      "quantity": -1.4766647657703345,
+      "allocation": 0.44465839612314895,
+      "compatible": -1.0320063696471855,
+      "supply_null": 0.6347436821842469,
+      "allocation_minus_supply": -0.19008528606109798,
+      "closure_error": 0.5,
+      "rounding_robust_reversal": false,
+      "ranking": "same_L"
+    }
+  ],
+  "scope": "Published rounded population means, not original raw study records. Prior thesis already documented morph asymmetry; this reanalysis quantifies rank discordance and log decomposition. No SD/SE for most studies; do not use population count as independent sampling n, compute inverse-variance meta-analysis or infer universal prevalence. Equal-population within species; equal species within genus/family; family weighting is not phylogenetic covariance. Source ref numbers mix pollen production and capture citations, no independently verified study IDs. Random mixing null uses morph frequency × pollen production per flower and assumes equal flower production per morph; subtracting it is a sensitivity, not measured effective pollen supply or causal filter. Intact flowers include self-pollen; \"compatible\" means complementary morph by pollen size, not proven fertilization. Rounding sensitivity does not account for digitization/sampling error. No V4 or structural promotion.",
+  "cv_scores": {
+    "quantity_only": {
+      "MAE_lnRR": 0.8347575642761613,
+      "RMSE_lnRR": 1.0578459016725066,
+      "correct_sign": 15,
+      "n": 26
+    },
+    "quantity_plus_random_supply": {
+      "MAE_lnRR": 0.9284978771157257,
+      "RMSE_lnRR": 1.2064767569703503,
+      "correct_sign": 15,
+      "n": 26
+    },
+    "quantity_plus_training_mean_allocation": {
+      "MAE_lnRR": 0.6129918373738874,
+      "RMSE_lnRR": 0.7875821355506448,
+      "correct_sign": 21,
+      "n": 26
+    },
+    "quantity_supply_plus_training_mean_residual": {
+      "MAE_lnRR": 0.8828828003413564,
+      "RMSE_lnRR": 1.2002976298162307,
+      "correct_sign": 16,
+      "n": 26
+    }
+  },
+  "leave_family_ranges": {
+    "quantity": [
+      -0.49198887467987,
+      -0.0075981461274994225
+    ],
+    "allocation": [
+      0.62470693498738,
+      0.8274125224212315
+    ],
+    "compatible": [
+      0.19039924579507359,
+      0.6171087888598805
+    ],
+    "supply_null": [
+      0.2648538654639145,
+      0.4436656826800018
+    ],
+    "allocation_minus_supply": [
+      0.2603574259281457,
+      0.5506585261305776
+    ]
+  }
+}
