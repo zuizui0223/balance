@@ -1,0 +1,32 @@
+name: Pollen routing interaction and postcapture stage audit
+on:
+  push:
+    branches: [analysis/postcapture-pollen-budget-1209]
+    paths:
+      - scripts/audit_pollen_routing_interaction.py
+      - tests/test_pollen_routing_interaction.py
+      - .github/workflows/pollen-routing-interaction.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        kind: [macro, field, hand]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6 scipy==1.14.1 openpyxl==3.1.5 pytest
+      - run: python -m pytest -q tests/test_pollen_routing_interaction.py
+      - run: python -m scripts.audit_pollen_routing_interaction --kind ${{ matrix.kind }} --out artifacts/postcapture_${{ matrix.kind }}/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: postcapture-${{ matrix.kind }}
+          path: artifacts/postcapture_${{ matrix.kind }}/RESULT.json
+          if-no-files-found: error

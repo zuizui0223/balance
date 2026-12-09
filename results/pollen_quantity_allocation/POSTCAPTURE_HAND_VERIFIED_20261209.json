@@ -1,0 +1,421 @@
+{
+  "provenance": {
+    "run": 48310244021,
+    "job": 148325175373,
+    "head": "3d91fc32e81dab9774262e1cc9ab2f47f2fd20aa",
+    "artifact_id": 16288112785,
+    "artifact_digest": "sha256:1dd938735b64b313b81f42c6814a91eb2318f7477fb525657a98ecc5da02a541"
+  },
+  "n_source_rows": 256,
+  "n_plants": 16,
+  "n_paired_block_time_cells": 64,
+  "nominal_dose_exceeding_rows_by_treatment": {
+    "Legitimate": 25,
+    "Mixed": 39,
+    "Self": 0
+  },
+  "rows_with_extra_columns": [],
+  "reconciliation": {
+    "adherent": {
+      "matches_within_point_01": 16,
+      "max_abs_difference": 0.005000000000000782
+    },
+    "germinated": {
+      "matches_within_point_01": 11,
+      "max_abs_difference": 0.375
+    },
+    "upper_style_tubes": {
+      "matches_within_point_01": 0,
+      "max_abs_difference": 8.120000000000001
+    }
+  },
+  "source_vs_printed_cell_means": [
+    {
+      "block": "A",
+      "morph": "A/cob",
+      "time": "1h",
+      "treatment": "Legitimate",
+      "raw_means": [
+        9.875,
+        9.125,
+        9.125
+      ],
+      "published_means": [
+        9.88,
+        9.13,
+        2.13
+      ],
+      "differences": [
+        -0.005000000000000782,
+        -0.005000000000000782,
+        6.995
+      ]
+    },
+    {
+      "block": "A",
+      "morph": "A/cob",
+      "time": "3h",
+      "treatment": "Legitimate",
+      "raw_means": [
+        11.75,
+        11.5,
+        11.5
+      ],
+      "published_means": [
+        11.75,
+        11.5,
+        3.38
+      ],
+      "differences": [
+        0,
+        0,
+        8.120000000000001
+      ]
+    },
+    {
+      "block": "A",
+      "morph": "B/papillate",
+      "time": "1h",
+      "treatment": "Legitimate",
+      "raw_means": [
+        8.375,
+        8.375,
+        8.25
+      ],
+      "published_means": [
+        8.38,
+        8.25,
+        2.5
+      ],
+      "differences": [
+        -0.005000000000000782,
+        0.125,
+        5.75
+      ]
+    },
+    {
+      "block": "A",
+      "morph": "B/papillate",
+      "time": "3h",
+      "treatment": "Legitimate",
+      "raw_means": [
+        10,
+        9.5,
+        9.5
+      ],
+      "published_means": [
+        10,
+        9.5,
+        3.63
+      ],
+      "differences": [
+        0,
+        0,
+        5.87
+      ]
+    },
+    {
+      "block": "A",
+      "morph": "A/cob",
+      "time": "1h",
+      "treatment": "Mixed",
+      "raw_means": [
+        5.875,
+        5.875,
+        5.875
+      ],
+      "published_means": [
+        5.88,
+        5.86,
+        2.75
+      ],
+      "differences": [
+        -0.004999999999999893,
+        0.01499999999999968,
+        3.125
+      ]
+    },
+    {
+      "block": "A",
+      "morph": "A/cob",
+      "time": "3h",
+      "treatment": "Mixed",
+      "raw_means": [
+        7.375,
+        7.25,
+        7.25
+      ],
+      "published_means": [
+        7.38,
+        7.25,
+        3.25
+      ],
+      "differences": [
+        -0.004999999999999893,
+        0,
+        4
+      ]
+    },
+    {
+      "block": "A",
+      "morph": "B/papillate",
+      "time": "1h",
+      "treatment": "Mixed",
+      "raw_means": [
+        8.25,
+        8.125,
+        8.125
+      ],
+      "published_means": [
+        8.25,
+        8.13,
+        3.88
+      ],
+      "differences": [
+        0,
+        -0.005000000000000782,
+        4.245
+      ]
+    },
+    {
+      "block": "A",
+      "morph": "B/papillate",
+      "time": "3h",
+      "treatment": "Mixed",
+      "raw_means": [
+        6.125,
+        6,
+        5.875
+      ],
+      "published_means": [
+        6.13,
+        5.88,
+        3
+      ],
+      "differences": [
+        -0.004999999999999893,
+        0.1200000000000001,
+        2.875
+      ]
+    },
+    {
+      "block": "B",
+      "morph": "A/cob",
+      "time": "1h",
+      "treatment": "Legitimate",
+      "raw_means": [
+        9.25,
+        9.125,
+        9.125
+      ],
+      "published_means": [
+        9.25,
+        9.13,
+        3.38
+      ],
+      "differences": [
+        0,
+        -0.005000000000000782,
+        5.745
+      ]
+    },
+    {
+      "block": "B",
+      "morph": "A/cob",
+      "time": "3h",
+      "treatment": "Legitimate",
+      "raw_means": [
+        9.875,
+        9.875,
+        9.5
+      ],
+      "published_means": [
+        9.88,
+        9.5,
+        3.75
+      ],
+      "differences": [
+        -0.005000000000000782,
+        0.375,
+        5.75
+      ]
+    },
+    {
+      "block": "B",
+      "morph": "B/papillate",
+      "time": "1h",
+      "treatment": "Legitimate",
+      "raw_means": [
+        10,
+        10,
+        10
+      ],
+      "published_means": [
+        10,
+        10,
+        4.13
+      ],
+      "differences": [
+        0,
+        0,
+        5.87
+      ]
+    },
+    {
+      "block": "B",
+      "morph": "B/papillate",
+      "time": "3h",
+      "treatment": "Legitimate",
+      "raw_means": [
+        8.875,
+        8.875,
+        8.625
+      ],
+      "published_means": [
+        8.88,
+        8.63,
+        4.25
+      ],
+      "differences": [
+        -0.005000000000000782,
+        0.24499999999999922,
+        4.375
+      ]
+    },
+    {
+      "block": "B",
+      "morph": "A/cob",
+      "time": "1h",
+      "treatment": "Mixed",
+      "raw_means": [
+        8.875,
+        7.875,
+        7.5
+      ],
+      "published_means": [
+        8.88,
+        7.88,
+        2.88
+      ],
+      "differences": [
+        -0.005000000000000782,
+        -0.004999999999999893,
+        4.62
+      ]
+    },
+    {
+      "block": "B",
+      "morph": "A/cob",
+      "time": "3h",
+      "treatment": "Mixed",
+      "raw_means": [
+        7.125,
+        6.875,
+        6.625
+      ],
+      "published_means": [
+        7.13,
+        6.88,
+        2.5
+      ],
+      "differences": [
+        -0.004999999999999893,
+        -0.004999999999999893,
+        4.125
+      ]
+    },
+    {
+      "block": "B",
+      "morph": "B/papillate",
+      "time": "1h",
+      "treatment": "Mixed",
+      "raw_means": [
+        5.25,
+        5.25,
+        5.25
+      ],
+      "published_means": [
+        5.25,
+        5.25,
+        3.63
+      ],
+      "differences": [
+        0,
+        0,
+        1.62
+      ]
+    },
+    {
+      "block": "B",
+      "morph": "B/papillate",
+      "time": "3h",
+      "treatment": "Mixed",
+      "raw_means": [
+        4.875,
+        4.875,
+        4.875
+      ],
+      "published_means": [
+        4.88,
+        4.88,
+        2.5
+      ],
+      "differences": [
+        -0.004999999999999893,
+        -0.004999999999999893,
+        2.375
+      ]
+    }
+  ],
+  "raw_means_mixed": [
+    6.71875,
+    6.515625,
+    6.421875
+  ],
+  "raw_means_legitimate": [
+    9.75,
+    9.546875,
+    9.453125
+  ],
+  "paired_observed_count_contrasts": {
+    "adherent": {
+      "lnRR": -0.37236515968181955,
+      "plant_paired_bootstrap95": [
+        -0.548993081515379,
+        -0.20496085623180135
+      ]
+    },
+    "germinated": {
+      "lnRR": -0.38201073737279395,
+      "plant_paired_bootstrap95": [
+        -0.5609105288338302,
+        -0.20212381440710062
+      ]
+    },
+    "germinated_per_adherent": {
+      "lnRR": -0.009645577690974273,
+      "plant_paired_bootstrap95": [
+        -0.03658693101704912,
+        0.02241904260988588
+      ]
+    }
+  },
+  "published_equal_cell_means": {
+    "Mixed": [
+      6.7225,
+      6.50125,
+      3.04875
+    ],
+    "Legitimate": [
+      9.752500000000001,
+      9.455,
+      3.39375
+    ]
+  },
+  "published_point_lnRR": {
+    "adherent": -0.372063553237792,
+    "germinated": -0.3745492360052757,
+    "upper_style_tubes": -0.10720383415211542
+  },
+  "scope": "Mixed nominal 5 compatible+5 self per stigma versus legitimate nominal 10 compatible per stigma; destructive observations at 1h and 3h from different stigmas, repeated blocks within 16 plants. Same plant/block/time matching, paired vector bootstrap across plants. Count contrasts not per-input survival or isolated self interference (compatible dose changes). Appendix 4.7 source reconciliation at group means only, not individual replay. Upper-style tube raw vs printed discrepancies explicitly retained; no raw tube-stage inference. No direct seed or paternity measure."
+}
