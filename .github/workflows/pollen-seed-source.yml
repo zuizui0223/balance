@@ -1,0 +1,46 @@
+name: Seed consequence source recovery and paired primrose seed audit
+on:
+  push:
+    branches: [analysis/pollen-seed-consequence-1209]
+    paths:
+      - scripts/recover_pollen_seed_sources.py
+      - scripts/audit_keller_seed_interference.py
+      - .github/workflows/pollen-seed-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        dataset: [oenothera, keller2016]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python -m scripts.recover_pollen_seed_sources --source ${{ matrix.dataset }} --out artifacts/${{ matrix.dataset }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pollen-seed-source-${{ matrix.dataset }}
+          path: artifacts/${{ matrix.dataset }}/
+          if-no-files-found: error
+  keller_seed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6 openpyxl==3.1.5
+      - run: python -m scripts.audit_keller_seed_interference --out artifacts/keller_seed/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: keller-seed-observed
+          path: artifacts/keller_seed/RESULT.json
+          if-no-files-found: error
