@@ -1,0 +1,1839 @@
+{
+  "provenance": {
+    "run": 48314342012,
+    "head": "0326737f25faf90f9fa0e5d291209ddc199ca17a",
+    "artifacts": [
+      {
+        "id": 16291597348,
+        "name": "keller-seed-observed",
+        "digest": "sha256:46933823be409ac3524f54e39e56e652435d75c04c3c6a8da1706af4ccbc1d79"
+      },
+      {
+        "id": 16290853960,
+        "name": "pollen-seed-source-keller2016",
+        "digest": "sha256:dd3433466b7242ede06f328847d42bef336079aadd9a9c8d0bf8d4d326c0d0cc"
+      },
+      {
+        "id": 16290133916,
+        "name": "pollen-seed-source-oenothera",
+        "digest": "sha256:f638d8d62c5d67d33c36ad6db3938256909d89d2859fb1a162876bdc5469db03"
+      }
+    ]
+  },
+  "source_sha256": "265d8d5a28cbe819fa2e4401a814d5085d222ac56d836150f8a09941b53b325b",
+  "n_observed_rows": 107,
+  "n_plants": 10,
+  "nominal_manually_pollinated_flowers": 180,
+  "treatment_labels": [
+    "Inter",
+    "Inter-Intra",
+    "Inter-Intra[2hrs]",
+    "Intra",
+    "Intra-Inter[2hrs]",
+    "self"
+  ],
+  "plant_ids": {
+    "L-morph": [
+      "L-morph1",
+      "L-morph2",
+      "L-morph3",
+      "L-morph4",
+      "L-morph5"
+    ],
+    "S-morph": [
+      "S-morph1",
+      "S-morph2",
+      "S-morph3",
+      "S-morph4",
+      "S-morph5"
+    ]
+  },
+  "unparsed_rows": [],
+  "group_summaries": {
+    "L-morph": {
+      "Inter": {
+        "n_plants": 5,
+        "n_flower_rows": 11,
+        "n_zero_rows": 1,
+        "plant_weighted_mean": 31.96666666666667,
+        "flower_weighted_mean": 33.27272727272727,
+        "records": [
+          {
+            "plant": "L-morph1",
+            "n_observed_flowers": 3,
+            "counts": [
+              48,
+              38,
+              53
+            ],
+            "mean": 46.333333333333336
+          },
+          {
+            "plant": "L-morph2",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              10
+            ],
+            "mean": 5
+          },
+          {
+            "plant": "L-morph3",
+            "n_observed_flowers": 2,
+            "counts": [
+              18,
+              4
+            ],
+            "mean": 11
+          },
+          {
+            "plant": "L-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              34,
+              23
+            ],
+            "mean": 28.5
+          },
+          {
+            "plant": "L-morph5",
+            "n_observed_flowers": 2,
+            "counts": [
+              83,
+              55
+            ],
+            "mean": 69
+          }
+        ]
+      },
+      "Inter-Intra": {
+        "n_plants": 5,
+        "n_flower_rows": 9,
+        "n_zero_rows": 1,
+        "plant_weighted_mean": 36.1,
+        "flower_weighted_mean": 34,
+        "records": [
+          {
+            "plant": "L-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              24,
+              0
+            ],
+            "mean": 12
+          },
+          {
+            "plant": "L-morph2",
+            "n_observed_flowers": 2,
+            "counts": [
+              59,
+              8
+            ],
+            "mean": 33.5
+          },
+          {
+            "plant": "L-morph3",
+            "n_observed_flowers": 1,
+            "counts": [
+              55
+            ],
+            "mean": 55
+          },
+          {
+            "plant": "L-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              40,
+              9
+            ],
+            "mean": 24.5
+          },
+          {
+            "plant": "L-morph5",
+            "n_observed_flowers": 2,
+            "counts": [
+              78,
+              33
+            ],
+            "mean": 55.5
+          }
+        ]
+      },
+      "Inter-Intra[2hrs]": {
+        "n_plants": 5,
+        "n_flower_rows": 9,
+        "n_zero_rows": 0,
+        "plant_weighted_mean": 38,
+        "flower_weighted_mean": 39.666666666666664,
+        "records": [
+          {
+            "plant": "L-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              22,
+              37
+            ],
+            "mean": 29.5
+          },
+          {
+            "plant": "L-morph2",
+            "n_observed_flowers": 2,
+            "counts": [
+              9,
+              23
+            ],
+            "mean": 16
+          },
+          {
+            "plant": "L-morph3",
+            "n_observed_flowers": 1,
+            "counts": [
+              23
+            ],
+            "mean": 23
+          },
+          {
+            "plant": "L-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              37,
+              55
+            ],
+            "mean": 46
+          },
+          {
+            "plant": "L-morph5",
+            "n_observed_flowers": 2,
+            "counts": [
+              76,
+              75
+            ],
+            "mean": 75.5
+          }
+        ]
+      },
+      "Intra": {
+        "n_plants": 5,
+        "n_flower_rows": 10,
+        "n_zero_rows": 10,
+        "plant_weighted_mean": 0,
+        "flower_weighted_mean": 0,
+        "records": [
+          {
+            "plant": "L-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              0
+            ],
+            "mean": 0
+          },
+          {
+            "plant": "L-morph2",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              0
+            ],
+            "mean": 0
+          },
+          {
+            "plant": "L-morph3",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              0
+            ],
+            "mean": 0
+          },
+          {
+            "plant": "L-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              0
+            ],
+            "mean": 0
+          },
+          {
+            "plant": "L-morph5",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              0
+            ],
+            "mean": 0
+          }
+        ]
+      },
+      "Intra-Inter[2hrs]": {
+        "n_plants": 5,
+        "n_flower_rows": 8,
+        "n_zero_rows": 4,
+        "plant_weighted_mean": 10.8,
+        "flower_weighted_mean": 7.75,
+        "records": [
+          {
+            "plant": "L-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              5
+            ],
+            "mean": 2.5
+          },
+          {
+            "plant": "L-morph2",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              11
+            ],
+            "mean": 5.5
+          },
+          {
+            "plant": "L-morph3",
+            "n_observed_flowers": 1,
+            "counts": [
+              12
+            ],
+            "mean": 12
+          },
+          {
+            "plant": "L-morph4",
+            "n_observed_flowers": 1,
+            "counts": [
+              34
+            ],
+            "mean": 34
+          },
+          {
+            "plant": "L-morph5",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              0
+            ],
+            "mean": 0
+          }
+        ]
+      },
+      "self": {
+        "n_plants": 5,
+        "n_flower_rows": 10,
+        "n_zero_rows": 5,
+        "plant_weighted_mean": 7,
+        "flower_weighted_mean": 7,
+        "records": [
+          {
+            "plant": "L-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              28,
+              3
+            ],
+            "mean": 15.5
+          },
+          {
+            "plant": "L-morph2",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              23
+            ],
+            "mean": 11.5
+          },
+          {
+            "plant": "L-morph3",
+            "n_observed_flowers": 2,
+            "counts": [
+              5,
+              11
+            ],
+            "mean": 8
+          },
+          {
+            "plant": "L-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              0
+            ],
+            "mean": 0
+          },
+          {
+            "plant": "L-morph5",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              0
+            ],
+            "mean": 0
+          }
+        ]
+      }
+    },
+    "S-morph": {
+      "Inter": {
+        "n_plants": 5,
+        "n_flower_rows": 9,
+        "n_zero_rows": 0,
+        "plant_weighted_mean": 48.8,
+        "flower_weighted_mean": 48.111111111111114,
+        "records": [
+          {
+            "plant": "S-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              39,
+              36
+            ],
+            "mean": 37.5
+          },
+          {
+            "plant": "S-morph2",
+            "n_observed_flowers": 2,
+            "counts": [
+              51,
+              25
+            ],
+            "mean": 38
+          },
+          {
+            "plant": "S-morph3",
+            "n_observed_flowers": 2,
+            "counts": [
+              83,
+              49
+            ],
+            "mean": 66
+          },
+          {
+            "plant": "S-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              50,
+              45
+            ],
+            "mean": 47.5
+          },
+          {
+            "plant": "S-morph5",
+            "n_observed_flowers": 1,
+            "counts": [
+              55
+            ],
+            "mean": 55
+          }
+        ]
+      },
+      "Inter-Intra": {
+        "n_plants": 5,
+        "n_flower_rows": 9,
+        "n_zero_rows": 0,
+        "plant_weighted_mean": 44.96666666666667,
+        "flower_weighted_mean": 49.22222222222222,
+        "records": [
+          {
+            "plant": "S-morph1",
+            "n_observed_flowers": 3,
+            "counts": [
+              47,
+              42,
+              53
+            ],
+            "mean": 47.333333333333336
+          },
+          {
+            "plant": "S-morph2",
+            "n_observed_flowers": 1,
+            "counts": [
+              38
+            ],
+            "mean": 38
+          },
+          {
+            "plant": "S-morph3",
+            "n_observed_flowers": 2,
+            "counts": [
+              90,
+              47
+            ],
+            "mean": 68.5
+          },
+          {
+            "plant": "S-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              43,
+              67
+            ],
+            "mean": 55
+          },
+          {
+            "plant": "S-morph5",
+            "n_observed_flowers": 1,
+            "counts": [
+              16
+            ],
+            "mean": 16
+          }
+        ]
+      },
+      "Inter-Intra[2hrs]": {
+        "n_plants": 5,
+        "n_flower_rows": 8,
+        "n_zero_rows": 0,
+        "plant_weighted_mean": 57.5,
+        "flower_weighted_mean": 54.125,
+        "records": [
+          {
+            "plant": "S-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              50,
+              60
+            ],
+            "mean": 55
+          },
+          {
+            "plant": "S-morph2",
+            "n_observed_flowers": 2,
+            "counts": [
+              52,
+              46
+            ],
+            "mean": 49
+          },
+          {
+            "plant": "S-morph3",
+            "n_observed_flowers": 1,
+            "counts": [
+              92
+            ],
+            "mean": 92
+          },
+          {
+            "plant": "S-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              42,
+              41
+            ],
+            "mean": 41.5
+          },
+          {
+            "plant": "S-morph5",
+            "n_observed_flowers": 1,
+            "counts": [
+              50
+            ],
+            "mean": 50
+          }
+        ]
+      },
+      "Intra": {
+        "n_plants": 5,
+        "n_flower_rows": 9,
+        "n_zero_rows": 4,
+        "plant_weighted_mean": 1.8,
+        "flower_weighted_mean": 1.7777777777777777,
+        "records": [
+          {
+            "plant": "S-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              9
+            ],
+            "mean": 4.5
+          },
+          {
+            "plant": "S-morph2",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              0
+            ],
+            "mean": 0
+          },
+          {
+            "plant": "S-morph3",
+            "n_observed_flowers": 2,
+            "counts": [
+              1,
+              1
+            ],
+            "mean": 1
+          },
+          {
+            "plant": "S-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              3
+            ],
+            "mean": 1.5
+          },
+          {
+            "plant": "S-morph5",
+            "n_observed_flowers": 1,
+            "counts": [
+              2
+            ],
+            "mean": 2
+          }
+        ]
+      },
+      "Intra-Inter[2hrs]": {
+        "n_plants": 5,
+        "n_flower_rows": 7,
+        "n_zero_rows": 0,
+        "plant_weighted_mean": 63.3,
+        "flower_weighted_mean": 59.57142857142857,
+        "records": [
+          {
+            "plant": "S-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              67,
+              59
+            ],
+            "mean": 63
+          },
+          {
+            "plant": "S-morph2",
+            "n_observed_flowers": 1,
+            "counts": [
+              54
+            ],
+            "mean": 54
+          },
+          {
+            "plant": "S-morph3",
+            "n_observed_flowers": 1,
+            "counts": [
+              92
+            ],
+            "mean": 92
+          },
+          {
+            "plant": "S-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              40,
+              35
+            ],
+            "mean": 37.5
+          },
+          {
+            "plant": "S-morph5",
+            "n_observed_flowers": 1,
+            "counts": [
+              70
+            ],
+            "mean": 70
+          }
+        ]
+      },
+      "self": {
+        "n_plants": 5,
+        "n_flower_rows": 8,
+        "n_zero_rows": 3,
+        "plant_weighted_mean": 5,
+        "flower_weighted_mean": 5.375,
+        "records": [
+          {
+            "plant": "S-morph1",
+            "n_observed_flowers": 2,
+            "counts": [
+              29,
+              1
+            ],
+            "mean": 15
+          },
+          {
+            "plant": "S-morph2",
+            "n_observed_flowers": 1,
+            "counts": [
+              7
+            ],
+            "mean": 7
+          },
+          {
+            "plant": "S-morph3",
+            "n_observed_flowers": 2,
+            "counts": [
+              0,
+              5
+            ],
+            "mean": 2.5
+          },
+          {
+            "plant": "S-morph4",
+            "n_observed_flowers": 2,
+            "counts": [
+              1,
+              0
+            ],
+            "mean": 0.5
+          },
+          {
+            "plant": "S-morph5",
+            "n_observed_flowers": 1,
+            "counts": [
+              0
+            ],
+            "mean": 0
+          }
+        ]
+      }
+    }
+  },
+  "all_pairwise_observed_plant_contrasts": {
+    "L-morph|Inter-Intra minus Inter": {
+      "treated": "Inter-Intra",
+      "comparator": "Inter",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 36.1,
+      "mean_comparator": 31.96666666666667,
+      "mean_difference": 4.133333333333333,
+      "bootstrap95_difference": [
+        -19.933333333333337,
+        29.4
+      ],
+      "positive_plant_differences": 2,
+      "negative_plant_differences": 3,
+      "ties": 0,
+      "ratio_of_means": 1.129301355578728,
+      "valid_log_draws": 20000,
+      "bootstrap95_lnRR_conditional_finite": [
+        -0.6071024542014105,
+        1.203146016349942
+      ],
+      "sign_flip_reference_p": 0.875,
+      "leave_one_plant_difference_range": [
+        -5.833333333333334,
+        13.75
+      ]
+    },
+    "L-morph|Inter-Intra[2hrs] minus Inter": {
+      "treated": "Inter-Intra[2hrs]",
+      "comparator": "Inter",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 38,
+      "mean_comparator": 31.96666666666667,
+      "mean_difference": 6.033333333333331,
+      "bootstrap95_difference": [
+        -5.699999999999999,
+        14.199999999999996
+      ],
+      "positive_plant_differences": 4,
+      "negative_plant_differences": 1,
+      "ties": 0,
+      "ratio_of_means": 1.1887382690302397,
+      "valid_log_draws": 20000,
+      "bootstrap95_lnRR_conditional_finite": [
+        -0.16833531481921488,
+        0.7176382005682412
+      ],
+      "sign_flip_reference_p": 0.3125,
+      "leave_one_plant_difference_range": [
+        3.166666666666666,
+        11.75
+      ]
+    },
+    "L-morph|Inter-Intra[2hrs] minus Inter-Intra": {
+      "treated": "Inter-Intra[2hrs]",
+      "comparator": "Inter-Intra",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 38,
+      "mean_comparator": 36.1,
+      "mean_difference": 1.8999999999999986,
+      "bootstrap95_difference": [
+        -18.699999999999996,
+        20.1
+      ],
+      "positive_plant_differences": 3,
+      "negative_plant_differences": 2,
+      "ties": 0,
+      "ratio_of_means": 1.0526315789473684,
+      "valid_log_draws": 20000,
+      "bootstrap95_lnRR_conditional_finite": [
+        -0.5642561674919248,
+        0.5668160405878142
+      ],
+      "sign_flip_reference_p": 0.875,
+      "leave_one_plant_difference_range": [
+        -3,
+        10.375
+      ]
+    },
+    "L-morph|Intra minus Inter": {
+      "treated": "Intra",
+      "comparator": "Inter",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 0,
+      "mean_comparator": 31.96666666666667,
+      "mean_difference": -31.96666666666667,
+      "bootstrap95_difference": [
+        -52.86666666666666,
+        -12.1
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0,
+      "valid_log_draws": 0,
+      "bootstrap95_lnRR_conditional_finite": null,
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -38.708333333333336,
+        -22.708333333333336
+      ]
+    },
+    "L-morph|Intra minus Inter-Intra": {
+      "treated": "Intra",
+      "comparator": "Inter-Intra",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 0,
+      "mean_comparator": 36.1,
+      "mean_difference": -36.1,
+      "bootstrap95_difference": [
+        -50.9,
+        -21.3
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0,
+      "valid_log_draws": 0,
+      "bootstrap95_lnRR_conditional_finite": null,
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -42.125,
+        -31.25
+      ]
+    },
+    "L-morph|Intra minus Inter-Intra[2hrs]": {
+      "treated": "Intra",
+      "comparator": "Inter-Intra[2hrs]",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 0,
+      "mean_comparator": 38,
+      "mean_difference": -38,
+      "bootstrap95_difference": [
+        -57.7025,
+        -21.5
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0,
+      "valid_log_draws": 0,
+      "bootstrap95_lnRR_conditional_finite": null,
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -43.5,
+        -28.625
+      ]
+    },
+    "L-morph|Intra-Inter[2hrs] minus Inter": {
+      "treated": "Intra-Inter[2hrs]",
+      "comparator": "Inter",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 10.8,
+      "mean_comparator": 31.96666666666667,
+      "mean_difference": -21.166666666666668,
+      "bootstrap95_difference": [
+        -49.966666666666676,
+        2.6999999999999993
+      ],
+      "positive_plant_differences": 3,
+      "negative_plant_differences": 2,
+      "ties": 0,
+      "ratio_of_means": 0.337851929092805,
+      "valid_log_draws": 19993,
+      "bootstrap95_lnRR_conditional_finite": [
+        -3.1110431200649855,
+        0.15415067982725836
+      ],
+      "sign_flip_reference_p": 0.5,
+      "leave_one_plant_difference_range": [
+        -27.833333333333336,
+        -9.208333333333334
+      ]
+    },
+    "L-morph|Intra-Inter[2hrs] minus Inter-Intra": {
+      "treated": "Intra-Inter[2hrs]",
+      "comparator": "Inter-Intra",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 10.8,
+      "mean_comparator": 36.1,
+      "mean_difference": -25.3,
+      "bootstrap95_difference": [
+        -45,
+        -4.800000000000001
+      ],
+      "positive_plant_differences": 1,
+      "negative_plant_differences": 4,
+      "ties": 0,
+      "ratio_of_means": 0.2991689750692521,
+      "valid_log_draws": 19995,
+      "bootstrap95_lnRR_conditional_finite": [
+        -2.7790334276824233,
+        -0.18731621576804522
+      ],
+      "sign_flip_reference_p": 0.1875,
+      "leave_one_plant_difference_range": [
+        -34,
+        -17.75
+      ]
+    },
+    "L-morph|Intra-Inter[2hrs] minus Inter-Intra[2hrs]": {
+      "treated": "Intra-Inter[2hrs]",
+      "comparator": "Inter-Intra[2hrs]",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 10.8,
+      "mean_comparator": 38,
+      "mean_difference": -27.2,
+      "bootstrap95_difference": [
+        -52.8,
+        -11
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0.28421052631578947,
+      "valid_log_draws": 19992,
+      "bootstrap95_lnRR_conditional_finite": [
+        -3.069159742108808,
+        -0.4571002244098277
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -31.375,
+        -15.125
+      ]
+    },
+    "L-morph|Intra-Inter[2hrs] minus Intra": {
+      "treated": "Intra-Inter[2hrs]",
+      "comparator": "Intra",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 10.8,
+      "mean_comparator": 0,
+      "mean_difference": 10.8,
+      "bootstrap95_difference": [
+        2.1,
+        22.8
+      ],
+      "positive_plant_differences": 4,
+      "negative_plant_differences": 0,
+      "ties": 1,
+      "ratio_of_means": null,
+      "valid_log_draws": 0,
+      "bootstrap95_lnRR_conditional_finite": null,
+      "sign_flip_reference_p": 0.125,
+      "leave_one_plant_difference_range": [
+        5,
+        13.5
+      ]
+    },
+    "L-morph|self minus Inter": {
+      "treated": "self",
+      "comparator": "Inter",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 7,
+      "mean_comparator": 31.96666666666667,
+      "mean_difference": -24.96666666666667,
+      "bootstrap95_difference": [
+        -48.16666666666666,
+        -2.866666666666669
+      ],
+      "positive_plant_differences": 1,
+      "negative_plant_differences": 4,
+      "ties": 0,
+      "ratio_of_means": 0.218978102189781,
+      "valid_log_draws": 19811,
+      "bootstrap95_lnRR_conditional_finite": [
+        -3.0403730541766114,
+        -0.24869662573882725
+      ],
+      "sign_flip_reference_p": 0.1875,
+      "leave_one_plant_difference_range": [
+        -32.833333333333336,
+        -13.958333333333334
+      ]
+    },
+    "L-morph|self minus Inter-Intra": {
+      "treated": "self",
+      "comparator": "Inter-Intra",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 7,
+      "mean_comparator": 36.1,
+      "mean_difference": -29.1,
+      "bootstrap95_difference": [
+        -47.1,
+        -11.7
+      ],
+      "positive_plant_differences": 1,
+      "negative_plant_differences": 4,
+      "ties": 0,
+      "ratio_of_means": 0.19390581717451522,
+      "valid_log_draws": 19778,
+      "bootstrap95_lnRR_conditional_finite": [
+        -2.9715286718131044,
+        -0.6346509738783367
+      ],
+      "sign_flip_reference_p": 0.125,
+      "leave_one_plant_difference_range": [
+        -37.25,
+        -22.5
+      ]
+    },
+    "L-morph|self minus Inter-Intra[2hrs]": {
+      "treated": "self",
+      "comparator": "Inter-Intra[2hrs]",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 7,
+      "mean_comparator": 38,
+      "mean_difference": -31,
+      "bootstrap95_difference": [
+        -57.3,
+        -10.4
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0.18421052631578946,
+      "valid_log_draws": 19799,
+      "bootstrap95_lnRR_conditional_finite": [
+        -3.3197043474109726,
+        -0.6090640633494039
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -37.625,
+        -19.875
+      ]
+    },
+    "L-morph|self minus Intra": {
+      "treated": "self",
+      "comparator": "Intra",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 7,
+      "mean_comparator": 0,
+      "mean_difference": 7,
+      "bootstrap95_difference": [
+        1.6,
+        12.4
+      ],
+      "positive_plant_differences": 3,
+      "negative_plant_differences": 0,
+      "ties": 2,
+      "ratio_of_means": null,
+      "valid_log_draws": 0,
+      "bootstrap95_lnRR_conditional_finite": null,
+      "sign_flip_reference_p": 0.25,
+      "leave_one_plant_difference_range": [
+        4.875,
+        8.75
+      ]
+    },
+    "L-morph|self minus Intra-Inter[2hrs]": {
+      "treated": "self",
+      "comparator": "Intra-Inter[2hrs]",
+      "morph": "L-morph",
+      "plant_ids": [
+        "L-morph1",
+        "L-morph2",
+        "L-morph3",
+        "L-morph4",
+        "L-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 7,
+      "mean_comparator": 10.8,
+      "mean_difference": -3.8000000000000007,
+      "bootstrap95_difference": [
+        -20,
+        7.800000000000001
+      ],
+      "positive_plant_differences": 2,
+      "negative_plant_differences": 2,
+      "ties": 1,
+      "ratio_of_means": 0.6481481481481481,
+      "valid_log_draws": 19802,
+      "bootstrap95_lnRR_conditional_finite": [
+        -2.235143812198513,
+        1.3981288187668934
+      ],
+      "sign_flip_reference_p": 0.875,
+      "leave_one_plant_difference_range": [
+        -8,
+        3.75
+      ]
+    },
+    "S-morph|Inter-Intra minus Inter": {
+      "treated": "Inter-Intra",
+      "comparator": "Inter",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 44.96666666666667,
+      "mean_comparator": 48.8,
+      "mean_difference": -3.8333333333333286,
+      "bootstrap95_difference": [
+        -21.900000000000002,
+        7.433333333333337
+      ],
+      "positive_plant_differences": 3,
+      "negative_plant_differences": 1,
+      "ties": 1,
+      "ratio_of_means": 0.921448087431694,
+      "valid_log_draws": 20000,
+      "bootstrap95_lnRR_conditional_finite": [
+        -0.5545172832640389,
+        0.16107984140970763
+      ],
+      "sign_flip_reference_p": 1,
+      "leave_one_plant_difference_range": [
+        -7.25,
+        4.958333333333334
+      ]
+    },
+    "S-morph|Inter-Intra[2hrs] minus Inter": {
+      "treated": "Inter-Intra[2hrs]",
+      "comparator": "Inter",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 57.5,
+      "mean_comparator": 48.8,
+      "mean_difference": 8.700000000000003,
+      "bootstrap95_difference": [
+        -2.200000000000003,
+        19.599999999999994
+      ],
+      "positive_plant_differences": 3,
+      "negative_plant_differences": 2,
+      "ties": 0,
+      "ratio_of_means": 1.1782786885245902,
+      "valid_log_draws": 20000,
+      "bootstrap95_lnRR_conditional_finite": [
+        -0.04632407167423852,
+        0.3364722366212129
+      ],
+      "sign_flip_reference_p": 0.3125,
+      "leave_one_plant_difference_range": [
+        4.375,
+        12.375
+      ]
+    },
+    "S-morph|Inter-Intra[2hrs] minus Inter-Intra": {
+      "treated": "Inter-Intra[2hrs]",
+      "comparator": "Inter-Intra",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 57.5,
+      "mean_comparator": 44.96666666666667,
+      "mean_difference": 12.533333333333331,
+      "bootstrap95_difference": [
+        -1.8666666666666671,
+        25.199999999999996
+      ],
+      "positive_plant_differences": 4,
+      "negative_plant_differences": 1,
+      "ties": 0,
+      "ratio_of_means": 1.278724981467754,
+      "valid_log_draws": 20000,
+      "bootstrap95_lnRR_conditional_finite": [
+        -0.03379923418441703,
+        0.5948824878835881
+      ],
+      "sign_flip_reference_p": 0.25,
+      "leave_one_plant_difference_range": [
+        7.166666666666666,
+        19.041666666666664
+      ]
+    },
+    "S-morph|Intra minus Inter": {
+      "treated": "Intra",
+      "comparator": "Inter",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 1.8,
+      "mean_comparator": 48.8,
+      "mean_difference": -47,
+      "bootstrap95_difference": [
+        -57.2,
+        -37.6
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0.03688524590163935,
+      "valid_log_draws": 19992,
+      "bootstrap95_lnRR_conditional_finite": [
+        -4.324132656254979,
+        -2.580216829592325
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -50.5,
+        -42.5
+      ]
+    },
+    "S-morph|Intra minus Inter-Intra": {
+      "treated": "Intra",
+      "comparator": "Inter-Intra",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 1.8,
+      "mean_comparator": 44.96666666666667,
+      "mean_difference": -43.16666666666667,
+      "bootstrap95_difference": [
+        -57.63333333333334,
+        -26.7
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0.04002965159377316,
+      "valid_log_draws": 19996,
+      "bootstrap95_lnRR_conditional_finite": [
+        -4.3382240120154885,
+        -2.5280248565686056
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -50.458333333333336,
+        -37.083333333333336
+      ]
+    },
+    "S-morph|Intra minus Inter-Intra[2hrs]": {
+      "treated": "Intra",
+      "comparator": "Inter-Intra[2hrs]",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 1.8,
+      "mean_comparator": 57.5,
+      "mean_difference": -55.7,
+      "bootstrap95_difference": [
+        -74.2,
+        -43.900000000000006
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0.03130434782608696,
+      "valid_log_draws": 19992,
+      "bootstrap95_lnRR_conditional_finite": [
+        -4.5264361454455875,
+        -2.835109079221115
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -59.625,
+        -46.875
+      ]
+    },
+    "S-morph|Intra-Inter[2hrs] minus Inter": {
+      "treated": "Intra-Inter[2hrs]",
+      "comparator": "Inter",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 63.3,
+      "mean_comparator": 48.8,
+      "mean_difference": 14.5,
+      "bootstrap95_difference": [
+        2.1000000000000014,
+        23.799999999999997
+      ],
+      "positive_plant_differences": 4,
+      "negative_plant_differences": 1,
+      "ties": 0,
+      "ratio_of_means": 1.2971311475409837,
+      "valid_log_draws": 20000,
+      "bootstrap95_lnRR_conditional_finite": [
+        0.04089789296816831,
+        0.42075715660386387
+      ],
+      "sign_flip_reference_p": 0.125,
+      "leave_one_plant_difference_range": [
+        11.625,
+        20.625
+      ]
+    },
+    "S-morph|Intra-Inter[2hrs] minus Inter-Intra": {
+      "treated": "Intra-Inter[2hrs]",
+      "comparator": "Inter-Intra",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 63.3,
+      "mean_comparator": 44.96666666666667,
+      "mean_difference": 18.33333333333333,
+      "bootstrap95_difference": [
+        -2.6666666666666643,
+        38.8
+      ],
+      "positive_plant_differences": 4,
+      "negative_plant_differences": 1,
+      "ties": 0,
+      "ratio_of_means": 1.407709414381023,
+      "valid_log_draws": 20000,
+      "bootstrap95_lnRR_conditional_finite": [
+        -0.04906644542550618,
+        0.8347366345142304
+      ],
+      "sign_flip_reference_p": 0.25,
+      "leave_one_plant_difference_range": [
+        9.416666666666666,
+        27.291666666666664
+      ]
+    },
+    "S-morph|Intra-Inter[2hrs] minus Inter-Intra[2hrs]": {
+      "treated": "Intra-Inter[2hrs]",
+      "comparator": "Inter-Intra[2hrs]",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 63.3,
+      "mean_comparator": 57.5,
+      "mean_difference": 5.799999999999997,
+      "bootstrap95_difference": [
+        -0.7999999999999972,
+        13.600000000000001
+      ],
+      "positive_plant_differences": 3,
+      "negative_plant_differences": 1,
+      "ties": 1,
+      "ratio_of_means": 1.1008695652173912,
+      "valid_log_draws": 20000,
+      "bootstrap95_lnRR_conditional_finite": [
+        -0.009816029737656691,
+        0.23082190789078866
+      ],
+      "sign_flip_reference_p": 0.25,
+      "leave_one_plant_difference_range": [
+        2.25,
+        8.25
+      ]
+    },
+    "S-morph|Intra-Inter[2hrs] minus Intra": {
+      "treated": "Intra-Inter[2hrs]",
+      "comparator": "Intra",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 63.3,
+      "mean_comparator": 1.8,
+      "mean_difference": 61.5,
+      "bootstrap95_difference": [
+        46,
+        78
+      ],
+      "positive_plant_differences": 5,
+      "negative_plant_differences": 0,
+      "ties": 0,
+      "ratio_of_means": 35.166666666666664,
+      "valid_log_draws": 19994,
+      "bootstrap95_lnRR_conditional_finite": [
+        2.928523523860541,
+        4.658710952916121
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        54.125,
+        67.875
+      ]
+    },
+    "S-morph|self minus Inter": {
+      "treated": "self",
+      "comparator": "Inter",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 5,
+      "mean_comparator": 48.8,
+      "mean_difference": -43.8,
+      "bootstrap95_difference": [
+        -56.8,
+        -30.700000000000003
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0.10245901639344263,
+      "valid_log_draws": 19994,
+      "bootstrap95_lnRR_conditional_finite": [
+        -4.349355852384333,
+        -1.374202315354862
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -49.125,
+        -38.875
+      ]
+    },
+    "S-morph|self minus Inter-Intra": {
+      "treated": "self",
+      "comparator": "Inter-Intra",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 5,
+      "mean_comparator": 44.96666666666667,
+      "mean_difference": -39.96666666666667,
+      "bootstrap95_difference": [
+        -56.7,
+        -25.26666666666667
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0.1111934766493699,
+      "valid_log_draws": 19994,
+      "bootstrap95_lnRR_conditional_finite": [
+        -4.096722684627068,
+        -1.445134861142824
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -45.958333333333336,
+        -33.458333333333336
+      ]
+    },
+    "S-morph|self minus Inter-Intra[2hrs]": {
+      "treated": "self",
+      "comparator": "Inter-Intra[2hrs]",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 5,
+      "mean_comparator": 57.5,
+      "mean_difference": -52.5,
+      "bootstrap95_difference": [
+        -71.7,
+        -40.8
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0.08695652173913043,
+      "valid_log_draws": 19995,
+      "bootstrap95_lnRR_conditional_finite": [
+        -4.364008129171204,
+        -1.6247053845648887
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -55.625,
+        -43.25
+      ]
+    },
+    "S-morph|self minus Intra": {
+      "treated": "self",
+      "comparator": "Intra",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 5,
+      "mean_comparator": 1.8,
+      "mean_difference": 3.2,
+      "bootstrap95_difference": [
+        -0.9000000000000001,
+        7.300000000000001
+      ],
+      "positive_plant_differences": 3,
+      "negative_plant_differences": 2,
+      "ties": 0,
+      "ratio_of_means": 2.7777777777777777,
+      "valid_log_draws": 19991,
+      "bootstrap95_lnRR_conditional_finite": [
+        -0.826678573184468,
+        1.9924301646902063
+      ],
+      "sign_flip_reference_p": 0.375,
+      "leave_one_plant_difference_range": [
+        1.375,
+        4.5
+      ]
+    },
+    "S-morph|self minus Intra-Inter[2hrs]": {
+      "treated": "self",
+      "comparator": "Intra-Inter[2hrs]",
+      "morph": "S-morph",
+      "plant_ids": [
+        "S-morph1",
+        "S-morph2",
+        "S-morph3",
+        "S-morph4",
+        "S-morph5"
+      ],
+      "n": 5,
+      "mean_treated": 5,
+      "mean_comparator": 63.3,
+      "mean_difference": -58.3,
+      "bootstrap95_difference": [
+        -77.1,
+        -43.2
+      ],
+      "positive_plant_differences": 0,
+      "negative_plant_differences": 5,
+      "ties": 0,
+      "ratio_of_means": 0.07898894154818326,
+      "valid_log_draws": 19997,
+      "bootstrap95_lnRR_conditional_finite": [
+        -4.474084779091829,
+        -1.7949594719587258
+      ],
+      "sign_flip_reference_p": 0.0625,
+      "leave_one_plant_difference_range": [
+        -63.625,
+        -50.5
+      ]
+    }
+  },
+  "hypothetical_balanced_allocation_bounds": {
+    "L-morph": {
+      "Inter": {
+        "n_observed": 11,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 366,
+        "missing_zero_mean": 24.4,
+        "missing_0_to_observed_max_mean_bounds": [
+          24.4,
+          48.93333333333333
+        ],
+        "observed_global_max": 92
+      },
+      "Inter-Intra": {
+        "n_observed": 9,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 306,
+        "missing_zero_mean": 20.4,
+        "missing_0_to_observed_max_mean_bounds": [
+          20.4,
+          57.2
+        ],
+        "observed_global_max": 92
+      },
+      "Inter-Intra[2hrs]": {
+        "n_observed": 9,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 357,
+        "missing_zero_mean": 23.8,
+        "missing_0_to_observed_max_mean_bounds": [
+          23.8,
+          60.6
+        ],
+        "observed_global_max": 92
+      },
+      "Intra": {
+        "n_observed": 10,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 0,
+        "missing_zero_mean": 0,
+        "missing_0_to_observed_max_mean_bounds": [
+          0,
+          30.666666666666668
+        ],
+        "observed_global_max": 92
+      },
+      "Intra-Inter[2hrs]": {
+        "n_observed": 8,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 62,
+        "missing_zero_mean": 4.133333333333334,
+        "missing_0_to_observed_max_mean_bounds": [
+          4.133333333333334,
+          47.06666666666667
+        ],
+        "observed_global_max": 92
+      },
+      "self": {
+        "n_observed": 10,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 70,
+        "missing_zero_mean": 4.666666666666667,
+        "missing_0_to_observed_max_mean_bounds": [
+          4.666666666666667,
+          35.333333333333336
+        ],
+        "observed_global_max": 92
+      }
+    },
+    "S-morph": {
+      "Inter": {
+        "n_observed": 9,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 433,
+        "missing_zero_mean": 28.866666666666667,
+        "missing_0_to_observed_max_mean_bounds": [
+          28.866666666666667,
+          65.66666666666667
+        ],
+        "observed_global_max": 92
+      },
+      "Inter-Intra": {
+        "n_observed": 9,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 443,
+        "missing_zero_mean": 29.533333333333335,
+        "missing_0_to_observed_max_mean_bounds": [
+          29.533333333333335,
+          66.33333333333333
+        ],
+        "observed_global_max": 92
+      },
+      "Inter-Intra[2hrs]": {
+        "n_observed": 8,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 433,
+        "missing_zero_mean": 28.866666666666667,
+        "missing_0_to_observed_max_mean_bounds": [
+          28.866666666666667,
+          71.8
+        ],
+        "observed_global_max": 92
+      },
+      "Intra": {
+        "n_observed": 9,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 16,
+        "missing_zero_mean": 1.0666666666666667,
+        "missing_0_to_observed_max_mean_bounds": [
+          1.0666666666666667,
+          37.86666666666667
+        ],
+        "observed_global_max": 92
+      },
+      "Intra-Inter[2hrs]": {
+        "n_observed": 7,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 417,
+        "missing_zero_mean": 27.8,
+        "missing_0_to_observed_max_mean_bounds": [
+          27.8,
+          76.86666666666666
+        ],
+        "observed_global_max": 92
+      },
+      "self": {
+        "n_observed": 8,
+        "hypothetical_n_allocated": 15,
+        "observed_sum": 43,
+        "missing_zero_mean": 2.8666666666666667,
+        "missing_0_to_observed_max_mean_bounds": [
+          2.8666666666666667,
+          45.8
+        ],
+        "observed_global_max": 92
+      }
+    }
+  },
+  "scope": "Experiment E P. vulgaris. Observed developing seed counts, source plant identity and treatment; repeated flower rows averaged per plant, complete pair only for each comparison. Original Methods 180 hand pollinations/10 plants and one to three flowers per treatment, raw sheet may represent a subset (no observed missing-flower fates). Do not equate absent records with zero seeds. Hypothetical balanced 3-per-arm sensitivity is not actual flower allocation reconstruction. Bootstraps descriptive n<=5 per morph, paired sign-flip reference assumes symmetric paired differences and is not exact randomized inference. No paternity, pollen dose or same-flower transfer linkage to Exp A; separate experiment, same plant system. No newly discovered sexual interference mechanism."
+}

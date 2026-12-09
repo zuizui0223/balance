@@ -1,0 +1,42 @@
+name: Pollen composition held-date seed prediction and order interaction
+on:
+  push:
+    branches: [analysis/pollen-seed-consequence-1209]
+    paths:
+      - scripts/fit_oenothera_pollen_prediction.py
+      - scripts/audit_keller_order_interaction.py
+      - .github/workflows/pollen-seed-prediction.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  prediction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6 scipy==1.14.1 openpyxl==3.1.5
+      - run: python -m scripts.fit_oenothera_pollen_prediction --out artifacts/oenothera_prediction/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: oenothera-prediction
+          path: artifacts/oenothera_prediction/RESULT.json
+          if-no-files-found: error
+  interaction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6
+      - run: python -m scripts.audit_keller_order_interaction --out artifacts/keller_order/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: keller-order-interaction
+          path: artifacts/keller_order/RESULT.json
+          if-no-files-found: error
