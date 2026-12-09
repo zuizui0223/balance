@@ -1,0 +1,28 @@
+name: Keller 2016 stage-resolved reproductive isolation
+on:
+  push:
+    branches: [analysis/keller2016-stage-isolation-1210]
+    paths:
+      - scripts/analyze_keller2016_stage_isolation.py
+      - tests/test_keller2016_stage_isolation.py
+      - .github/workflows/keller2016-stage-isolation.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6 openpyxl==3.1.5 pytest
+      - run: python -m pytest -q tests/test_keller2016_stage_isolation.py
+      - run: python -m scripts.analyze_keller2016_stage_isolation --out artifacts/keller2016_stage/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: keller2016-stage-isolation
+          path: artifacts/keller2016_stage/RESULT.json
+          if-no-files-found: error
