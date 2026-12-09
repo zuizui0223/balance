@@ -1,0 +1,63 @@
+{
+  "provenance": {
+    "run": 48310244021,
+    "job": 148325174726,
+    "head": "3d91fc32e81dab9774262e1cc9ab2f47f2fd20aa",
+    "artifact_id": 16286908642,
+    "artifact_digest": "sha256:ac90164cd45cac3883dba7ad54169db53ab76bba96e8653338a2d8eef5fa7138"
+  },
+  "population": {
+    "n": 55,
+    "D_positive": 12,
+    "D_negative": 43,
+    "asymmetry_positive": 49,
+    "asymmetry_positive_D_negative": 38,
+    "mean_D": -2.4631551585035396,
+    "mean_asymmetry": 1.288513633976078
+  },
+  "species": {
+    "n": 26,
+    "D_positive": 9,
+    "D_negative": 17,
+    "asymmetry_positive": 23,
+    "asymmetry_positive_D_negative": 15,
+    "mean_D": -1.0158913752603829,
+    "mean_asymmetry": 1.2878127336925589
+  },
+  "genus": {
+    "n": 15,
+    "D_positive": 6,
+    "D_negative": 9,
+    "asymmetry_positive": 14,
+    "asymmetry_positive_D_negative": 8,
+    "mean_D": -0.7915877569706985,
+    "mean_asymmetry": 1.1526520145847987
+  },
+  "family": {
+    "n": 11,
+    "D_positive": 4,
+    "D_negative": 7,
+    "asymmetry_positive": 10,
+    "asymmetry_positive_D_negative": 6,
+    "mean_D": -0.6302935409967328,
+    "mean_asymmetry": 1.1081507509751751
+  },
+  "supply_adjusted_asymmetry_positive_population": 37,
+  "supply_adjusted_asymmetry_positive_species": 17,
+  "negative_D_equal_self_removal_median": 0.7002701265230776,
+  "removal_scenarios": {
+    "0": 12,
+    "0.25": 21,
+    "0.5": 30,
+    "0.75": 36,
+    "0.9": 42
+  },
+  "rounding_robust_D_positive": 12,
+  "rounding_robust_D_negative": 43,
+  "derived_incompatible_sign_disagreement": 0,
+  "scope": "Transcribed published rounded means; prior thesis established asymmetric pollen capture. D is log cross-product of complementary vs same-morph captures, not measured cross-paternity. Under multiplicative common donor availability and recipient exposure, both margins cancel; additional local self-pollen, unequal donor routes, pollen retention, timing and measurement can violate that model. Equal removal of the same fraction of incompatible grains from each morph is a hypothetical contamination sensitivity, not a self-pollen estimate. Family averaging and leave-out are descriptive, not independent study or phylogenetic inference. No sampling variances for most entries.",
+  "leave_family_D_range": [
+    -1.1665680279095783,
+    -0.5531649792799385
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "provenance": {
+    "run": 48310244021,
+    "job": 148325175403,
+    "head": "3d91fc32e81dab9774262e1cc9ab2f47f2fd20aa",
+    "artifact_id": 16288227519,
+    "artifact_digest": "sha256:5016f1461a5b3fc1c7d7394190668a0a294190c0815d796ef719b148cc6657b4"
+  },
+  "controlled_Keller": {
+    "P. elatior": {
+      "D": 2.4117585002437596,
+      "asymmetry_B_minus_A": 1.8134761691624097,
+      "A_log_odds": 0.2991411655406749,
+      "B_log_odds": 2.1126173347030845,
+      "n_A": 10,
+      "n_B": 8,
+      "mean_A": [
+        1348.7,
+        1000
+      ],
+      "mean_B": [
+        1965.125,
+        237.625
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        1.5814227033206887,
+        3.243301233529179
+      ],
+      "bootstrap95_asymmetry": [
+        0.9000343244179134,
+        2.5579980468136196
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    },
+    "P. vulgaris": {
+      "D": 2.5168719356287648,
+      "asymmetry_B_minus_A": 3.865063807600621,
+      "A_log_odds": -0.674095935985928,
+      "B_log_odds": 3.190967871614693,
+      "n_A": 12,
+      "n_B": 11,
+      "mean_A": [
+        788.25,
+        1546.75
+      ],
+      "mean_B": [
+        1998,
+        82.18181818181819
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        1.8239196715153516,
+        3.333912840555092
+      ],
+      "bootstrap95_asymmetry": [
+        3.079592959456889,
+        4.586304610495566
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    }
+  },
+  "natural_Costa": {
+    "Armeria maritima/Cabedelo": {
+      "D": 1.6688821790499282,
+      "asymmetry_B_minus_A": 2.315978150330484,
+      "A_log_odds": -0.32354798564027776,
+      "B_log_odds": 1.992430164690206,
+      "n_A": 26,
+      "n_B": 21,
+      "mean_A": [
+        3.423076923076923,
+        4.730769230769231
+      ],
+      "mean_B": [
+        7.333333333333333,
+        1
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        0.616505759161149,
+        2.762456363964585
+      ],
+      "bootstrap95_asymmetry": [
+        1.319899724017512,
+        3.4241435695160294
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    },
+    "Armeria maritima/Darque": {
+      "D": 1.8876784241087972,
+      "asymmetry_B_minus_A": 1.1134464852288617,
+      "A_log_odds": 0.3871159694399678,
+      "B_log_odds": 1.5005624546688294,
+      "n_A": 55,
+      "n_B": 45,
+      "mean_A": [
+        8.836363636363636,
+        6
+      ],
+      "mean_B": [
+        9.466666666666667,
+        2.111111111111111
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        1.2877588999518226,
+        2.506398519218842
+      ],
+      "bootstrap95_asymmetry": [
+        0.5034559425872802,
+        1.7179658241361928
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    },
+    "Armeria maritima/Foz do Rio Neiva": {
+      "D": -0.832909122935104,
+      "asymmetry_B_minus_A": -0.46826600934719487,
+      "A_log_odds": -0.1823215567939546,
+      "B_log_odds": -0.6505875661411494,
+      "n_A": 12,
+      "n_B": 12,
+      "mean_A": [
+        3.75,
+        4.5
+      ],
+      "mean_B": [
+        1,
+        1.9166666666666667
+      ],
+      "valid_bootstrap_draws": 19809,
+      "bootstrap95_D": [
+        -3.8859712516660636,
+        0.758286482730907
+      ],
+      "bootstrap95_asymmetry": [
+        -2.2344575542036873,
+        2.4114200368888157
+      ],
+      "equal_incompatible_removal_to_D_zero": 0.340619526604213
+    },
+    "Armeria maritima/Fão": {
+      "D": 2.6839526495231496,
+      "asymmetry_B_minus_A": -0.0404409695585104,
+      "A_log_odds": 1.36219680954083,
+      "B_log_odds": 1.3217558399823195,
+      "n_A": 18,
+      "n_B": 20,
+      "mean_A": [
+        4.555555555555555,
+        1.1666666666666667
+      ],
+      "mean_B": [
+        1.5,
+        0.4
+      ],
+      "valid_bootstrap_draws": 19973,
+      "bootstrap95_D": [
+        0.9062403960206536,
+        4.722337205000924
+      ],
+      "bootstrap95_asymmetry": [
+        -2.0560265840115197,
+        1.7719437809347953
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    },
+    "Armeria pubigera/Areosa": {
+      "D": 1.2210604131025145,
+      "asymmetry_B_minus_A": -0.06334434478687923,
+      "A_log_odds": 0.6422023789446969,
+      "B_log_odds": 0.5788580341578177,
+      "n_A": 50,
+      "n_B": 50,
+      "mean_A": [
+        5.74,
+        3.02
+      ],
+      "mean_B": [
+        4.46,
+        2.5
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        -0.33929563478936153,
+        2.3035512080789924
+      ],
+      "bootstrap95_asymmetry": [
+        -1.307563457966338,
+        1.3217943876128464
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    },
+    "Armeria pubigera/Paçô": {
+      "D": -2.56422065379306,
+      "asymmetry_B_minus_A": 0.8342257788198509,
+      "A_log_odds": -1.6992232163064553,
+      "B_log_odds": -0.8649974374866044,
+      "n_A": 48,
+      "n_B": 52,
+      "mean_A": [
+        1.375,
+        7.520833333333333
+      ],
+      "mean_B": [
+        1.0769230769230769,
+        2.5576923076923075
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        -3.871318240578936,
+        -1.6469766369621102
+      ],
+      "bootstrap95_asymmetry": [
+        -0.39147886613342453,
+        1.8674305158102407
+      ],
+      "equal_incompatible_removal_to_D_zero": 0.7225488304587497
+    },
+    "Armeria pubigera/Vila Praia de Âncora": {
+      "D": 1.4049978283776383,
+      "asymmetry_B_minus_A": 0.23560688371274574,
+      "A_log_odds": 0.5846954723324462,
+      "B_log_odds": 0.820302356045192,
+      "n_A": 53,
+      "n_B": 45,
+      "mean_A": [
+        18.28301886792453,
+        10.18867924528302
+      ],
+      "mean_B": [
+        8.933333333333334,
+        3.933333333333333
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        0.5894769318980151,
+        2.085337000398759
+      ],
+      "bootstrap95_asymmetry": [
+        -0.5496660304432629,
+        0.9480528979302865
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    },
+    "Limonium vulgare/Boco": {
+      "D": 1.8468632285543394,
+      "asymmetry_B_minus_A": 2.610091013126308,
+      "A_log_odds": -0.3816138922859844,
+      "B_log_odds": 2.228477120840324,
+      "n_A": 18,
+      "n_B": 16,
+      "mean_A": [
+        5.5,
+        8.055555555555555
+      ],
+      "mean_B": [
+        8.125,
+        0.875
+      ],
+      "valid_bootstrap_draws": 19988,
+      "bootstrap95_D": [
+        0.7657777644480915,
+        3.4633094911352473
+      ],
+      "bootstrap95_asymmetry": [
+        1.5707993587239266,
+        4.251217920342221
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    },
+    "Limonium vulgare/Gafanha da Encarnação": {
+      "D": -1.7359486705459322,
+      "asymmetry_B_minus_A": 0.6961977519741147,
+      "A_log_odds": -1.2160732112600234,
+      "B_log_odds": -0.5198754592859087,
+      "n_A": 43,
+      "n_B": 54,
+      "mean_A": [
+        2.6744186046511627,
+        9.023255813953488
+      ],
+      "mean_B": [
+        0.4074074074074074,
+        0.6851851851851852
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        -3.497555290201751,
+        -0.6352471589685902
+      ],
+      "bootstrap95_asymmetry": [
+        -0.539015606580006,
+        2.346375364897128
+      ],
+      "equal_incompatible_removal_to_D_zero": 0.5801989352504062
+    },
+    "Limonium vulgare/Gafanha do Carmo": {
+      "D": 1.5275857455469475,
+      "asymmetry_B_minus_A": 1.842564907732493,
+      "A_log_odds": -0.15748958109277278,
+      "B_log_odds": 1.6850753266397203,
+      "n_A": 22,
+      "n_B": 29,
+      "mean_A": [
+        13.590909090909092,
+        15.909090909090908
+      ],
+      "mean_B": [
+        5.206896551724138,
+        0.9655172413793104
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        0.48526416935648903,
+        2.4262708564848867
+      ],
+      "bootstrap95_asymmetry": [
+        0.8844346667407671,
+        2.831800238332991
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    },
+    "Limonium vulgare/Torreira": {
+      "D": 0.7009628786120303,
+      "asymmetry_B_minus_A": 1.0340382567974158,
+      "A_log_odds": -0.16653768909269268,
+      "B_log_odds": 0.8675005677047231,
+      "n_A": 19,
+      "n_B": 24,
+      "mean_A": [
+        7.842105263157895,
+        9.263157894736842
+      ],
+      "mean_B": [
+        4.166666666666667,
+        1.75
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        -0.6436542345800046,
+        1.488228818807892
+      ],
+      "bootstrap95_asymmetry": [
+        -0.05406722127027542,
+        2.0349795072938273
+      ],
+      "equal_incompatible_removal_to_D_zero": 0
+    }
+  },
+  "natural_Brys": {
+    "Forest": {
+      "D": -1.1236870530836554,
+      "asymmetry_B_minus_A": 2.538957991390852,
+      "A_log_odds": -1.8313225222372536,
+      "B_log_odds": 0.7076354691535982,
+      "n_A": 77,
+      "n_B": 59,
+      "mean_A": [
+        56.77272727272727,
+        354.3831168831169
+      ],
+      "mean_B": [
+        104.87288135593221,
+        51.682203389830505
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        -1.4288694552083467,
+        -0.800798883709003
+      ],
+      "bootstrap95_asymmetry": [
+        2.237218235102452,
+        2.8638207254964048
+      ],
+      "equal_incompatible_removal_to_D_zero": 0.42984300516478513
+    },
+    "Grassland": {
+      "D": -1.0523673411418604,
+      "asymmetry_B_minus_A": 1.9039557206350404,
+      "A_log_odds": -1.4781615308884504,
+      "B_log_odds": 0.42579418974659,
+      "n_A": 108,
+      "n_B": 74,
+      "mean_A": [
+        68.11342592592592,
+        298.66898148148147
+      ],
+      "mean_B": [
+        81.84121621621621,
+        53.46283783783784
+      ],
+      "valid_bootstrap_draws": 20000,
+      "bootstrap95_D": [
+        -1.2711903153663309,
+        -0.8228674450424637
+      ],
+      "bootstrap95_asymmetry": [
+        1.6846087940196142,
+        2.13013326687678
+      ],
+      "equal_incompatible_removal_to_D_zero": 0.40914442806550266
+    }
+  },
+  "scope": "Same count cross-product applied to controlled donor transfer vs natural recipient captures, not identical observation processes. Bootstrap within morph and site/study uses original plant or donor-run vectors, conditional on samples; unknown across-run bee reuse, no geographical sampling. No pseudoreplication across species/sites or claim of field-control causal contrast."
+}
