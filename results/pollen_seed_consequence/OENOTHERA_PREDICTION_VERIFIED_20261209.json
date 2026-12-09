@@ -1,0 +1,1625 @@
+{
+  "provenance": {
+    "run": 48314964201,
+    "head": "5258a1ef6d3b31e39bce301b5649743f9941f727",
+    "artifacts": [
+      {
+        "id": 16290959437,
+        "name": "keller-order-interaction",
+        "digest": "sha256:0c4256d8a981820e12eded6defedf922361f0ef234f2172d19893d9927d68c8c"
+      },
+      {
+        "id": 16289029144,
+        "name": "oenothera-prediction",
+        "digest": "sha256:685e963f065f10814c3c315b02320ed911750b57451352fd7b556ef7ed87d688"
+      }
+    ],
+    "job": 148341794785
+  },
+  "source_sha256": "83790bb7d63222e3e21c0ceed5d729cacf63a2df843e5807836d8e5c853447aa",
+  "n_flowers": 122,
+  "n_observed_seed_fraction": 93,
+  "n_missing_seed_fraction": 29,
+  "n_dates": 8,
+  "n_observed_dates": 8,
+  "seed_fraction_observed_mean": 0.39793692395698926,
+  "seed_fraction_observed_sd": 0.2717055461554531,
+  "source_audit": {
+    "pollen_total_discrepancies": [
+      {
+        "id": 10,
+        "CP_plus_HP": 199,
+        "recorded_pollen_weight": 198
+      },
+      {
+        "id": 13,
+        "CP_plus_HP": 976,
+        "recorded_pollen_weight": 975
+      },
+      {
+        "id": 15,
+        "CP_plus_HP": 1054,
+        "recorded_pollen_weight": 1052
+      },
+      {
+        "id": 16,
+        "CP_plus_HP": 960,
+        "recorded_pollen_weight": 953
+      },
+      {
+        "id": 17,
+        "CP_plus_HP": 1536,
+        "recorded_pollen_weight": 1535
+      },
+      {
+        "id": 22,
+        "CP_plus_HP": 603,
+        "recorded_pollen_weight": 601
+      },
+      {
+        "id": 23,
+        "CP_plus_HP": 900,
+        "recorded_pollen_weight": 899
+      },
+      {
+        "id": 27,
+        "CP_plus_HP": 1639,
+        "recorded_pollen_weight": 1638
+      },
+      {
+        "id": 29,
+        "CP_plus_HP": 1201,
+        "recorded_pollen_weight": 1200
+      },
+      {
+        "id": 30,
+        "CP_plus_HP": 76,
+        "recorded_pollen_weight": 75
+      },
+      {
+        "id": 31,
+        "CP_plus_HP": 532,
+        "recorded_pollen_weight": 528
+      },
+      {
+        "id": 32,
+        "CP_plus_HP": 464,
+        "recorded_pollen_weight": 0
+      },
+      {
+        "id": 33,
+        "CP_plus_HP": 908,
+        "recorded_pollen_weight": 0
+      },
+      {
+        "id": 34,
+        "CP_plus_HP": 5651,
+        "recorded_pollen_weight": 5650
+      },
+      {
+        "id": 35,
+        "CP_plus_HP": 4230,
+        "recorded_pollen_weight": 4225
+      },
+      {
+        "id": 36,
+        "CP_plus_HP": 1902,
+        "recorded_pollen_weight": 1900
+      },
+      {
+        "id": 37,
+        "CP_plus_HP": 1554,
+        "recorded_pollen_weight": 1553
+      },
+      {
+        "id": 38,
+        "CP_plus_HP": 351,
+        "recorded_pollen_weight": 0
+      },
+      {
+        "id": 41,
+        "CP_plus_HP": 532,
+        "recorded_pollen_weight": 531
+      },
+      {
+        "id": 43,
+        "CP_plus_HP": 1268,
+        "recorded_pollen_weight": 1230
+      },
+      {
+        "id": 44,
+        "CP_plus_HP": 3896,
+        "recorded_pollen_weight": 3892
+      },
+      {
+        "id": 45,
+        "CP_plus_HP": 2443,
+        "recorded_pollen_weight": 2437
+      },
+      {
+        "id": 46,
+        "CP_plus_HP": 2182,
+        "recorded_pollen_weight": 2162
+      },
+      {
+        "id": 47,
+        "CP_plus_HP": 1862,
+        "recorded_pollen_weight": 1860
+      },
+      {
+        "id": 51,
+        "CP_plus_HP": 539,
+        "recorded_pollen_weight": 538
+      },
+      {
+        "id": 52,
+        "CP_plus_HP": 2888,
+        "recorded_pollen_weight": 2887
+      },
+      {
+        "id": 54,
+        "CP_plus_HP": 3794,
+        "recorded_pollen_weight": 3789
+      },
+      {
+        "id": 55,
+        "CP_plus_HP": 1304,
+        "recorded_pollen_weight": 1303
+      },
+      {
+        "id": 57,
+        "CP_plus_HP": 2233,
+        "recorded_pollen_weight": 2230
+      },
+      {
+        "id": 59,
+        "CP_plus_HP": 2011,
+        "recorded_pollen_weight": 2010
+      },
+      {
+        "id": 60,
+        "CP_plus_HP": 812,
+        "recorded_pollen_weight": 810
+      },
+      {
+        "id": 62,
+        "CP_plus_HP": 328,
+        "recorded_pollen_weight": 323
+      },
+      {
+        "id": 63,
+        "CP_plus_HP": 1160,
+        "recorded_pollen_weight": 1159
+      },
+      {
+        "id": 67,
+        "CP_plus_HP": 1911,
+        "recorded_pollen_weight": 1910
+      },
+      {
+        "id": 68,
+        "CP_plus_HP": 2546,
+        "recorded_pollen_weight": 2538
+      },
+      {
+        "id": 69,
+        "CP_plus_HP": 2635,
+        "recorded_pollen_weight": 2607
+      },
+      {
+        "id": 71,
+        "CP_plus_HP": 846,
+        "recorded_pollen_weight": 845
+      },
+      {
+        "id": 72,
+        "CP_plus_HP": 3005,
+        "recorded_pollen_weight": 3003
+      },
+      {
+        "id": 73,
+        "CP_plus_HP": 2399,
+        "recorded_pollen_weight": 2398
+      },
+      {
+        "id": 77,
+        "CP_plus_HP": 1135,
+        "recorded_pollen_weight": 1133
+      },
+      {
+        "id": 78,
+        "CP_plus_HP": 1092,
+        "recorded_pollen_weight": 1091
+      },
+      {
+        "id": 82,
+        "CP_plus_HP": 804,
+        "recorded_pollen_weight": 801
+      },
+      {
+        "id": 85,
+        "CP_plus_HP": 1162,
+        "recorded_pollen_weight": 1157
+      },
+      {
+        "id": 86,
+        "CP_plus_HP": 364,
+        "recorded_pollen_weight": 362
+      },
+      {
+        "id": 87,
+        "CP_plus_HP": 1497,
+        "recorded_pollen_weight": 1487
+      },
+      {
+        "id": 88,
+        "CP_plus_HP": 805,
+        "recorded_pollen_weight": 804
+      },
+      {
+        "id": 90,
+        "CP_plus_HP": 648,
+        "recorded_pollen_weight": 647
+      },
+      {
+        "id": 92,
+        "CP_plus_HP": 1942,
+        "recorded_pollen_weight": 1940
+      },
+      {
+        "id": 93,
+        "CP_plus_HP": 1063,
+        "recorded_pollen_weight": 1060
+      },
+      {
+        "id": 94,
+        "CP_plus_HP": 233,
+        "recorded_pollen_weight": 232
+      },
+      {
+        "id": 97,
+        "CP_plus_HP": 2342,
+        "recorded_pollen_weight": 2340
+      },
+      {
+        "id": 98,
+        "CP_plus_HP": 4157,
+        "recorded_pollen_weight": 4154
+      },
+      {
+        "id": 99,
+        "CP_plus_HP": 755,
+        "recorded_pollen_weight": 753
+      },
+      {
+        "id": 104,
+        "CP_plus_HP": 2810,
+        "recorded_pollen_weight": 2809
+      },
+      {
+        "id": 105,
+        "CP_plus_HP": 1622,
+        "recorded_pollen_weight": 1614
+      },
+      {
+        "id": 106,
+        "CP_plus_HP": 1660,
+        "recorded_pollen_weight": 1659
+      },
+      {
+        "id": 107,
+        "CP_plus_HP": 1420,
+        "recorded_pollen_weight": 1416
+      },
+      {
+        "id": 108,
+        "CP_plus_HP": 1429,
+        "recorded_pollen_weight": 1428
+      },
+      {
+        "id": 109,
+        "CP_plus_HP": 290,
+        "recorded_pollen_weight": 289
+      },
+      {
+        "id": 111,
+        "CP_plus_HP": 545,
+        "recorded_pollen_weight": 543
+      },
+      {
+        "id": 113,
+        "CP_plus_HP": 3665,
+        "recorded_pollen_weight": 3663
+      },
+      {
+        "id": 114,
+        "CP_plus_HP": 1024,
+        "recorded_pollen_weight": 1023
+      },
+      {
+        "id": 116,
+        "CP_plus_HP": 2869,
+        "recorded_pollen_weight": 2862
+      },
+      {
+        "id": 117,
+        "CP_plus_HP": 1987,
+        "recorded_pollen_weight": 1984
+      },
+      {
+        "id": 122,
+        "CP_plus_HP": 859,
+        "recorded_pollen_weight": 857
+      }
+    ],
+    "seed_fraction_discrepancies": [],
+    "seed_weight_denominator_discrepancies": [],
+    "missing_outcome_rows": [
+      {
+        "id": 12,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 19,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 22,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 34,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 35,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 36,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 44,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 49,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 52,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 54,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 56,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 57,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 63,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 65,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 68,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 70,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 80,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 84,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": "Fruit aborted"
+      },
+      {
+        "id": 85,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 86,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 90,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 91,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 93,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 96,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 97,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 98,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 102,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 104,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      },
+      {
+        "id": 109,
+        "seed": null,
+        "small_seed": null,
+        "ovule": null,
+        "weight": 0,
+        "comment": null
+      }
+    ]
+  },
+  "metadata": [
+    [
+      "General description",
+      null
+    ],
+    [
+      "This data set contains observations related to the publication of Smith et al. (2021) in the journal, \"American Journal of Botany\". Each line of the data sheet corresponds to a flower that was filmed to measure pollinator visitation. Observations of surrounding floral neighborhood, pollen deposition, and seed production were also recorded.",
+      null
+    ],
+    [
+      null,
+      null
+    ],
+    [
+      "Sample.number",
+      "Unique number for each sample"
+    ],
+    [
+      "Date.film",
+      "Date that flower bloomed and was filmed"
+    ],
+    [
+      "Julian.day",
+      "Date/film converted to Julian days"
+    ],
+    [
+      "Duration.hours",
+      "Duration of the flower's film (in hours)"
+    ],
+    [
+      "Large.bee.visits",
+      "The number of legitimate visits by large bees"
+    ],
+    [
+      "Small.bee.visits",
+      "The number of legitimate visits by small bees"
+    ],
+    [
+      "Small.fly.visits",
+      "The number of legitimate visits by small flies"
+    ],
+    [
+      "Large.fly.visits",
+      "The number of legitimate visits by large flies"
+    ],
+    [
+      "Large.bee.bin",
+      "Whether or not large bees visited this flower"
+    ],
+    [
+      "Small.bee.bin",
+      "Whether or not small bees visited this flower"
+    ],
+    [
+      "Small.fly.bin",
+      "Whether or not small flies visited this flower"
+    ],
+    [
+      "Large.fly.bin",
+      "Whether or not large flies visited this flower"
+    ],
+    [
+      "Het.abundance",
+      "The count of heterospecific floral units around the focal flower"
+    ],
+    [
+      "Con.abundance",
+      "The count of conspecific floral units around the focal flower"
+    ],
+    [
+      "Total.abundance",
+      "The cout of total floral units around the focal flower"
+    ],
+    [
+      "CP.Count",
+      "Count of the number of conspecific pollen grains found on the flower's stigma"
+    ],
+    [
+      "HP.Count",
+      "Count of the number of heterospecific pollen grains found on the flower's stigma"
+    ],
+    [
+      "Pollen.weight",
+      "The total number of pollen grains found on the flower's stigma"
+    ],
+    [
+      "Seed.count",
+      "Count of mature seeds"
+    ],
+    [
+      "Small.seed",
+      "Count of immature seeds (not counted towards seed count)"
+    ],
+    [
+      "Ovule",
+      "Count of unfertilized ovules"
+    ],
+    [
+      "Seed.set",
+      "The proportion of ovules that developed into mature seeds"
+    ],
+    [
+      "Seed.weights",
+      "The total number of ovules (Seed.count + Small.seed + Ovule)"
+    ]
+  ],
+  "missingness_groups": {
+    "observed_fruit": {
+      "n": 93,
+      "means": {
+        "day": 181.0215053763441,
+        "CP": 794.8494623655914,
+        "HP": 326.3763440860215,
+        "total": 1121.225806451613,
+        "CP_fraction": 0.6736307868126172
+      }
+    },
+    "missing_fruit": {
+      "n": 29,
+      "means": {
+        "day": 178.86206896551724,
+        "CP": 1578.7586206896551,
+        "HP": 260.1034482758621,
+        "total": 1838.8620689655172,
+        "CP_fraction": 0.8168074547632733
+      }
+    }
+  },
+  "variants": {
+    "log1p_date": {
+      "scale": "log1p",
+      "scheme": "date",
+      "folds": [
+        {
+          "days": [
+            176
+          ],
+          "n_train": 77,
+          "n_test_observed": 16,
+          "n_test_missing": 15
+        },
+        {
+          "days": [
+            177
+          ],
+          "n_train": 75,
+          "n_test_observed": 18,
+          "n_test_missing": 0
+        },
+        {
+          "days": [
+            178
+          ],
+          "n_train": 75,
+          "n_test_observed": 18,
+          "n_test_missing": 8
+        },
+        {
+          "days": [
+            182
+          ],
+          "n_train": 75,
+          "n_test_observed": 18,
+          "n_test_missing": 2
+        },
+        {
+          "days": [
+            183
+          ],
+          "n_train": 86,
+          "n_test_observed": 7,
+          "n_test_missing": 1
+        },
+        {
+          "days": [
+            190
+          ],
+          "n_train": 89,
+          "n_test_observed": 4,
+          "n_test_missing": 2
+        },
+        {
+          "days": [
+            191
+          ],
+          "n_train": 85,
+          "n_test_observed": 8,
+          "n_test_missing": 0
+        },
+        {
+          "days": [
+            196
+          ],
+          "n_train": 89,
+          "n_test_observed": 4,
+          "n_test_missing": 1
+        }
+      ],
+      "scores": {
+        "date_only": {
+          "MSE": 0.07362947397583448,
+          "MAE": 0.23235408187146692,
+          "fractional_logloss": 0.6747374675998817,
+          "RMSE": 0.27134751514586325,
+          "equal_date_MSE": 0.0739868866690548
+        },
+        "total": {
+          "MSE": 0.07517393688375855,
+          "MAE": 0.23454028007702576,
+          "fractional_logloss": 0.6786629667183363,
+          "RMSE": 0.2741786586949439,
+          "equal_date_MSE": 0.07537428430486169
+        },
+        "conspecific": {
+          "MSE": 0.0749876525101251,
+          "MAE": 0.2334854235701175,
+          "fractional_logloss": 0.6778819736865119,
+          "RMSE": 0.2738387344955514,
+          "equal_date_MSE": 0.07621248235672665
+        },
+        "total_plus_fraction": {
+          "MSE": 0.07512373573654668,
+          "MAE": 0.2310894586163217,
+          "fractional_logloss": 0.6797207983862322,
+          "RMSE": 0.2740870951660196,
+          "equal_date_MSE": 0.07591623374803683
+        },
+        "separate": {
+          "MSE": 0.07625664877942168,
+          "MAE": 0.23356776556642933,
+          "fractional_logloss": 0.6812106744391234,
+          "RMSE": 0.2761460642113548,
+          "equal_date_MSE": 0.07723465994079669
+        },
+        "separate_interaction": {
+          "MSE": 0.07263603360133356,
+          "MAE": 0.22761234262442803,
+          "fractional_logloss": 0.6735055541224033,
+          "RMSE": 0.26951073003005566,
+          "equal_date_MSE": 0.07358374388957635
+        }
+      },
+      "gain_vs_total": {
+        "date_only": {
+          "observed_MSE_gain_vs_total": 0.0015444629079240703,
+          "observed_relative_MSE_gain": 0.02054519121849735,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.003195262219083345,
+            0.0062525588207217484
+          ],
+          "n_dates_better": 4,
+          "n_dates_worse": 4,
+          "date_gains": {
+            "176": 0.0027380562696234026,
+            "177": -0.0005612652480461305,
+            "178": 0.0035295839442702898,
+            "182": -0.0005095727198871983,
+            "183": 0.0013321549476368044,
+            "190": -0.0002642737062795407,
+            "191": 0.006990685586002243,
+            "196": -0.0021561879868647327
+          }
+        },
+        "total": {
+          "observed_MSE_gain_vs_total": 0,
+          "observed_relative_MSE_gain": 0,
+          "fixed_prediction_all_122_gain_bounds": [
+            0,
+            0
+          ],
+          "n_dates_better": 0,
+          "n_dates_worse": 0,
+          "date_gains": {
+            "176": 0,
+            "177": 0,
+            "178": 0,
+            "182": 0,
+            "183": 0,
+            "190": 0,
+            "191": 0,
+            "196": 0
+          }
+        },
+        "conspecific": {
+          "observed_MSE_gain_vs_total": 0.00018628437363344563,
+          "observed_relative_MSE_gain": 0.002478044670209266,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.004468782580011369,
+            0.005751023985600207
+          ],
+          "n_dates_better": 3,
+          "n_dates_worse": 5,
+          "date_gains": {
+            "176": 0.002778628710158243,
+            "177": -0.0004562096537735483,
+            "178": 0.002989117735841665,
+            "182": -0.0020794350736254713,
+            "183": -0.007133771093629726,
+            "190": -0.0009387523617996572,
+            "191": 0.0064639827620954216,
+            "196": -0.008329145440186508
+          }
+        },
+        "total_plus_fraction": {
+          "observed_MSE_gain_vs_total": 0.000050201147211852994,
+          "observed_relative_MSE_gain": 0.0006677998957202284,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.0040074177318086684,
+            0.004607824060834685
+          ],
+          "n_dates_better": 5,
+          "n_dates_worse": 3,
+          "date_gains": {
+            "176": -0.00135788128098277,
+            "177": 0.0024672832426618635,
+            "178": 0.0004361601055240527,
+            "182": 0.0016761003194565513,
+            "183": 0.0026043364597769653,
+            "190": 0.0003074610902080964,
+            "191": -0.008405239120556435,
+            "196": -0.0020638163614894317
+          }
+        },
+        "separate": {
+          "observed_MSE_gain_vs_total": -0.0010827118956631362,
+          "observed_relative_MSE_gain": -0.01440275633478307,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.00532429349462001,
+            0.004587611387602946
+          ],
+          "n_dates_better": 1,
+          "n_dates_worse": 7,
+          "date_gains": {
+            "176": -0.0002787969569797849,
+            "177": -0.0007546227055540838,
+            "178": 0.002579967328040028,
+            "182": -0.0029615933384302615,
+            "183": -0.006662599504469097,
+            "190": -0.0004875516209128343,
+            "191": -0.00047983548159177825,
+            "196": -0.005837972807582165
+          }
+        },
+        "separate_interaction": {
+          "observed_MSE_gain_vs_total": 0.0025379032824249903,
+          "observed_relative_MSE_gain": 0.03376041468134561,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.008976603932894628,
+            0.013795917841800908
+          ],
+          "n_dates_better": 5,
+          "n_dates_worse": 3,
+          "date_gains": {
+            "176": 0.0052693334669867975,
+            "177": 0.007493852926636707,
+            "178": 0.009254686125096806,
+            "182": -0.008388753845237407,
+            "183": 0.0012799047863140678,
+            "190": -0.004619438971107764,
+            "191": -0.0013452492193339327,
+            "196": 0.005379988052927401
+          }
+        }
+      }
+    },
+    "log1p_contiguous5": {
+      "scale": "log1p",
+      "scheme": "contiguous5",
+      "folds": [
+        {
+          "days": [
+            176,
+            177
+          ],
+          "n_train": 59,
+          "n_test_observed": 34,
+          "n_test_missing": 15
+        },
+        {
+          "days": [
+            178,
+            182
+          ],
+          "n_train": 57,
+          "n_test_observed": 36,
+          "n_test_missing": 10
+        },
+        {
+          "days": [
+            183,
+            190
+          ],
+          "n_train": 82,
+          "n_test_observed": 11,
+          "n_test_missing": 3
+        },
+        {
+          "days": [
+            191
+          ],
+          "n_train": 85,
+          "n_test_observed": 8,
+          "n_test_missing": 0
+        },
+        {
+          "days": [
+            196
+          ],
+          "n_train": 89,
+          "n_test_observed": 4,
+          "n_test_missing": 1
+        }
+      ],
+      "scores": {
+        "date_only": {
+          "MSE": 0.0724361073690318,
+          "MAE": 0.23097577983189793,
+          "fractional_logloss": 0.6722519494136231,
+          "RMSE": 0.2691395685681163,
+          "equal_date_MSE": 0.07272929120915544
+        },
+        "total": {
+          "MSE": 0.07316497390404672,
+          "MAE": 0.23258519272029549,
+          "fractional_logloss": 0.6745180178359943,
+          "RMSE": 0.27049024733628885,
+          "equal_date_MSE": 0.07362277538936561
+        },
+        "conspecific": {
+          "MSE": 0.07372806986726364,
+          "MAE": 0.23308499120639653,
+          "fractional_logloss": 0.675336068707901,
+          "RMSE": 0.27152913263085354,
+          "equal_date_MSE": 0.07527612766654815
+        },
+        "total_plus_fraction": {
+          "MSE": 0.07303249813300114,
+          "MAE": 0.22909124410605147,
+          "fractional_logloss": 0.6754195181037878,
+          "RMSE": 0.27024525552357276,
+          "equal_date_MSE": 0.07424634363952669
+        },
+        "separate": {
+          "MSE": 0.07470433863273453,
+          "MAE": 0.23247828285813657,
+          "fractional_logloss": 0.6780226804943749,
+          "RMSE": 0.27332094437260845,
+          "equal_date_MSE": 0.07616118225446547
+        },
+        "separate_interaction": {
+          "MSE": 0.07200478466391595,
+          "MAE": 0.22720213516051496,
+          "fractional_logloss": 0.6721832365981991,
+          "RMSE": 0.2683370728466642,
+          "equal_date_MSE": 0.07319855323380549
+        }
+      },
+      "gain_vs_total": {
+        "date_only": {
+          "observed_MSE_gain_vs_total": 0.0007288665350148945,
+          "observed_relative_MSE_gain": 0.009961959884941354,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.0030818046290963476,
+            0.004289720166095596
+          ],
+          "n_dates_better": 5,
+          "n_dates_worse": 3,
+          "date_gains": {
+            "176": 0.0010516207932432312,
+            "177": -0.0016036488063924798,
+            "178": 0.0030067997255263795,
+            "182": -0.0018592473234169404,
+            "183": 0.0016654172622317248,
+            "190": 0.00005243419135190705,
+            "191": 0.006990685586002243,
+            "196": -0.0021561879868647327
+          }
+        },
+        "total": {
+          "observed_MSE_gain_vs_total": 0,
+          "observed_relative_MSE_gain": 0,
+          "fixed_prediction_all_122_gain_bounds": [
+            0,
+            0
+          ],
+          "n_dates_better": 0,
+          "n_dates_worse": 0,
+          "date_gains": {
+            "176": 0,
+            "177": 0,
+            "178": 0,
+            "182": 0,
+            "183": 0,
+            "190": 0,
+            "191": 0,
+            "196": 0
+          }
+        },
+        "conspecific": {
+          "observed_MSE_gain_vs_total": -0.0005630959632169392,
+          "observed_relative_MSE_gain": -0.0076962504484101866,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.004333091997975038,
+            0.00374061935243459
+          ],
+          "n_dates_better": 3,
+          "n_dates_worse": 5,
+          "date_gains": {
+            "176": 0.0008030565464008932,
+            "177": -0.0019118039095171596,
+            "178": 0.003457708299756196,
+            "182": -0.0021396836229525054,
+            "183": -0.00888011735217914,
+            "190": -0.0026908155008775365,
+            "191": 0.0064639827620954216,
+            "196": -0.008329145440186508
+          }
+        },
+        "total_plus_fraction": {
+          "observed_MSE_gain_vs_total": 0.0001324757710455713,
+          "observed_relative_MSE_gain": 0.0018106446838798659,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.0032976004539416732,
+            0.0039040656143978073
+          ],
+          "n_dates_better": 3,
+          "n_dates_worse": 5,
+          "date_gains": {
+            "176": -0.0007602574807840656,
+            "177": 0.0036650774572300343,
+            "178": -0.000008547761294802614,
+            "182": 0.0012665488876018038,
+            "183": 0.0020317922648362824,
+            "190": -0.0007141038868320182,
+            "191": -0.008405239120556435,
+            "196": -0.0020638163614894317
+          }
+        },
+        "separate": {
+          "observed_MSE_gain_vs_total": -0.0015393647286878144,
+          "observed_relative_MSE_gain": -0.021039640234227882,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.006985848875311519,
+            0.0047119748184069315
+          ],
+          "n_dates_better": 1,
+          "n_dates_worse": 7,
+          "date_gains": {
+            "176": -0.002346344595692315,
+            "177": -0.0014913995709358585,
+            "178": 0.0034951644667686466,
+            "182": -0.002452260123386771,
+            "183": -0.008525829941446711,
+            "190": -0.0026687768669319545,
+            "191": -0.00047983548159177825,
+            "196": -0.005837972807582165
+          }
+        },
+        "separate_interaction": {
+          "observed_MSE_gain_vs_total": 0.001160189240130754,
+          "observed_relative_MSE_gain": 0.0158571674152758,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.008777931507018317,
+            0.010155568609449904
+          ],
+          "n_dates_better": 4,
+          "n_dates_worse": 4,
+          "date_gains": {
+            "176": 0.0008635437205910257,
+            "177": 0.005115991216395846,
+            "178": 0.010385832877562937,
+            "182": -0.00899226085915538,
+            "183": -0.0005976409009227079,
+            "190": -0.0074164276435841545,
+            "191": -0.0013452492193339327,
+            "196": 0.005379988052927401
+          }
+        }
+      }
+    },
+    "raw_date": {
+      "scale": "raw",
+      "scheme": "date",
+      "folds": [
+        {
+          "days": [
+            176
+          ],
+          "n_train": 77,
+          "n_test_observed": 16,
+          "n_test_missing": 15
+        },
+        {
+          "days": [
+            177
+          ],
+          "n_train": 75,
+          "n_test_observed": 18,
+          "n_test_missing": 0
+        },
+        {
+          "days": [
+            178
+          ],
+          "n_train": 75,
+          "n_test_observed": 18,
+          "n_test_missing": 8
+        },
+        {
+          "days": [
+            182
+          ],
+          "n_train": 75,
+          "n_test_observed": 18,
+          "n_test_missing": 2
+        },
+        {
+          "days": [
+            183
+          ],
+          "n_train": 86,
+          "n_test_observed": 7,
+          "n_test_missing": 1
+        },
+        {
+          "days": [
+            190
+          ],
+          "n_train": 89,
+          "n_test_observed": 4,
+          "n_test_missing": 2
+        },
+        {
+          "days": [
+            191
+          ],
+          "n_train": 85,
+          "n_test_observed": 8,
+          "n_test_missing": 0
+        },
+        {
+          "days": [
+            196
+          ],
+          "n_train": 89,
+          "n_test_observed": 4,
+          "n_test_missing": 1
+        }
+      ],
+      "scores": {
+        "date_only": {
+          "MSE": 0.07362947397583448,
+          "MAE": 0.23235408187146692,
+          "fractional_logloss": 0.6747374675998817,
+          "RMSE": 0.27134751514586325,
+          "equal_date_MSE": 0.0739868866690548
+        },
+        "total": {
+          "MSE": 0.07649003134670586,
+          "MAE": 0.23515032203811584,
+          "fractional_logloss": 0.6807713401630108,
+          "RMSE": 0.27656831226065265,
+          "equal_date_MSE": 0.07716905596143198
+        },
+        "conspecific": {
+          "MSE": 0.07457227542769092,
+          "MAE": 0.2319524851755245,
+          "fractional_logloss": 0.6768447529954935,
+          "RMSE": 0.2730792475229323,
+          "equal_date_MSE": 0.07562722869221432
+        },
+        "total_plus_fraction": {
+          "MSE": 0.07658382782573485,
+          "MAE": 0.23228277246315832,
+          "fractional_logloss": 0.6819570391389739,
+          "RMSE": 0.27673783229933496,
+          "equal_date_MSE": 0.07795755000398959
+        },
+        "separate": {
+          "MSE": 0.07713516852741156,
+          "MAE": 0.23486820170076045,
+          "fractional_logloss": 0.6827280926669577,
+          "RMSE": 0.2777321884971412,
+          "equal_date_MSE": 0.07753491005400914
+        },
+        "separate_interaction": {
+          "MSE": 0.07069248036110916,
+          "MAE": 0.22305378642333767,
+          "fractional_logloss": 0.6720287917676279,
+          "RMSE": 0.2658805753738117,
+          "equal_date_MSE": 0.07256803691785554
+        }
+      },
+      "gain_vs_total": {
+        "date_only": {
+          "observed_MSE_gain_vs_total": 0.002860557370871375,
+          "observed_relative_MSE_gain": 0.03739778008333328,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.0008366952254213521,
+            0.0054273815951675335
+          ],
+          "n_dates_better": 7,
+          "n_dates_worse": 1,
+          "date_gains": {
+            "176": 0.000583363138080148,
+            "177": 0.0019384494805644165,
+            "178": 0.005735102740693623,
+            "182": 0.0016298433238227175,
+            "183": 0.009383606699324726,
+            "190": 0.00003257966368704068,
+            "191": -0.00029907431277481633,
+            "196": 0.006453483605619675
+          }
+        },
+        "total": {
+          "observed_MSE_gain_vs_total": 0,
+          "observed_relative_MSE_gain": 0,
+          "fixed_prediction_all_122_gain_bounds": [
+            0,
+            0
+          ],
+          "n_dates_better": 0,
+          "n_dates_worse": 0,
+          "date_gains": {
+            "176": 0,
+            "177": 0,
+            "178": 0,
+            "182": 0,
+            "183": 0,
+            "190": 0,
+            "191": 0,
+            "196": 0
+          }
+        },
+        "conspecific": {
+          "observed_MSE_gain_vs_total": 0.0019177559190149368,
+          "observed_relative_MSE_gain": 0.02507197193216378,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.003667925503853394,
+            0.007237433851926835
+          ],
+          "n_dates_better": 5,
+          "n_dates_worse": 3,
+          "date_gains": {
+            "176": 0.001820447244338011,
+            "177": 0.0026021542231924044,
+            "178": 0.005077409125036125,
+            "182": -0.0002856329856966919,
+            "183": 0.001249032646859105,
+            "190": -0.00020469748692330397,
+            "191": -0.00002366552366389607,
+            "196": 0.0020995709105995908
+          }
+        },
+        "total_plus_fraction": {
+          "observed_MSE_gain_vs_total": -0.00009379647902900244,
+          "observed_relative_MSE_gain": -0.0012262575577182307,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.00391432692687708,
+            0.004211747907430357
+          ],
+          "n_dates_better": 4,
+          "n_dates_worse": 4,
+          "date_gains": {
+            "176": -0.0009405430663111322,
+            "177": 0.0021378451158169387,
+            "178": 0.00035010254107320504,
+            "182": 0.0013310633130426963,
+            "183": 0.0023942979269391818,
+            "190": -0.00042558980072087554,
+            "191": -0.00821344843799951,
+            "196": -0.0029416799323012943
+          }
+        },
+        "separate": {
+          "observed_MSE_gain_vs_total": -0.000645137180705692,
+          "observed_relative_MSE_gain": -0.008434264823104633,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.005502746209596911,
+            0.005275459720111015
+          ],
+          "n_dates_better": 3,
+          "n_dates_worse": 5,
+          "date_gains": {
+            "176": -0.00043073434746485756,
+            "177": -0.0002350059707260932,
+            "178": -0.0015950873699635965,
+            "182": 0.00002110701515587593,
+            "183": 0.0012963566722721531,
+            "190": -0.00028152141373676,
+            "191": -0.005421219033231395,
+            "196": 0.003719271707077379
+          }
+        },
+        "separate_interaction": {
+          "observed_MSE_gain_vs_total": 0.005797550985596715,
+          "observed_relative_MSE_gain": 0.07579485697055338,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.01392198491451199,
+            0.019379130888246686
+          ],
+          "n_dates_better": 6,
+          "n_dates_worse": 2,
+          "date_gains": {
+            "176": 0.004204398261223687,
+            "177": 0.017694806049860345,
+            "178": 0.008094105179486902,
+            "182": 0.003987683875294634,
+            "183": 0.004496509285845843,
+            "190": -0.00262959831977597,
+            "191": -0.022218751547790072,
+            "196": 0.023178999564466188
+          }
+        }
+      }
+    },
+    "raw_contiguous5": {
+      "scale": "raw",
+      "scheme": "contiguous5",
+      "folds": [
+        {
+          "days": [
+            176,
+            177
+          ],
+          "n_train": 59,
+          "n_test_observed": 34,
+          "n_test_missing": 15
+        },
+        {
+          "days": [
+            178,
+            182
+          ],
+          "n_train": 57,
+          "n_test_observed": 36,
+          "n_test_missing": 10
+        },
+        {
+          "days": [
+            183,
+            190
+          ],
+          "n_train": 82,
+          "n_test_observed": 11,
+          "n_test_missing": 3
+        },
+        {
+          "days": [
+            191
+          ],
+          "n_train": 85,
+          "n_test_observed": 8,
+          "n_test_missing": 0
+        },
+        {
+          "days": [
+            196
+          ],
+          "n_train": 89,
+          "n_test_observed": 4,
+          "n_test_missing": 1
+        }
+      ],
+      "scores": {
+        "date_only": {
+          "MSE": 0.0724361073690318,
+          "MAE": 0.23097577983189793,
+          "fractional_logloss": 0.6722519494136231,
+          "RMSE": 0.2691395685681163,
+          "equal_date_MSE": 0.07272929120915544
+        },
+        "total": {
+          "MSE": 0.07443085024725174,
+          "MAE": 0.2331726418325138,
+          "fractional_logloss": 0.6764895906860792,
+          "RMSE": 0.27282017932559854,
+          "equal_date_MSE": 0.07535780757571324
+        },
+        "conspecific": {
+          "MSE": 0.07302314538074467,
+          "MAE": 0.23137302082851333,
+          "fractional_logloss": 0.6735788730481065,
+          "RMSE": 0.27022795077627454,
+          "equal_date_MSE": 0.07418539097348312
+        },
+        "total_plus_fraction": {
+          "MSE": 0.0743579086733353,
+          "MAE": 0.2305498865617768,
+          "fractional_logloss": 0.6773792153736642,
+          "RMSE": 0.2726864658785531,
+          "equal_date_MSE": 0.0761293680848082
+        },
+        "separate": {
+          "MSE": 0.07458895393583188,
+          "MAE": 0.233148422162299,
+          "fractional_logloss": 0.6774124426375584,
+          "RMSE": 0.2731097836691902,
+          "equal_date_MSE": 0.07540357501127148
+        },
+        "separate_interaction": {
+          "MSE": 0.0694757398858907,
+          "MAE": 0.21829401833974132,
+          "fractional_logloss": 0.6693891028904511,
+          "RMSE": 0.2635825105842394,
+          "equal_date_MSE": 0.07132234294977617
+        }
+      },
+      "gain_vs_total": {
+        "date_only": {
+          "observed_MSE_gain_vs_total": 0.001994742878219931,
+          "observed_relative_MSE_gain": 0.026799947489429415,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.003755095645861802,
+            0.007244641359821718
+          ],
+          "n_dates_better": 5,
+          "n_dates_worse": 3,
+          "date_gains": {
+            "176": -0.0013559100567925447,
+            "177": 0.001558722523150216,
+            "178": 0.0055142395195511285,
+            "182": -0.0006502803273886748,
+            "183": 0.009649412620945347,
+            "190": 0.0001575373601520498,
+            "191": -0.00029907431277481633,
+            "196": 0.006453483605619675
+          }
+        },
+        "total": {
+          "observed_MSE_gain_vs_total": 0,
+          "observed_relative_MSE_gain": 0,
+          "fixed_prediction_all_122_gain_bounds": [
+            0,
+            0
+          ],
+          "n_dates_better": 0,
+          "n_dates_worse": 0,
+          "date_gains": {
+            "176": 0,
+            "177": 0,
+            "178": 0,
+            "182": 0,
+            "183": 0,
+            "190": 0,
+            "191": 0,
+            "196": 0
+          }
+        },
+        "conspecific": {
+          "observed_MSE_gain_vs_total": 0.0014077048665070663,
+          "observed_relative_MSE_gain": 0.01891292201863627,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.001844298241890972,
+            0.004065496255135218
+          ],
+          "n_dates_better": 4,
+          "n_dates_worse": 4,
+          "date_gains": {
+            "176": -0.0003338402678853894,
+            "177": 0.0017523931790978248,
+            "178": 0.00560980888743888,
+            "182": -0.0006614902157424316,
+            "183": 0.001230000237317605,
+            "190": -0.0002934443893211694,
+            "191": -0.00002366552366389607,
+            "196": 0.0020995709105995908
+          }
+        },
+        "total_plus_fraction": {
+          "observed_MSE_gain_vs_total": 0.00007294157391644232,
+          "observed_relative_MSE_gain": 0.0009799911417663213,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.0028145188954672032,
+            0.003301241981701539
+          ],
+          "n_dates_better": 4,
+          "n_dates_worse": 4,
+          "date_gains": {
+            "176": -0.0002631029900329526,
+            "177": 0.003033675001216596,
+            "178": 0.00011823964043498891,
+            "182": 0.001223985779785726,
+            "183": 0.002073975465846159,
+            "190": -0.0012041285997094024,
+            "191": -0.00821344843799951,
+            "196": -0.0029416799323012943
+          }
+        },
+        "separate": {
+          "observed_MSE_gain_vs_total": -0.00015810368858014753,
+          "observed_relative_MSE_gain": -0.0021241687829030988,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.0014581303184903972,
+            0.0016255472864808243
+          ],
+          "n_dates_better": 4,
+          "n_dates_worse": 4,
+          "date_gains": {
+            "176": -0.000009805634663864748,
+            "177": 0.00018859681971923614,
+            "178": -0.0006503526771503704,
+            "182": 0.0007927940019299418,
+            "183": 0.001309641541939452,
+            "190": -0.000295066210086313,
+            "191": -0.005421219033231395,
+            "196": 0.003719271707077379
+          }
+        },
+        "separate_interaction": {
+          "observed_MSE_gain_vs_total": 0.004955110361361045,
+          "observed_relative_MSE_gain": 0.0665733408244118,
+          "fixed_prediction_all_122_gain_bounds": [
+            -0.010633635896483926,
+            0.015458565226240643
+          ],
+          "n_dates_better": 6,
+          "n_dates_worse": 2,
+          "date_gains": {
+            "176": 0.002026424449665269,
+            "177": 0.018619055306130353,
+            "178": 0.006651265988212876,
+            "182": 0.002044235084524712,
+            "183": 0.004614839689205494,
+            "190": -0.002632351526918271,
+            "191": -0.022218751547790072,
+            "196": 0.023178999564466188
+          }
+        }
+      }
+    }
+  },
+  "scope": "Smith et al. 2021 O. fruticosa, one filmed flower per focal plant, same flower pollen and recovered fruit. CP/HP are conspecific/heterospecific identity, not measured compatible fertilization. Primary prelisted post-open prediction test uses log1p counts, leave-date-out, equal flower MSE; other scales and contiguous 5-fold dates sensitivity. All models include phenology and train-fold standardization, fixed small ridge, equal flower weights. Seed fraction is recorded mature seed/(mature+small+unfertilized ovules), not independent ovule trials. Use sum CP+HP rather than discrepant archived total. Missing fruit fates unknown: do not impute as zero. Bounds on fixed held-out prediction error difference across all 122 hypothetical fractions in [0,1], not retrained full cohort or biologically defined fractions for destroyed fruits. Date folds share training data and one site/year; no inference of geographic transportability, causal pollen competition, or external prospective validation. Original authors already tested CP×HP association; novel target is comparative held-out prediction, not re-discovery."
+}
