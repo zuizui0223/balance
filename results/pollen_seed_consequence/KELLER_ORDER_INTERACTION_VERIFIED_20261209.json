@@ -1,0 +1,247 @@
+{
+  "provenance": {
+    "run": 48314964201,
+    "head": "5258a1ef6d3b31e39bce301b5649743f9941f727",
+    "artifacts": [
+      {
+        "id": 16290959437,
+        "name": "keller-order-interaction",
+        "digest": "sha256:0c4256d8a981820e12eded6defedf922361f0ef234f2172d19893d9927d68c8c"
+      },
+      {
+        "id": 16289029144,
+        "name": "oenothera-prediction",
+        "digest": "sha256:685e963f065f10814c3c315b02320ed911750b57451352fd7b556ef7ed87d688"
+      }
+    ],
+    "job": 148341795239
+  },
+  "n_plants_per_morph": 5,
+  "plant_differences": {
+    "L-morph": [
+      -27,
+      -10.5,
+      -11,
+      -12,
+      -75.5
+    ],
+    "S-morph": [
+      8,
+      5,
+      0,
+      -4,
+      20
+    ]
+  },
+  "S_minus_L_order_effect_difference": 33,
+  "conditional_plant_bootstrap95": [
+    14.399999999999999,
+    58.80249999999978
+  ],
+  "exchangeability_reference_p": 0.007936507936507936,
+  "n_label_splits": 252,
+  "one_per_morph_deletion_range": [
+    17.375,
+    39.625
+  ],
+  "scope": "Observed flowers only. Morph labels not randomized; label permutation is exchangeability diagnostic not causal test. Paired arm means then S-L interaction on absolute developing seed count, not difference between significance labels. n=5 per morph. 107/180 records; full nominal allocation bounds can reverse effects. No new seed or paternity data.",
+  "additional_deterministic_missing_sensitivity": {
+    "source": "KELLER_SEED_VERIFIED_20261209.json",
+    "nominal_flowers_per_morph_arm": 15,
+    "scenarios": {
+      "0": {
+        "morph": {
+          "L-morph": {
+            "independent": [
+              -19.666666666666668,
+              -19.666666666666668
+            ],
+            "equalMean": [
+              -19.666666666666668,
+              -19.666666666666668
+            ]
+          },
+          "S-morph": {
+            "independent": [
+              -1.0666666666666667,
+              -1.0666666666666667
+            ],
+            "equalMean": [
+              -1.0666666666666667,
+              -1.0666666666666667
+            ]
+          }
+        },
+        "interaction_independent": [
+          18.6,
+          18.6
+        ],
+        "interaction_equal_mean_within_morph": [
+          18.6,
+          18.6
+        ]
+      },
+      "10": {
+        "morph": {
+          "L-morph": {
+            "independent": [
+              -23.666666666666668,
+              -15
+            ],
+            "equalMean": [
+              -19.666666666666668,
+              -19
+            ]
+          },
+          "S-morph": {
+            "independent": [
+              -5.733333333333333,
+              4.266666666666667
+            ],
+            "equalMean": [
+              -1.0666666666666667,
+              -0.4
+            ]
+          }
+        },
+        "interaction_independent": [
+          9.266666666666666,
+          27.933333333333334
+        ],
+        "interaction_equal_mean_within_morph": [
+          17.933333333333334,
+          19.26666666666667
+        ]
+      },
+      "20": {
+        "morph": {
+          "L-morph": {
+            "independent": [
+              -27.666666666666668,
+              -10.333333333333334
+            ],
+            "equalMean": [
+              -19.666666666666668,
+              -18.333333333333332
+            ]
+          },
+          "S-morph": {
+            "independent": [
+              -10.4,
+              9.6
+            ],
+            "equalMean": [
+              -1.0666666666666667,
+              0.26666666666666666
+            ]
+          }
+        },
+        "interaction_independent": [
+          -0.06666666666666643,
+          37.266666666666666
+        ],
+        "interaction_equal_mean_within_morph": [
+          17.266666666666666,
+          19.933333333333334
+        ]
+      },
+      "30": {
+        "morph": {
+          "L-morph": {
+            "independent": [
+              -31.666666666666668,
+              -5.666666666666667
+            ],
+            "equalMean": [
+              -19.666666666666668,
+              -17.666666666666668
+            ]
+          },
+          "S-morph": {
+            "independent": [
+              -15.066666666666666,
+              14.933333333333334
+            ],
+            "equalMean": [
+              -1.0666666666666667,
+              0.9333333333333333
+            ]
+          }
+        },
+        "interaction_independent": [
+          -9.399999999999999,
+          46.6
+        ],
+        "interaction_equal_mean_within_morph": [
+          16.6,
+          20.6
+        ]
+      },
+      "50": {
+        "morph": {
+          "L-morph": {
+            "independent": [
+              -39.666666666666664,
+              3.6666666666666665
+            ],
+            "equalMean": [
+              -19.666666666666668,
+              -16.333333333333332
+            ]
+          },
+          "S-morph": {
+            "independent": [
+              -24.4,
+              25.6
+            ],
+            "equalMean": [
+              -1.0666666666666667,
+              2.2666666666666666
+            ]
+          }
+        },
+        "interaction_independent": [
+          -28.066666666666666,
+          65.26666666666667
+        ],
+        "interaction_equal_mean_within_morph": [
+          15.266666666666666,
+          21.933333333333334
+        ]
+      },
+      "92": {
+        "morph": {
+          "L-morph": {
+            "independent": [
+              -56.46666666666667,
+              23.266666666666666
+            ],
+            "equalMean": [
+              -19.666666666666668,
+              -13.533333333333333
+            ]
+          },
+          "S-morph": {
+            "independent": [
+              -44,
+              48
+            ],
+            "equalMean": [
+              -1.0666666666666667,
+              5.066666666666666
+            ]
+          }
+        },
+        "interaction_independent": [
+          -67.26666666666667,
+          104.46666666666667
+        ],
+        "interaction_equal_mean_within_morph": [
+          12.466666666666667,
+          24.733333333333334
+        ]
+      }
+    },
+    "scope": "Calculated from verified group sums and observed counts. Independent or shared missing outcome means within morph, bounded by cap, not imputation or CI."
+  }
+}
