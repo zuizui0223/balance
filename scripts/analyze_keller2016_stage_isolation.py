@@ -14,7 +14,7 @@ M=('L-morph','S-morph')
 TR=('inter-morph-intraspecific','inter-morph-interspecific','intra-morph-intraspecific','intra-morph-interspecific')
 def number(x):
     if isinstance(x,(float,int)) and not isinstance(x,bool) and math.isfinite(x):return float(x)
-    if x is None or isinstance(x,str) and x.strip().lower() in ('','na','n/a','nan','-'):return None
+    if x is None or isinstance(x,str) and x.strip().lower() in ('','na','n/a','nan','-','no data'):return None
     raise ValueError('unexpected numeric '+str(x))
 def group(rows,key):
     d=collections.defaultdict(list)
