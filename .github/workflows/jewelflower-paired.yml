@@ -1,0 +1,26 @@
+name: Jewelflower paired maternal seed budgets
+on:
+  push:
+    branches: [analysis/normalized-reciprocal-stage-1211]
+    paths:
+      - scripts/analyze_jewelflower_paired.py
+      - .github/workflows/jewelflower-paired.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6
+      - run: python -m scripts.analyze_jewelflower_paired --out artifacts/jewelflower_paired/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jewelflower-paired
+          path: artifacts/jewelflower_paired/RESULT.json
+          if-no-files-found: error
