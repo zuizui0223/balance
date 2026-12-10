@@ -1,0 +1,278 @@
+{
+  "provenance": {
+    "run": 48581468686,
+    "head": "c6aa5275a21b09958c31b4857a8767131551c34e",
+    "artifacts": [
+      {
+        "id": 16422357417,
+        "name": "ri-source-christie",
+        "digest": "sha256:102c1ea998da081248b8c3d48d7ba921c69769069077eeeea1c15878373c8b19"
+      },
+      {
+        "id": 16421379501,
+        "name": "ri-source-jewelflower",
+        "digest": "sha256:b1f8134655ce89d7fed103b8b7c6f8fe7755738af9df27f99299fd1f3cc31757"
+      },
+      {
+        "id": 16421022783,
+        "name": "ri-source-mimulus",
+        "digest": "sha256:96570355fe7cfda12f588982a7e530877fdb914ba2d2a279df36bf0070b8e5b2"
+      }
+    ]
+  },
+  "doi": "10.5061/dryad.72sn74q",
+  "official_files": {
+    "data10_F1_Sterility_backcross_data.csv": {
+      "size": 14352,
+      "algorithm": "md5",
+      "digest": "e478ea6cc673fcba46dacecdbb2b7c35",
+      "id": "94106"
+    },
+    "data7_Crossing_data.csv": {
+      "size": 28658,
+      "algorithm": "md5",
+      "digest": "4313a5f85297366fafd327f12f98c66e",
+      "id": "94103"
+    },
+    "data8_F1_Viability_data.csv": {
+      "size": 114546,
+      "algorithm": "md5",
+      "digest": "8786a7609ac765ba67ab1062bc6223f1",
+      "id": "94104"
+    }
+  },
+  "attempts": [],
+  "mirrors": [
+    {
+      "id": 5010026,
+      "title": "Data from: Reproductive isolation and the maintenance of species boundaries 1 in two serpentine endemic Jewelflowers",
+      "identifiers": [
+        "10.5061/dryad.72sn74q",
+        "10.5061/dryad.72sn74q",
+        "10.1111/evo.13767"
+      ],
+      "files": [
+        {
+          "key": "Fig4_all_bootstrap_data.Rdata",
+          "size": 498938,
+          "checksum": "md5:a225002cf84d9a1d04c2753b8ab05b64"
+        },
+        {
+          "key": "data5_Pollinator_richness_data.csv",
+          "size": 16649,
+          "checksum": "md5:9242ef8349b687e2199e9f13dae6041e"
+        },
+        {
+          "key": "data4_Phenology_data_2016.csv",
+          "size": 143314,
+          "checksum": "md5:3befe2c4004bcd384fe42302678312f5"
+        },
+        {
+          "key": "data3_Phenology_data_2015.csv",
+          "size": 157050,
+          "checksum": "md5:2dde9439b0c25ea697999636250a98aa"
+        },
+        {
+          "key": "data2_Phenology_data_2014.csv",
+          "size": 148303,
+          "checksum": "md5:21a25381f3433d7a91489e711f00e2f4"
+        },
+        {
+          "key": "data1_Spatial_isolation_data.csv",
+          "size": 1401,
+          "checksum": "md5:6a4603f6235e4a21aa8eba62a35d4cc2"
+        },
+        {
+          "key": "data6_Pollinator_abundance_data.csv",
+          "size": 6024,
+          "checksum": "md5:d0166832b0c983573c889018446d9bbb"
+        },
+        {
+          "key": "data7_Crossing_data.csv",
+          "size": 28658,
+          "checksum": "md5:4313a5f85297366fafd327f12f98c66e"
+        },
+        {
+          "key": "data8_F1_Viability_data.csv",
+          "size": 114546,
+          "checksum": "md5:8786a7609ac765ba67ab1062bc6223f1"
+        },
+        {
+          "key": "data9_F1_Sterility_pollen_production_data.csv",
+          "size": 11093,
+          "checksum": "md5:424e50106764a47266eedb6991c8c07a"
+        },
+        {
+          "key": "data10_F1_Sterility_backcross_data.csv",
+          "size": 14352,
+          "checksum": "md5:e478ea6cc673fcba46dacecdbb2b7c35"
+        },
+        {
+          "key": "Fig1b_McLauglhin_sites.csv",
+          "size": 1401,
+          "checksum": "md5:6a4603f6235e4a21aa8eba62a35d4cc2"
+        },
+        {
+          "key": "Fig2_all_bootstrap_data.Rdata",
+          "size": 1169914,
+          "checksum": "md5:30df5671b5ecea5298f74af259ade1b1"
+        },
+        {
+          "key": "Fig3_all_bootstrap_data.Rdata",
+          "size": 272652,
+          "checksum": "md5:cfc6792a262a30a8a954986178cd025b"
+        },
+        {
+          "key": "Fig5_Shesperidis_cumulative_RI_data.Rdata",
+          "size": 523106,
+          "checksum": "md5:8eec9552fe733317b3e89a213f7018a3"
+        },
+        {
+          "key": "Fig5_Sbreweri_cumulative_RI_data.Rdata",
+          "size": 507971,
+          "checksum": "md5:2364880e126debc12fc0ef229b47cbb3"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "data10_F1_Sterility_backcross_data.csv",
+      "url": "https://datadryad.org/downloads/file_stream/94106",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "data7_Crossing_data.csv",
+      "url": "https://datadryad.org/downloads/file_stream/94103",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "data8_F1_Viability_data.csv",
+      "url": "https://datadryad.org/downloads/file_stream/94104",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "data7_Crossing_data.csv",
+      "url": "https://zenodo.org/api/records/5010026/files/data7_Crossing_data.csv/content",
+      "authenticated": false,
+      "error": "new-line character seen in unquoted field - do you need to open the file with newline=''?"
+    },
+    {
+      "name": "data8_F1_Viability_data.csv",
+      "url": "https://zenodo.org/api/records/5010026/files/data8_F1_Viability_data.csv/content",
+      "authenticated": false,
+      "error": "new-line character seen in unquoted field - do you need to open the file with newline=''?"
+    },
+    {
+      "name": "data10_F1_Sterility_backcross_data.csv",
+      "url": "https://zenodo.org/api/records/5010026/files/data10_F1_Sterility_backcross_data.csv/content",
+      "authenticated": true,
+      "sha256": "960384abb92d60c142f02deb532406016ee8dddb4330a4fc82eec115e996535d",
+      "schema": {
+        "rows": 168,
+        "first_rows": [
+          [
+            "paternal_id",
+            "maternal_id",
+            "fruitset",
+            "n_viable",
+            "n_inviable",
+            "cross_type",
+            "cross_code",
+            "cross",
+            "paternal_species",
+            "paternal_site"
+          ],
+          [
+            "4_n9",
+            "25_u10",
+            "0",
+            "NA",
+            "NA",
+            "HYBRID",
+            "227_160",
+            "S_bre  x  S_hes",
+            "S_hesperidis",
+            "Hwy_29"
+          ],
+          [
+            "4_n9",
+            "25_u10",
+            "0",
+            "NA",
+            "NA",
+            "HYBRID",
+            "227_160",
+            "S_bre  x  S_hes",
+            "S_hesperidis",
+            "Hwy_29"
+          ],
+          [
+            "4_n9",
+            "28_i10",
+            "0",
+            "NA",
+            "NA",
+            "HYBRID",
+            "565_234",
+            "S_hes  x  S_bre",
+            "S_hesperidis",
+            "Hwy_29"
+          ],
+          [
+            "4_n9",
+            "28_i10",
+            "1",
+            "0",
+            "0",
+            "HYBRID",
+            "565_234",
+            "S_hes  x  S_bre",
+            "S_hesperidis",
+            "Hwy_29"
+          ],
+          [
+            "4_n9",
+            "28_i10",
+            "1",
+            "0",
+            "11",
+            "HYBRID",
+            "565_234",
+            "S_hes  x  S_bre",
+            "S_hesperidis",
+            "Hwy_29"
+          ],
+          [
+            "4_n9",
+            "28_i10",
+            "1",
+            "2",
+            "0",
+            "HYBRID",
+            "565_234",
+            "S_hes  x  S_bre",
+            "S_hesperidis",
+            "Hwy_29"
+          ],
+          [
+            "4_n9",
+            "28_i10",
+            "0",
+            "NA",
+            "NA",
+            "HYBRID",
+            "565_234",
+            "S_hes  x  S_bre",
+            "S_hesperidis",
+            "Hwy_29"
+          ]
+        ]
+      }
+    }
+  ],
+  "all_expected_authenticated": false
+}
