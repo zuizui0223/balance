@@ -1,0 +1,30 @@
+name: Recover broad reciprocal crossing and Phlox mechanical isolation sources
+on:
+  push:
+    branches: [analysis/reciprocal-yield-scale-1211]
+    paths:
+      - scripts/recover_yield_scale_sources.py
+      - .github/workflows/yield-scale-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        dataset: [frayer, phlox]
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python -m scripts.recover_yield_scale_sources --source ${{ matrix.dataset }} --out artifacts/${{ matrix.dataset }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yield-source-${{ matrix.dataset }}
+          path: artifacts/${{ matrix.dataset }}/
+          if-no-files-found: error
