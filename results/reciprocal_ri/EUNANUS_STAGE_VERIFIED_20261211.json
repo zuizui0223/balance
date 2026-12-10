@@ -1,0 +1,1292 @@
+{
+  "provenance": {
+    "run": 48649066106,
+    "head": "42ed5413b41dd14f17b18e20c3416cb09a434364",
+    "artifacts": [
+      {
+        "id": 16458120475,
+        "name": "stage-eunanus",
+        "digest": "sha256:74f5c0a458ac6cd5d3409bba9443e847b272dc378c452be3c5a2aae57b677115"
+      },
+      {
+        "id": 16457740049,
+        "name": "stage-arabis",
+        "digest": "sha256:c11fce57f7462a417783483816a6030348bdda439ca02aafd6147a3db47b71f5"
+      }
+    ],
+    "job": 149519177578
+  },
+  "source_sha256": "be8634851cbb029a77b807113fc83591c326fcfa01537b71751563d8279814fd",
+  "audit": {
+    "n_source_rows": 477,
+    "nonclosing_or_missing": [
+      {
+        "row": 182,
+        "record": {
+          "Batch": "Summer2020",
+          "Maternal": "B12_3_5",
+          "Paternal": "F22_5_1",
+          "Mat_Family": "B12",
+          "Pat_Family": "F22",
+          "Mat_Species": "Brevipes",
+          "Pat_Species": "Fremontii",
+          "Cross_type": "BxF",
+          "Good_seeds": "73",
+          "Shriveled_seeds": "69",
+          "Total_seeds": "132"
+        }
+      },
+      {
+        "row": 228,
+        "record": {
+          "Batch": "Summer2020",
+          "Maternal": "B7_6_1",
+          "Paternal": "B7_5_2",
+          "Mat_Family": "B7",
+          "Pat_Family": "B7",
+          "Mat_Species": "Brevipes",
+          "Pat_Species": "Brevipes",
+          "Cross_type": "BxB",
+          "Good_seeds": "60",
+          "Shriveled_seeds": "37",
+          "Total_seeds": "107"
+        }
+      },
+      {
+        "row": 453,
+        "record": {
+          "Batch": "Winter2021",
+          "Maternal": "S25_1_1",
+          "Paternal": "S25_1_1",
+          "Mat_Family": "S25",
+          "Pat_Family": "S25",
+          "Mat_Species": "Sespe-creek",
+          "Pat_Species": "Sespe-creek",
+          "Cross_type": "SxS",
+          "Good_seeds": "1",
+          "Shriveled_seeds": "1",
+          "Total_seeds": "1"
+        }
+      }
+    ],
+    "non_parental_rows": [
+      {
+        "row": 2,
+        "cross": "HxB"
+      },
+      {
+        "row": 3,
+        "cross": "HxH"
+      },
+      {
+        "row": 4,
+        "cross": "FxH"
+      },
+      {
+        "row": 5,
+        "cross": "FxH"
+      },
+      {
+        "row": 6,
+        "cross": "HxF"
+      },
+      {
+        "row": 7,
+        "cross": "HxF"
+      },
+      {
+        "row": 8,
+        "cross": "HxF"
+      },
+      {
+        "row": 9,
+        "cross": "HxH"
+      },
+      {
+        "row": 10,
+        "cross": "FxH"
+      },
+      {
+        "row": 11,
+        "cross": "HxB"
+      },
+      {
+        "row": 12,
+        "cross": "HxB"
+      },
+      {
+        "row": 13,
+        "cross": "HxB"
+      },
+      {
+        "row": 14,
+        "cross": "HxB"
+      },
+      {
+        "row": 15,
+        "cross": "HxH"
+      },
+      {
+        "row": 16,
+        "cross": "HxH"
+      },
+      {
+        "row": 17,
+        "cross": "HxB"
+      },
+      {
+        "row": 18,
+        "cross": "HxB"
+      },
+      {
+        "row": 19,
+        "cross": "HxH"
+      },
+      {
+        "row": 20,
+        "cross": "HxB"
+      },
+      {
+        "row": 21,
+        "cross": "BxH"
+      },
+      {
+        "row": 30,
+        "cross": "HxF"
+      },
+      {
+        "row": 32,
+        "cross": "FxH"
+      },
+      {
+        "row": 33,
+        "cross": "FxH"
+      },
+      {
+        "row": 35,
+        "cross": "FxH"
+      },
+      {
+        "row": 36,
+        "cross": "BxH"
+      },
+      {
+        "row": 37,
+        "cross": "BxH"
+      },
+      {
+        "row": 38,
+        "cross": "BxH"
+      },
+      {
+        "row": 39,
+        "cross": "BxH"
+      },
+      {
+        "row": 40,
+        "cross": "BxH"
+      },
+      {
+        "row": 41,
+        "cross": "BxH"
+      },
+      {
+        "row": 42,
+        "cross": "HxH"
+      },
+      {
+        "row": 43,
+        "cross": "BxH"
+      },
+      {
+        "row": 44,
+        "cross": "HxB"
+      },
+      {
+        "row": 48,
+        "cross": "BxH"
+      },
+      {
+        "row": 49,
+        "cross": "BxH"
+      },
+      {
+        "row": 50,
+        "cross": "BxH"
+      },
+      {
+        "row": 51,
+        "cross": "BxH"
+      },
+      {
+        "row": 52,
+        "cross": "BxH"
+      },
+      {
+        "row": 404,
+        "cross": "HxB"
+      },
+      {
+        "row": 456,
+        "cross": "HxH"
+      },
+      {
+        "row": 457,
+        "cross": "HxH"
+      },
+      {
+        "row": 458,
+        "cross": "HxH"
+      },
+      {
+        "row": 459,
+        "cross": "HxH"
+      },
+      {
+        "row": 460,
+        "cross": "HxH"
+      },
+      {
+        "row": 461,
+        "cross": "HxH"
+      },
+      {
+        "row": 462,
+        "cross": "HxH"
+      },
+      {
+        "row": 463,
+        "cross": "HxH"
+      },
+      {
+        "row": 464,
+        "cross": "HxH"
+      },
+      {
+        "row": 465,
+        "cross": "HxH"
+      },
+      {
+        "row": 466,
+        "cross": "HxH"
+      },
+      {
+        "row": 467,
+        "cross": "HxH"
+      },
+      {
+        "row": 468,
+        "cross": "HxH"
+      },
+      {
+        "row": 469,
+        "cross": "HxB"
+      },
+      {
+        "row": 470,
+        "cross": "HxB"
+      },
+      {
+        "row": 471,
+        "cross": "HxB"
+      },
+      {
+        "row": 472,
+        "cross": "HxB"
+      },
+      {
+        "row": 473,
+        "cross": "HxB"
+      },
+      {
+        "row": 474,
+        "cross": "HxB"
+      },
+      {
+        "row": 475,
+        "cross": "HxB"
+      },
+      {
+        "row": 476,
+        "cross": "BxH"
+      },
+      {
+        "row": 477,
+        "cross": "HxB"
+      }
+    ],
+    "source_species_labels": {
+      "H": [
+        "BxF"
+      ],
+      "B": [
+        "Brevipes"
+      ],
+      "F": [
+        "Fremontii"
+      ],
+      "S": [
+        "Sespe-creek"
+      ],
+      "J": [
+        "Johnstonii"
+      ]
+    }
+  },
+  "n_parental_rows": 413,
+  "raw_counts": {
+    "BxB": {
+      "n": 50,
+      "n_mothers": 33,
+      "n_fathers": 36,
+      "seed_success": 45,
+      "total_seeds": 7195,
+      "good_seeds": 7095
+    },
+    "BxF": {
+      "n": 35,
+      "n_mothers": 28,
+      "n_fathers": 13,
+      "seed_success": 24,
+      "total_seeds": 2084,
+      "good_seeds": 1755
+    },
+    "BxJ": {
+      "n": 31,
+      "n_mothers": 28,
+      "n_fathers": 11,
+      "seed_success": 15,
+      "total_seeds": 630,
+      "good_seeds": 4
+    },
+    "BxS": {
+      "n": 17,
+      "n_mothers": 16,
+      "n_fathers": 5,
+      "seed_success": 11,
+      "total_seeds": 865,
+      "good_seeds": 6
+    },
+    "FxB": {
+      "n": 58,
+      "n_mothers": 16,
+      "n_fathers": 34,
+      "seed_success": 1,
+      "total_seeds": 21,
+      "good_seeds": 20
+    },
+    "FxF": {
+      "n": 55,
+      "n_mothers": 18,
+      "n_fathers": 21,
+      "seed_success": 21,
+      "total_seeds": 911,
+      "good_seeds": 822
+    },
+    "FxJ": {
+      "n": 20,
+      "n_mothers": 13,
+      "n_fathers": 6,
+      "seed_success": 10,
+      "total_seeds": 246,
+      "good_seeds": 3
+    },
+    "FxS": {
+      "n": 14,
+      "n_mothers": 6,
+      "n_fathers": 5,
+      "seed_success": 1,
+      "total_seeds": 8,
+      "good_seeds": 0
+    },
+    "JxB": {
+      "n": 25,
+      "n_mothers": 11,
+      "n_fathers": 22,
+      "seed_success": 11,
+      "total_seeds": 98,
+      "good_seeds": 0
+    },
+    "JxF": {
+      "n": 10,
+      "n_mothers": 7,
+      "n_fathers": 7,
+      "seed_success": 6,
+      "total_seeds": 78,
+      "good_seeds": 0
+    },
+    "JxJ": {
+      "n": 39,
+      "n_mothers": 14,
+      "n_fathers": 13,
+      "seed_success": 21,
+      "total_seeds": 306,
+      "good_seeds": 228
+    },
+    "JxS": {
+      "n": 8,
+      "n_mothers": 4,
+      "n_fathers": 4,
+      "seed_success": 5,
+      "total_seeds": 77,
+      "good_seeds": 1
+    },
+    "SxB": {
+      "n": 12,
+      "n_mothers": 5,
+      "n_fathers": 10,
+      "seed_success": 5,
+      "total_seeds": 97,
+      "good_seeds": 0
+    },
+    "SxF": {
+      "n": 5,
+      "n_mothers": 3,
+      "n_fathers": 4,
+      "seed_success": 0,
+      "total_seeds": 0,
+      "good_seeds": 0
+    },
+    "SxJ": {
+      "n": 9,
+      "n_mothers": 3,
+      "n_fathers": 5,
+      "seed_success": 2,
+      "total_seeds": 26,
+      "good_seeds": 0
+    },
+    "SxS": {
+      "n": 25,
+      "n_mothers": 6,
+      "n_fathers": 7,
+      "seed_success": 11,
+      "total_seeds": 156,
+      "good_seeds": 147
+    }
+  },
+  "all_attempted_crosses": {
+    "directional": {
+      "BxF": {
+        "mean_inter": [
+          0.6857142857142857,
+          59.542857142857144,
+          50.142857142857146
+        ],
+        "mean_intra": [
+          0.9,
+          143.9,
+          141.9
+        ],
+        "crossing_success_HC": 0.7619047619047619,
+        "total_seeds_HC": 0.41377941030477516,
+        "good_seeds_HC": 0.3533675626698883,
+        "conditional_good_fraction_HC": 0.8539998701472611,
+        "seed_count_per_success_HC": 0.5430854760250173,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 35,
+        "n_source_control_rows": 50
+      },
+      "BxJ": {
+        "mean_inter": [
+          0.4838709677419355,
+          20.322580645161292,
+          0.12903225806451613
+        ],
+        "mean_intra": [
+          0.9,
+          143.9,
+          141.9
+        ],
+        "crossing_success_HC": 0.5376344086021505,
+        "total_seeds_HC": 0.14122710663767402,
+        "good_seeds_HC": 0.0009093182386505716,
+        "conditional_good_fraction_HC": 0.006438694810787833,
+        "seed_count_per_success_HC": 0.26268241834607364,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 31,
+        "n_source_control_rows": 50
+      },
+      "BxS": {
+        "mean_inter": [
+          0.6470588235294118,
+          50.88235294117647,
+          0.35294117647058826
+        ],
+        "mean_intra": [
+          0.9,
+          143.9,
+          141.9
+        ],
+        "crossing_success_HC": 0.7189542483660131,
+        "total_seeds_HC": 0.353595225442505,
+        "good_seeds_HC": 0.002487252829250093,
+        "conditional_good_fraction_HC": 0.007034181036063009,
+        "seed_count_per_success_HC": 0.49181881357002966,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 17,
+        "n_source_control_rows": 50
+      },
+      "FxB": {
+        "mean_inter": [
+          0.017241379310344827,
+          0.3620689655172414,
+          0.3448275862068966
+        ],
+        "mean_intra": [
+          0.38181818181818183,
+          16.563636363636363,
+          14.945454545454545
+        ],
+        "crossing_success_HC": 0.0451559934318555,
+        "total_seeds_HC": 0.021859267951095804,
+        "good_seeds_HC": 0.02307240540313785,
+        "conditional_good_fraction_HC": 1.0554976248406907,
+        "seed_count_per_success_HC": 0.4840834248079034,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 58,
+        "n_source_control_rows": 55
+      },
+      "FxJ": {
+        "mean_inter": [
+          0.5,
+          12.3,
+          0.15
+        ],
+        "mean_intra": [
+          0.38181818181818183,
+          16.563636363636363,
+          14.945454545454545
+        ],
+        "crossing_success_HC": 1.3095238095238095,
+        "total_seeds_HC": 0.742590559824369,
+        "good_seeds_HC": 0.010036496350364963,
+        "conditional_good_fraction_HC": 0.0135155183668625,
+        "seed_count_per_success_HC": 0.5670691547749727,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 20,
+        "n_source_control_rows": 55
+      },
+      "FxS": {
+        "mean_inter": [
+          0.07142857142857142,
+          0.5714285714285714,
+          0
+        ],
+        "mean_intra": [
+          0.38181818181818183,
+          16.563636363636363,
+          14.945454545454545
+        ],
+        "crossing_success_HC": 0.18707482993197277,
+        "total_seeds_HC": 0.03449898071193351,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 0.18441273326015367,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 14,
+        "n_source_control_rows": 55
+      },
+      "JxB": {
+        "mean_inter": [
+          0.44,
+          3.92,
+          0
+        ],
+        "mean_intra": [
+          0.5384615384615384,
+          7.846153846153846,
+          5.846153846153846
+        ],
+        "crossing_success_HC": 0.8171428571428572,
+        "total_seeds_HC": 0.4996078431372549,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 0.6114081996434937,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 25,
+        "n_source_control_rows": 39
+      },
+      "JxF": {
+        "mean_inter": [
+          0.6,
+          7.8,
+          0
+        ],
+        "mean_intra": [
+          0.5384615384615384,
+          7.846153846153846,
+          5.846153846153846
+        ],
+        "crossing_success_HC": 1.1142857142857143,
+        "total_seeds_HC": 0.9941176470588236,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 0.8921568627450981,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 10,
+        "n_source_control_rows": 39
+      },
+      "JxS": {
+        "mean_inter": [
+          0.625,
+          9.625,
+          0.125
+        ],
+        "mean_intra": [
+          0.5384615384615384,
+          7.846153846153846,
+          5.846153846153846
+        ],
+        "crossing_success_HC": 1.1607142857142858,
+        "total_seeds_HC": 1.2267156862745099,
+        "good_seeds_HC": 0.02138157894736842,
+        "conditional_good_fraction_HC": 0.017429938482570063,
+        "seed_count_per_success_HC": 1.0568627450980392,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 8,
+        "n_source_control_rows": 39
+      },
+      "SxB": {
+        "mean_inter": [
+          0.4166666666666667,
+          8.083333333333334,
+          0
+        ],
+        "mean_intra": [
+          0.44,
+          6.24,
+          5.88
+        ],
+        "crossing_success_HC": 0.946969696969697,
+        "total_seeds_HC": 1.295405982905983,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 1.3679487179487182,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 12,
+        "n_source_control_rows": 25
+      },
+      "SxF": {
+        "mean_inter": [
+          0,
+          0,
+          0
+        ],
+        "mean_intra": [
+          0.44,
+          6.24,
+          5.88
+        ],
+        "crossing_success_HC": 0,
+        "total_seeds_HC": 0,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": null,
+        "seed_count_per_success_HC": null,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 5,
+        "n_source_control_rows": 25
+      },
+      "SxJ": {
+        "mean_inter": [
+          0.2222222222222222,
+          2.888888888888889,
+          0
+        ],
+        "mean_intra": [
+          0.44,
+          6.24,
+          5.88
+        ],
+        "crossing_success_HC": 0.505050505050505,
+        "total_seeds_HC": 0.46296296296296297,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 0.9166666666666666,
+        "n_paired_mother_batches": null,
+        "n_source_hybrid_rows": 9,
+        "n_source_control_rows": 25
+      }
+    },
+    "reciprocal_pairs": [
+      {
+        "A": "B",
+        "B": "F",
+        "total_seed_sign": 1,
+        "good_seed_sign": 1,
+        "crossing_success_sign": 1,
+        "log_total_contrast": 2.9407080123410054,
+        "log_good_contrast": 2.728871437060693,
+        "both_cumulative_zero": false,
+        "total_to_good_reversal": false,
+        "relative_upstream_A": 0.41377941030477516,
+        "relative_upstream_B": 0.021859267951095804,
+        "relative_conditional_A": 0.8539998701472611,
+        "relative_conditional_B": 1.0554976248406907,
+        "relative_cumulative_A": 0.3533675626698883,
+        "relative_cumulative_B": 0.023072405403137854,
+        "upstream_sign": 1,
+        "conditional_sign": -1,
+        "cumulative_sign": 1,
+        "opposing_components": true,
+        "cumulative_reversal": false,
+        "conditional_zero_either": false,
+        "cumulative_zero_either": false,
+        "log_upstream": 2.9407080123410054,
+        "log_conditional": -0.21183657528031272,
+        "log_cumulative": 2.728871437060693,
+        "mean_relative_cumulative": 0.18821998403651308,
+        "absolute_cumulative_difference": 0.3302951572667504,
+        "relative_cumulative_asymmetry": 0.8774178761025608
+      },
+      {
+        "A": "B",
+        "B": "J",
+        "total_seed_sign": -1,
+        "good_seed_sign": 1,
+        "crossing_success_sign": -1,
+        "log_total_contrast": -1.2634541969725268,
+        "log_good_contrast": null,
+        "both_cumulative_zero": false,
+        "total_to_good_reversal": true,
+        "relative_upstream_A": 0.14122710663767402,
+        "relative_upstream_B": 0.4996078431372549,
+        "relative_conditional_A": 0.006438694810787833,
+        "relative_conditional_B": 0,
+        "relative_cumulative_A": 0.0009093182386505715,
+        "relative_cumulative_B": 0,
+        "upstream_sign": -1,
+        "conditional_sign": 1,
+        "cumulative_sign": 1,
+        "opposing_components": true,
+        "cumulative_reversal": true,
+        "conditional_zero_either": true,
+        "cumulative_zero_either": true,
+        "log_upstream": -1.2634541969725268,
+        "log_conditional": null,
+        "log_cumulative": null,
+        "mean_relative_cumulative": 0.00045465911932528576,
+        "absolute_cumulative_difference": 0.0009093182386505715,
+        "relative_cumulative_asymmetry": 1
+      },
+      {
+        "A": "B",
+        "B": "S",
+        "total_seed_sign": -1,
+        "good_seed_sign": 1,
+        "crossing_success_sign": -1,
+        "log_total_contrast": -1.2984265973517053,
+        "log_good_contrast": null,
+        "both_cumulative_zero": false,
+        "total_to_good_reversal": true,
+        "relative_upstream_A": 0.353595225442505,
+        "relative_upstream_B": 1.295405982905983,
+        "relative_conditional_A": 0.007034181036063009,
+        "relative_conditional_B": 0,
+        "relative_cumulative_A": 0.0024872528292500928,
+        "relative_cumulative_B": 0,
+        "upstream_sign": -1,
+        "conditional_sign": 1,
+        "cumulative_sign": 1,
+        "opposing_components": true,
+        "cumulative_reversal": true,
+        "conditional_zero_either": true,
+        "cumulative_zero_either": true,
+        "log_upstream": -1.2984265973517053,
+        "log_conditional": null,
+        "log_cumulative": null,
+        "mean_relative_cumulative": 0.0012436264146250464,
+        "absolute_cumulative_difference": 0.0024872528292500928,
+        "relative_cumulative_asymmetry": 1
+      },
+      {
+        "A": "F",
+        "B": "J",
+        "total_seed_sign": -1,
+        "good_seed_sign": 1,
+        "crossing_success_sign": 1,
+        "log_total_contrast": -0.29171072752192717,
+        "log_good_contrast": null,
+        "both_cumulative_zero": false,
+        "total_to_good_reversal": true,
+        "relative_upstream_A": 0.742590559824369,
+        "relative_upstream_B": 0.9941176470588236,
+        "relative_conditional_A": 0.0135155183668625,
+        "relative_conditional_B": 0,
+        "relative_cumulative_A": 0.010036496350364963,
+        "relative_cumulative_B": 0,
+        "upstream_sign": -1,
+        "conditional_sign": 1,
+        "cumulative_sign": 1,
+        "opposing_components": true,
+        "cumulative_reversal": true,
+        "conditional_zero_either": true,
+        "cumulative_zero_either": true,
+        "log_upstream": -0.29171072752192717,
+        "log_conditional": null,
+        "log_cumulative": null,
+        "mean_relative_cumulative": 0.005018248175182482,
+        "absolute_cumulative_difference": 0.010036496350364963,
+        "relative_cumulative_asymmetry": 1
+      },
+      {
+        "A": "F",
+        "B": "S",
+        "total_seed_sign": 1,
+        "good_seed_sign": 0,
+        "crossing_success_sign": 1,
+        "log_total_contrast": null,
+        "log_good_contrast": null,
+        "both_cumulative_zero": true,
+        "total_to_good_reversal": false,
+        "conditional_profile_hold": "zero seed production direction"
+      },
+      {
+        "A": "J",
+        "B": "S",
+        "total_seed_sign": 1,
+        "good_seed_sign": 1,
+        "crossing_success_sign": 1,
+        "log_total_contrast": 0.9744486460471873,
+        "log_good_contrast": null,
+        "both_cumulative_zero": false,
+        "total_to_good_reversal": false,
+        "relative_upstream_A": 1.2267156862745099,
+        "relative_upstream_B": 0.46296296296296297,
+        "relative_conditional_A": 0.017429938482570063,
+        "relative_conditional_B": 0,
+        "relative_cumulative_A": 0.021381578947368425,
+        "relative_cumulative_B": 0,
+        "upstream_sign": 1,
+        "conditional_sign": 1,
+        "cumulative_sign": 1,
+        "opposing_components": false,
+        "cumulative_reversal": false,
+        "conditional_zero_either": true,
+        "cumulative_zero_either": true,
+        "log_upstream": 0.9744486460471873,
+        "log_conditional": null,
+        "log_cumulative": null,
+        "mean_relative_cumulative": 0.010690789473684213,
+        "absolute_cumulative_difference": 0.021381578947368425,
+        "relative_cumulative_asymmetry": 1
+      }
+    ],
+    "n_profiles": 6,
+    "n_strict_reversal": 3,
+    "n_opposing_components": 4,
+    "n_both_cumulative_zero": 1
+  },
+  "same_mother_batch": {
+    "directional": {
+      "BxF": {
+        "mean_inter": [
+          0.6964285714285714,
+          69.28571428571429,
+          56.92857142857143
+        ],
+        "mean_intra": [
+          0.9583333333333333,
+          141.6845238095238,
+          141.08333333333334
+        ],
+        "crossing_success_HC": 0.7267080745341615,
+        "total_seeds_HC": 0.48901398983321437,
+        "good_seeds_HC": 0.40351025229938403,
+        "conditional_good_fraction_HC": 0.8251507332888519,
+        "seed_count_per_success_HC": 0.6729166868645087,
+        "n_paired_mother_batches": 14,
+        "n_source_hybrid_rows": 35,
+        "n_source_control_rows": 50
+      },
+      "BxJ": {
+        "mean_inter": [
+          0.6,
+          14.25,
+          0.25
+        ],
+        "mean_intra": [
+          0.8416666666666668,
+          146.55,
+          144.65
+        ],
+        "crossing_success_HC": 0.7128712871287127,
+        "total_seeds_HC": 0.09723643807574206,
+        "good_seeds_HC": 0.0017283097131005876,
+        "conditional_good_fraction_HC": 0.017774300944202886,
+        "seed_count_per_success_HC": 0.13640111452291598,
+        "n_paired_mother_batches": 10,
+        "n_source_hybrid_rows": 31,
+        "n_source_control_rows": 50
+      },
+      "BxS": {
+        "mean_inter": [
+          0.5,
+          77,
+          0
+        ],
+        "mean_intra": [
+          1,
+          207,
+          202
+        ],
+        "crossing_success_HC": 0.5,
+        "total_seeds_HC": 0.3719806763285024,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 0.7439613526570048,
+        "n_paired_mother_batches": 1,
+        "n_source_hybrid_rows": 17,
+        "n_source_control_rows": 50
+      },
+      "FxB": {
+        "mean_inter": [
+          0.09090909090909091,
+          1.9090909090909092,
+          1.8181818181818181
+        ],
+        "mean_intra": [
+          0.2787878787878788,
+          12.681818181818182,
+          11.643939393939393
+        ],
+        "crossing_success_HC": 0.32608695652173914,
+        "total_seeds_HC": 0.15053763440860216,
+        "good_seeds_HC": 0.1561483409238777,
+        "conditional_good_fraction_HC": 1.0372711218514732,
+        "seed_count_per_success_HC": 0.46164874551971335,
+        "n_paired_mother_batches": 11,
+        "n_source_hybrid_rows": 58,
+        "n_source_control_rows": 55
+      },
+      "FxJ": {
+        "mean_inter": [
+          0.3333333333333333,
+          4.814814814814814,
+          0.05555555555555555
+        ],
+        "mean_intra": [
+          0.5092592592592592,
+          23.39814814814815,
+          21.73148148148148
+        ],
+        "crossing_success_HC": 0.6545454545454547,
+        "total_seeds_HC": 0.20577760189948552,
+        "good_seeds_HC": 0.0025564550489987218,
+        "conditional_good_fraction_HC": 0.012423388286191866,
+        "seed_count_per_success_HC": 0.31438244734643617,
+        "n_paired_mother_batches": 9,
+        "n_source_hybrid_rows": 20,
+        "n_source_control_rows": 55
+      },
+      "FxS": {
+        "mean_inter": [
+          0.08333333333333333,
+          0.6666666666666666,
+          0
+        ],
+        "mean_intra": [
+          0.24583333333333335,
+          9.979166666666666,
+          9.416666666666666
+        ],
+        "crossing_success_HC": 0.3389830508474576,
+        "total_seeds_HC": 0.06680584551148225,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 0.19707724425887269,
+        "n_paired_mother_batches": 4,
+        "n_source_hybrid_rows": 14,
+        "n_source_control_rows": 55
+      },
+      "JxB": {
+        "mean_inter": [
+          0.37121212121212116,
+          2.909090909090909,
+          0
+        ],
+        "mean_intra": [
+          0.6060606060606061,
+          7.378787878787879,
+          5.366666666666667
+        ],
+        "crossing_success_HC": 0.6124999999999999,
+        "total_seeds_HC": 0.3942505133470226,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 0.643674307505343,
+        "n_paired_mother_batches": 11,
+        "n_source_hybrid_rows": 25,
+        "n_source_control_rows": 39
+      },
+      "JxF": {
+        "mean_inter": [
+          0.6428571428571429,
+          6.642857142857143,
+          0
+        ],
+        "mean_intra": [
+          0.6666666666666667,
+          9.690476190476192,
+          6.814285714285715
+        ],
+        "crossing_success_HC": 0.9642857142857143,
+        "total_seeds_HC": 0.6855036855036855,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 0.7108927108927109,
+        "n_paired_mother_batches": 7,
+        "n_source_hybrid_rows": 10,
+        "n_source_control_rows": 39
+      },
+      "JxS": {
+        "mean_inter": [
+          0.5833333333333333,
+          8.75,
+          0.25
+        ],
+        "mean_intra": [
+          0.45833333333333326,
+          8.416666666666668,
+          6.791666666666667
+        ],
+        "crossing_success_HC": 1.2727272727272727,
+        "total_seeds_HC": 1.0396039603960394,
+        "good_seeds_HC": 0.03680981595092024,
+        "conditional_good_fraction_HC": 0.035407537248028045,
+        "seed_count_per_success_HC": 0.8168316831683167,
+        "n_paired_mother_batches": 4,
+        "n_source_hybrid_rows": 8,
+        "n_source_control_rows": 39
+      },
+      "SxB": {
+        "mean_inter": [
+          0.45,
+          9.2,
+          0
+        ],
+        "mean_intra": [
+          0.5166666666666667,
+          8.633333333333333,
+          8.4
+        ],
+        "crossing_success_HC": 0.8709677419354838,
+        "total_seeds_HC": 1.0656370656370655,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 1.2235092235092235,
+        "n_paired_mother_batches": 5,
+        "n_source_hybrid_rows": 12,
+        "n_source_control_rows": 25
+      },
+      "SxF": {
+        "mean_inter": [
+          0,
+          0,
+          0
+        ],
+        "mean_intra": [
+          0.3611111111111111,
+          6.888888888888889,
+          6.722222222222222
+        ],
+        "crossing_success_HC": 0,
+        "total_seeds_HC": 0,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": null,
+        "seed_count_per_success_HC": null,
+        "n_paired_mother_batches": 3,
+        "n_source_hybrid_rows": 5,
+        "n_source_control_rows": 25
+      },
+      "SxJ": {
+        "mean_inter": [
+          0.25,
+          2.5,
+          0
+        ],
+        "mean_intra": [
+          0.27777777777777773,
+          2.222222222222222,
+          2
+        ],
+        "crossing_success_HC": 0.9000000000000001,
+        "total_seeds_HC": 1.1250000000000002,
+        "good_seeds_HC": 0,
+        "conditional_good_fraction_HC": 0,
+        "seed_count_per_success_HC": 1.25,
+        "n_paired_mother_batches": 3,
+        "n_source_hybrid_rows": 9,
+        "n_source_control_rows": 25
+      }
+    },
+    "reciprocal_pairs": [
+      {
+        "A": "B",
+        "B": "F",
+        "total_seed_sign": 1,
+        "good_seed_sign": 1,
+        "crossing_success_sign": 1,
+        "log_total_contrast": 1.1781779826873788,
+        "log_good_contrast": 0.9493954370264259,
+        "both_cumulative_zero": false,
+        "total_to_good_reversal": false,
+        "relative_upstream_A": 0.48901398983321437,
+        "relative_upstream_B": 0.15053763440860216,
+        "relative_conditional_A": 0.8251507332888519,
+        "relative_conditional_B": 1.0372711218514732,
+        "relative_cumulative_A": 0.40351025229938403,
+        "relative_cumulative_B": 0.1561483409238777,
+        "upstream_sign": 1,
+        "conditional_sign": -1,
+        "cumulative_sign": 1,
+        "opposing_components": true,
+        "cumulative_reversal": false,
+        "conditional_zero_either": false,
+        "cumulative_zero_either": false,
+        "log_upstream": 1.1781779826873788,
+        "log_conditional": -0.22878254566095288,
+        "log_cumulative": 0.9493954370264259,
+        "mean_relative_cumulative": 0.27982929661163086,
+        "absolute_cumulative_difference": 0.24736191137550634,
+        "relative_cumulative_asymmetry": 0.4419871585476175
+      },
+      {
+        "A": "B",
+        "B": "J",
+        "total_seed_sign": -1,
+        "good_seed_sign": 1,
+        "crossing_success_sign": 1,
+        "log_total_contrast": -1.3998410093874338,
+        "log_good_contrast": null,
+        "both_cumulative_zero": false,
+        "total_to_good_reversal": true,
+        "relative_upstream_A": 0.09723643807574206,
+        "relative_upstream_B": 0.3942505133470226,
+        "relative_conditional_A": 0.017774300944202886,
+        "relative_conditional_B": 0,
+        "relative_cumulative_A": 0.0017283097131005876,
+        "relative_cumulative_B": 0,
+        "upstream_sign": -1,
+        "conditional_sign": 1,
+        "cumulative_sign": 1,
+        "opposing_components": true,
+        "cumulative_reversal": true,
+        "conditional_zero_either": true,
+        "cumulative_zero_either": true,
+        "log_upstream": -1.3998410093874338,
+        "log_conditional": null,
+        "log_cumulative": null,
+        "mean_relative_cumulative": 0.0008641548565502938,
+        "absolute_cumulative_difference": 0.0017283097131005876,
+        "relative_cumulative_asymmetry": 1
+      },
+      {
+        "A": "B",
+        "B": "S",
+        "total_seed_sign": -1,
+        "good_seed_sign": 0,
+        "crossing_success_sign": -1,
+        "log_total_contrast": -1.0524861754292973,
+        "log_good_contrast": null,
+        "both_cumulative_zero": true,
+        "total_to_good_reversal": false,
+        "relative_upstream_A": 0.3719806763285024,
+        "relative_upstream_B": 1.0656370656370655,
+        "relative_conditional_A": 0,
+        "relative_conditional_B": 0,
+        "relative_cumulative_A": 0,
+        "relative_cumulative_B": 0,
+        "upstream_sign": -1,
+        "conditional_sign": 0,
+        "cumulative_sign": 0,
+        "opposing_components": false,
+        "cumulative_reversal": false,
+        "conditional_zero_either": true,
+        "cumulative_zero_either": true,
+        "log_upstream": -1.0524861754292973,
+        "log_conditional": null,
+        "log_cumulative": null,
+        "mean_relative_cumulative": 0,
+        "absolute_cumulative_difference": 0,
+        "relative_cumulative_asymmetry": null
+      },
+      {
+        "A": "F",
+        "B": "J",
+        "total_seed_sign": -1,
+        "good_seed_sign": 1,
+        "crossing_success_sign": -1,
+        "log_total_contrast": -1.203357892191492,
+        "log_good_contrast": null,
+        "both_cumulative_zero": false,
+        "total_to_good_reversal": true,
+        "relative_upstream_A": 0.20577760189948552,
+        "relative_upstream_B": 0.6855036855036855,
+        "relative_conditional_A": 0.012423388286191866,
+        "relative_conditional_B": 0,
+        "relative_cumulative_A": 0.0025564550489987213,
+        "relative_cumulative_B": 0,
+        "upstream_sign": -1,
+        "conditional_sign": 1,
+        "cumulative_sign": 1,
+        "opposing_components": true,
+        "cumulative_reversal": true,
+        "conditional_zero_either": true,
+        "cumulative_zero_either": true,
+        "log_upstream": -1.203357892191492,
+        "log_conditional": null,
+        "log_cumulative": null,
+        "mean_relative_cumulative": 0.0012782275244993607,
+        "absolute_cumulative_difference": 0.0025564550489987213,
+        "relative_cumulative_asymmetry": 1
+      },
+      {
+        "A": "F",
+        "B": "S",
+        "total_seed_sign": 1,
+        "good_seed_sign": 0,
+        "crossing_success_sign": 1,
+        "log_total_contrast": null,
+        "log_good_contrast": null,
+        "both_cumulative_zero": true,
+        "total_to_good_reversal": false,
+        "conditional_profile_hold": "zero seed production direction"
+      },
+      {
+        "A": "J",
+        "B": "S",
+        "total_seed_sign": -1,
+        "good_seed_sign": 1,
+        "crossing_success_sign": 1,
+        "log_total_contrast": -0.07894320234011992,
+        "log_good_contrast": null,
+        "both_cumulative_zero": false,
+        "total_to_good_reversal": true,
+        "relative_upstream_A": 1.0396039603960394,
+        "relative_upstream_B": 1.1250000000000002,
+        "relative_conditional_A": 0.035407537248028045,
+        "relative_conditional_B": 0,
+        "relative_cumulative_A": 0.03680981595092024,
+        "relative_cumulative_B": 0,
+        "upstream_sign": -1,
+        "conditional_sign": 1,
+        "cumulative_sign": 1,
+        "opposing_components": true,
+        "cumulative_reversal": true,
+        "conditional_zero_either": true,
+        "cumulative_zero_either": true,
+        "log_upstream": -0.07894320234011992,
+        "log_conditional": null,
+        "log_cumulative": null,
+        "mean_relative_cumulative": 0.01840490797546012,
+        "absolute_cumulative_difference": 0.03680981595092024,
+        "relative_cumulative_asymmetry": 1
+      }
+    ],
+    "n_profiles": 6,
+    "n_strict_reversal": 3,
+    "n_opposing_components": 4,
+    "n_both_cumulative_zero": 2
+  },
+  "scope": "Farnitano & Sweigart 2023 Eunanus, original crossing data. All observed zero-seed pollinations included, visual good seeds not proven germination. Exclude F1 hybrid-parent rows from parental cross comparison. Aggregate all attempts and same mother+batch within-species reference sensitivity, equal maternal-batch means. If no seeds produced conditional viable fraction undefined, do not set to zero. No pseudocount, no sampling significance, shared taxa and parental plants. Distinguish absolute yield asymmetry from relative H/C; cumulative relative yield exact for same cohort, not population gene flow. Previously established inviability/asymmetry not new discovery."
+}
