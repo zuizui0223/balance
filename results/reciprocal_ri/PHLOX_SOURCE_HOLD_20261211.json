@@ -1,0 +1,206 @@
+{
+  "provenance": {
+    "run": 48658684077,
+    "head": "0cc61f56dc253b2a82f15b426ceb8f9fd5eff2c7",
+    "artifacts": [
+      {
+        "id": 16461452792,
+        "name": "yield-source-phlox",
+        "digest": "sha256:f3a1618b0b2782293db7636c41b3d13a4c9f27bd23673841837b228752d447cb"
+      },
+      {
+        "id": 16460792743,
+        "name": "yield-source-frayer",
+        "digest": "sha256:6c3cd1dad78db401f5b8cdf19735785216860a79dbac8951d3f84db4448ca19b"
+      }
+    ]
+  },
+  "doi": "10.5061/dryad.fttdz091s",
+  "official_files": {
+    "Corollas.csv": {
+      "size": 6251,
+      "algorithm": "sha256",
+      "digest": "b54abb25848b2d9b3166b3963ae0118d05578c63172851c2b10d2250569bf4b8",
+      "id": "3485867"
+    },
+    "IDs_batch1.csv": {
+      "size": 1580,
+      "algorithm": "sha256",
+      "digest": "a687da4ba86808f338bf08efcac4392f5f9106aaf8d7cff94d460d94218545ea",
+      "id": "3485854"
+    },
+    "IDs_batch2.csv": {
+      "size": 2149,
+      "algorithm": "sha256",
+      "digest": "5317b825742adada585d3568de2cbaca098c30b82469e929d3ea993453282fa4",
+      "id": "3485856"
+    },
+    "IDs_batch3.csv": {
+      "size": 1402,
+      "algorithm": "sha256",
+      "digest": "c349d256fb487925bec51cd900f73f69cfb81218fb5184a18fb3f98f117e5fc3",
+      "id": "3485858"
+    },
+    "IDs_batch4.csv": {
+      "size": 2136,
+      "algorithm": "sha256",
+      "digest": "0521be53f42d80c373fcc6599ea01f929336c08d858ab9ccd5664bb657391751",
+      "id": "3485855"
+    },
+    "ids.csv": {
+      "size": 1418,
+      "algorithm": "sha256",
+      "digest": "df7800cecb5bff6810b4d9d86a1fe8118384cb6078bca2d24ee45685bffbd99a",
+      "id": "3485857"
+    },
+    "Pollen_Size_Measurements.csv": {
+      "size": 120895,
+      "algorithm": "sha256",
+      "digest": "d34f82174324d3e4d44a311a7f412955750250f89c6bea6ae8a8aa6dfa5d14ad",
+      "id": "3485861"
+    },
+    "README.md": {
+      "size": 6542,
+      "algorithm": "sha256",
+      "digest": "7ededd91915d034d2e08fe42868a0df4873b6e694ca3b65b15b209300d821c12",
+      "id": "3492393"
+    },
+    "Results_batch1.csv": {
+      "size": 7729,
+      "algorithm": "sha256",
+      "digest": "b1cb502017a513970db72fc28bc705d11e972907fda32776cdf92adc12436555",
+      "id": "3485859"
+    },
+    "Results_batch2.csv": {
+      "size": 16406,
+      "algorithm": "sha256",
+      "digest": "38adb22dc9e8e7004d4ce65431ee67355e84a55ddc4a5bacd1e7465aa2d05773",
+      "id": "3485863"
+    },
+    "Results_batch3.csv": {
+      "size": 8256,
+      "algorithm": "sha256",
+      "digest": "9b59767690fabcf5fa979025fa42da26f12814aa72b7195dd28af8a510580421",
+      "id": "3485862"
+    },
+    "Results_batch4.csv": {
+      "size": 13983,
+      "algorithm": "sha256",
+      "digest": "3720ab353dd28093d1295c6ea7394149e88e12c73f4bebd06c347e6f91ab4d2f",
+      "id": "3485865"
+    },
+    "Seed_Set_20231116.csv": {
+      "size": 9531,
+      "algorithm": "sha256",
+      "digest": "c7e53f007bcfba89abdee4f484d6085adaa109970de67bba086cfc9849fc11c9",
+      "id": "3485860"
+    },
+    "Sides.csv": {
+      "size": 7380,
+      "algorithm": "sha256",
+      "digest": "028416552eda914bf2799eaf5c989d6b0adb8c5e9117e5c8e32950cb2bc78208",
+      "id": "3485866"
+    },
+    "Styles.csv": {
+      "size": 7247,
+      "algorithm": "sha256",
+      "digest": "3d73b28c4a20a5f544eaed93eb7cbc13262d122bf8c105350dc026d96de070f0",
+      "id": "3485864"
+    }
+  },
+  "attempts": [],
+  "mirrors": [],
+  "downloads": [
+    {
+      "name": "Corollas.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485867",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "IDs_batch1.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485854",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "IDs_batch2.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485856",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "IDs_batch3.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485858",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "IDs_batch4.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485855",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "ids.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485857",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Pollen_Size_Measurements.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485861",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "README.md",
+      "url": "https://datadryad.org/downloads/file_stream/3492393",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Results_batch1.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485859",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Results_batch2.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485863",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Results_batch3.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485862",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Results_batch4.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485865",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Seed_Set_20231116.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485860",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Sides.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485866",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Styles.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3485864",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "all_expected_authenticated": false
+}

@@ -1,0 +1,11 @@
+A,B,style_group,RI_A,RI_B
+DIV,PIL,same,0.670,0.909
+GLA,PAN,same,0.686,0.415
+GLA,MAC,same,0.365,0.262
+MAC,PAN,same,1.000,0.871
+DIV,GLA,different,0.368,1.000
+DIV,MAC,different,0.916,1.000
+DIV,PAN,different,0.876,1.000
+PIL,GLA,different,0.377,1.000
+PIL,PAN,different,0.750,1.000
+PIL,MAC,different,1.000,1.000

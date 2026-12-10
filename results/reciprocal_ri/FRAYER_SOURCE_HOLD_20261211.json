@@ -1,0 +1,62 @@
+{
+  "provenance": {
+    "run": 48658684077,
+    "head": "0cc61f56dc253b2a82f15b426ceb8f9fd5eff2c7",
+    "artifacts": [
+      {
+        "id": 16461452792,
+        "name": "yield-source-phlox",
+        "digest": "sha256:f3a1618b0b2782293db7636c41b3d13a4c9f27bd23673841837b228752d447cb"
+      },
+      {
+        "id": 16460792743,
+        "name": "yield-source-frayer",
+        "digest": "sha256:6c3cd1dad78db401f5b8cdf19735785216860a79dbac8951d3f84db4448ca19b"
+      }
+    ]
+  },
+  "doi": "10.5061/dryad.xsj3tx9tr",
+  "official_files": {
+    "corallinusXdecorus_crosses.xlsx": {
+      "size": 15311,
+      "algorithm": "sha256",
+      "digest": "2b5ec57430c8f1dde39558d054705ad6a7de2a7b267493abb4b46381eea750e9",
+      "id": "4626844"
+    },
+    "heat_map_data.csv": {
+      "size": 253143,
+      "algorithm": "sha256",
+      "digest": "11668a7f97ed67b10bc2ea824e987fd29c856ffc6ee507c8dfdfb8bae15facb9",
+      "id": "4626842"
+    },
+    "README.md": {
+      "size": 6004,
+      "algorithm": "sha256",
+      "digest": "71d00d95e8e2b134608d3e1c4e5271c5f6d00be4db301266ad340fd20d7da121",
+      "id": "4626855"
+    }
+  },
+  "attempts": [],
+  "mirrors": [],
+  "downloads": [
+    {
+      "name": "corallinusXdecorus_crosses.xlsx",
+      "url": "https://datadryad.org/downloads/file_stream/4626844",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "heat_map_data.csv",
+      "url": "https://datadryad.org/downloads/file_stream/4626842",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "README.md",
+      "url": "https://datadryad.org/downloads/file_stream/4626855",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "all_expected_authenticated": false
+}

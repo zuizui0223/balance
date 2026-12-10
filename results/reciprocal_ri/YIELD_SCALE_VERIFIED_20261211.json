@@ -1,0 +1,515 @@
+{
+  "provenance": {
+    "run": 48659239057,
+    "head": "1a37181f0cfef9d52511214b18d01f16b1639bbf",
+    "artifacts": [
+      {
+        "id": 16460973203,
+        "name": "yield-scale",
+        "digest": "sha256:f9e47e0105ebf0a48381a12b0df8737469529b83a812435ed7a154422be9d5f1"
+      },
+      {
+        "id": 16460058962,
+        "name": "clarkia-source",
+        "digest": "sha256:12e8f61101f0c0c7ca2cd381cb41429fd92941ae8ec24cc72ee8ac8b11a784bf"
+      }
+    ],
+    "job": 149555358410
+  },
+  "phlox": {
+    "source": "Feller et al. 2024, DOI 10.1093/evolut/qpae128, Table 2",
+    "groups": {
+      "same": {
+        "n": 4,
+        "best": 0.3161913733146327,
+        "worst": 0.174777505555204,
+        "mean": 0.24548443943491835,
+        "absolute_gap": 0.14141386775942874,
+        "relative_asymmetry": 0.5260120643637404,
+        "n_both_zero": 0
+      },
+      "different": {
+        "n": 6,
+        "best": 0.1945362815121532,
+        "worst": 0,
+        "mean": 0.0972681407560766,
+        "absolute_gap": 0.1945362815121532,
+        "relative_asymmetry": 1,
+        "n_both_zero": 1
+      }
+    },
+    "different_minus_same": {
+      "best": -0.12165509180247952,
+      "worst": -0.174777505555204,
+      "mean": -0.14821629867884176,
+      "absolute_gap": 0.053122413752724446
+    },
+    "leave_node_out": [
+      {
+        "removed": "DIV",
+        "same": {
+          "n": 3,
+          "best": 0.35572023427978977,
+          "worst": 0.2171470285349289,
+          "mean": 0.2864336314073593,
+          "absolute_gap": 0.13857320574486087,
+          "relative_asymmetry": 0.49758271923435404,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 3,
+          "best": 0.19842998927966246,
+          "worst": 0,
+          "mean": 0.09921499463983123,
+          "absolute_gap": 0.19842998927966246,
+          "relative_asymmetry": 1,
+          "n_both_zero": 1
+        },
+        "difference": {
+          "best": -0.1572902450001273,
+          "worst": -0.2171470285349289,
+          "mean": -0.18721863676752803,
+          "absolute_gap": 0.05985678353480159
+        }
+      },
+      {
+        "removed": "GLA",
+        "same": {
+          "n": 2,
+          "best": 0.13327593876917462,
+          "worst": 0.02383446830801466,
+          "mean": 0.07855520353859465,
+          "absolute_gap": 0.10944147046115998,
+          "relative_asymmetry": 0.8056500498759496,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 4,
+          "best": 0.0631991399993768,
+          "worst": 0,
+          "mean": 0.0315995699996884,
+          "absolute_gap": 0.0631991399993768,
+          "relative_asymmetry": 1,
+          "n_both_zero": 1
+        },
+        "difference": {
+          "best": -0.07007679876979782,
+          "worst": -0.02383446830801466,
+          "mean": -0.04695563353890624,
+          "absolute_gap": -0.04624233046178318
+        }
+      },
+      {
+        "removed": "MAC",
+        "same": {
+          "n": 2,
+          "best": 0.3055161761283087,
+          "worst": 0.11695427850967538,
+          "mean": 0.21123522731899202,
+          "absolute_gap": 0.18856189761863335,
+          "relative_asymmetry": 0.49507840960809374,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 4,
+          "best": 0.2808440882390022,
+          "worst": 0,
+          "mean": 0.1404220441195011,
+          "absolute_gap": 0.2808440882390022,
+          "relative_asymmetry": 1,
+          "n_both_zero": 0
+        },
+        "difference": {
+          "best": -0.024672087889306527,
+          "worst": -0.11695427850967538,
+          "mean": -0.07081318319949093,
+          "absolute_gap": 0.09228219062036885
+        }
+      },
+      {
+        "removed": "PAN",
+        "same": {
+          "n": 2,
+          "best": 0.3911954221509438,
+          "worst": 0.2564352009087473,
+          "mean": 0.3238153115298455,
+          "absolute_gap": 0.1347602212421965,
+          "relative_asymmetry": 0.36259576899533663,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 4,
+          "best": 0.2395656162980805,
+          "worst": 0,
+          "mean": 0.11978280814904026,
+          "absolute_gap": 0.2395656162980805,
+          "relative_asymmetry": 1,
+          "n_both_zero": 1
+        },
+        "difference": {
+          "best": -0.15162980585286326,
+          "worst": -0.2564352009087473,
+          "mean": -0.20403250338080525,
+          "absolute_gap": 0.10480539505588402
+        }
+      },
+      {
+        "removed": "PIL",
+        "same": {
+          "n": 3,
+          "best": 0.35572023427978977,
+          "worst": 0.2171470285349289,
+          "mean": 0.2864336314073593,
+          "absolute_gap": 0.13857320574486087,
+          "relative_asymmetry": 0.49758271923435404,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 3,
+          "best": 0.19064257374464388,
+          "worst": 0,
+          "mean": 0.09532128687232194,
+          "absolute_gap": 0.19064257374464388,
+          "relative_asymmetry": 1,
+          "n_both_zero": 0
+        },
+        "difference": {
+          "best": -0.1650776605351459,
+          "worst": -0.2171470285349289,
+          "mean": -0.19111234453503734,
+          "absolute_gap": 0.05206936799978301
+        }
+      }
+    ],
+    "node_deletion_direction_counts": {
+      "best": 5,
+      "worst": 5,
+      "mean": 5,
+      "absolute_gap": 4
+    },
+    "rounded_bounds": {
+      "groups": {
+        "same": {
+          "best": [
+            0.3157486361582957,
+            0.31663441494230765
+          ],
+          "worst": [
+            0.17448687434973445,
+            0.17513083878595387
+          ],
+          "mean": [
+            0.24511775525401508,
+            0.24588262686413076
+          ],
+          "absolute_gap": [
+            0.14061779737234184,
+            0.14214754059257323
+          ]
+        },
+        "different": {
+          "best": [
+            0.1942122499963298,
+            0.19490219908559733
+          ],
+          "worst": [
+            0,
+            0.00025006251562887966
+          ],
+          "mean": [
+            0.0971061249981649,
+            0.0975761308006131
+          ],
+          "absolute_gap": [
+            0.19400386456663907,
+            0.19490219908559733
+          ]
+        }
+      },
+      "different_minus_same": {
+        "best": [
+          -0.12242216494597785,
+          -0.12084643707269835
+        ],
+        "worst": [
+          -0.17513083878595387,
+          -0.17423681183410558
+        ],
+        "mean": [
+          -0.14877650186596586,
+          -0.14754162445340196
+        ],
+        "absolute_gap": [
+          0.05185632397406584,
+          0.05428440171325549
+        ]
+      },
+      "scope": "Deterministic printed-rounding sensitivity, not sampling CI."
+    },
+    "scope": "Published rounded RI4A summaries, not raw file fit. Exact inverse (1-R)/(1+R). Cross types share species. No confidence intervals or causal effect from these five taxa; original authors reported mechanical barrier."
+  },
+  "arabis": {
+    "all_available_shared_parental_mean": {
+      "groups": {
+        "same": {
+          "n": 6,
+          "best": 1.0218479766817385,
+          "worst": 0.8696797009198856,
+          "mean": 0.945763838800812,
+          "absolute_gap": 0.15216827576185288,
+          "relative_asymmetry": 0.07903063138152652,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 9,
+          "best": 0.12761040990278216,
+          "worst": 0.016426055926023222,
+          "mean": 0.0720182329144027,
+          "absolute_gap": 0.11118435397675894,
+          "relative_asymmetry": 0.784820261312231,
+          "n_both_zero": 0
+        }
+      },
+      "different_minus_same": {
+        "best": -0.8942375667789564,
+        "worst": -0.8532536449938624,
+        "mean": -0.8737456058864094,
+        "absolute_gap": -0.04098392178509394
+      },
+      "node_deletion_direction_counts": {
+        "best": 6,
+        "worst": 6,
+        "mean": 6,
+        "absolute_gap": 5
+      },
+      "both_directions_decline": {
+        "same": 1,
+        "different": 9
+      },
+      "upstream_groups": {
+        "same": {
+          "n": 6,
+          "best": 0.9975255163259713,
+          "worst": 0.8513032557322897,
+          "mean": 0.9244143860291305,
+          "absolute_gap": 0.1462222605936816,
+          "relative_asymmetry": 0.0803119400775146,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 9,
+          "best": 0.9679485864680969,
+          "worst": 0.8263383191884154,
+          "mean": 0.8971434528282561,
+          "absolute_gap": 0.14161026727968148,
+          "relative_asymmetry": 0.0833312575665625,
+          "n_both_zero": 0
+        }
+      },
+      "label_reference_tail": {
+        "best": 0.1,
+        "worst": 0.1,
+        "mean": 0.1,
+        "absolute_gap": 0.3
+      }
+    },
+    "all_available_own_maternal": {
+      "groups": {
+        "same": {
+          "n": 6,
+          "best": 1.0501026635042798,
+          "worst": 0.8499272605333341,
+          "mean": 0.950014962018807,
+          "absolute_gap": 0.20017540297094574,
+          "relative_asymmetry": 0.10349218919517118,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 9,
+          "best": 0.1355520084031543,
+          "worst": 0.016569322150559587,
+          "mean": 0.07606066527685694,
+          "absolute_gap": 0.1189826862525947,
+          "relative_asymmetry": 0.7808522907163786,
+          "n_both_zero": 0
+        }
+      },
+      "different_minus_same": {
+        "best": -0.9145506551011255,
+        "worst": -0.8333579383827745,
+        "mean": -0.87395429674195,
+        "absolute_gap": -0.08119271671835104
+      },
+      "node_deletion_direction_counts": {
+        "best": 6,
+        "worst": 6,
+        "mean": 6,
+        "absolute_gap": 5
+      },
+      "both_directions_decline": {
+        "same": 0,
+        "different": 9
+      },
+      "upstream_groups": {
+        "same": {
+          "n": 6,
+          "best": 0.9975255163259713,
+          "worst": 0.8513032557322897,
+          "mean": 0.9244143860291305,
+          "absolute_gap": 0.1462222605936816,
+          "relative_asymmetry": 0.0803119400775146,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 9,
+          "best": 0.9679485864680969,
+          "worst": 0.8263383191884154,
+          "mean": 0.8971434528282561,
+          "absolute_gap": 0.14161026727968148,
+          "relative_asymmetry": 0.0833312575665625,
+          "n_both_zero": 0
+        }
+      },
+      "label_reference_tail": {
+        "best": 0.1,
+        "worst": 0.1,
+        "mean": 0.1,
+        "absolute_gap": 0.2
+      }
+    },
+    "matched_complete_shared_parental_mean": {
+      "groups": {
+        "same": {
+          "n": 6,
+          "best": 1.115132585036688,
+          "worst": 0.9257985780561848,
+          "mean": 1.0204655815464363,
+          "absolute_gap": 0.18933400698050312,
+          "relative_asymmetry": 0.09157517214285116,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 9,
+          "best": 0.1288802194204419,
+          "worst": 0.01632503134035801,
+          "mean": 0.07260262538039995,
+          "absolute_gap": 0.11255518808008388,
+          "relative_asymmetry": 0.7758893297202486,
+          "n_both_zero": 0
+        }
+      },
+      "different_minus_same": {
+        "best": -0.9862523656162461,
+        "worst": -0.9094735467158268,
+        "mean": -0.9478629561660363,
+        "absolute_gap": -0.07677881890041924
+      },
+      "node_deletion_direction_counts": {
+        "best": 6,
+        "worst": 6,
+        "mean": 6,
+        "absolute_gap": 6
+      },
+      "both_directions_decline": {
+        "same": 1,
+        "different": 9
+      },
+      "upstream_groups": {
+        "same": {
+          "n": 6,
+          "best": 1.1039190353754114,
+          "worst": 0.9049437202050751,
+          "mean": 1.0044313777902432,
+          "absolute_gap": 0.19897531517033637,
+          "relative_asymmetry": 0.09657467586533544,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 9,
+          "best": 1.0058792366076947,
+          "worst": 0.8516393835763842,
+          "mean": 0.9287593100920395,
+          "absolute_gap": 0.1542398530313104,
+          "relative_asymmetry": 0.0851990436773192,
+          "n_both_zero": 0
+        }
+      },
+      "label_reference_tail": {
+        "best": 0.1,
+        "worst": 0.1,
+        "mean": 0.1,
+        "absolute_gap": 0.1
+      }
+    },
+    "matched_complete_own_maternal": {
+      "groups": {
+        "same": {
+          "n": 6,
+          "best": 1.0970534434391814,
+          "worst": 0.9467025204344371,
+          "mean": 1.0218779819368091,
+          "absolute_gap": 0.1503509230047442,
+          "relative_asymmetry": 0.07370195238308988,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 9,
+          "best": 0.13743323989072326,
+          "worst": 0.015919303433632223,
+          "mean": 0.07667627166217773,
+          "absolute_gap": 0.12151393645709102,
+          "relative_asymmetry": 0.7887692749184011,
+          "n_both_zero": 0
+        }
+      },
+      "different_minus_same": {
+        "best": -0.9596202035484582,
+        "worst": -0.9307832170008049,
+        "mean": -0.9452017102746314,
+        "absolute_gap": -0.02883698654765318
+      },
+      "node_deletion_direction_counts": {
+        "best": 6,
+        "worst": 6,
+        "mean": 6,
+        "absolute_gap": 5
+      },
+      "both_directions_decline": {
+        "same": 0,
+        "different": 9
+      },
+      "upstream_groups": {
+        "same": {
+          "n": 6,
+          "best": 1.1039190353754114,
+          "worst": 0.9049437202050751,
+          "mean": 1.0044313777902432,
+          "absolute_gap": 0.19897531517033637,
+          "relative_asymmetry": 0.09657467586533544,
+          "n_both_zero": 0
+        },
+        "different": {
+          "n": 9,
+          "best": 1.0058792366076947,
+          "worst": 0.8516393835763842,
+          "mean": 0.9287593100920395,
+          "absolute_gap": 0.1542398530313104,
+          "relative_asymmetry": 0.0851990436773192,
+          "n_both_zero": 0
+        }
+      },
+      "label_reference_tail": {
+        "best": 0.1,
+        "worst": 0.1,
+        "mean": 0.1,
+        "absolute_gap": 0.3
+      }
+    }
+  },
+  "phlox_label_reference_tail": {
+    "best": 0.1,
+    "worst": 0.1,
+    "mean": 0.1,
+    "absolute_gap": 0.8
+  }
+}
