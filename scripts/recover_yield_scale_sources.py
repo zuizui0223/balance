@@ -3,6 +3,7 @@
 import argparse,csv,hashlib,io,json,pathlib,urllib.parse as u,urllib.request as req
 from openpyxl import load_workbook
 SPECS={
+ 'clarkia':('10.5061/dryad.n4mm0','rapid evolution of reproductive isolation between incipient outcrossing and selfing',{'Single-donor crosses_Briscoe Runquist et al.csv','F1 seed viab_Briscoe Runquist et al.csv','Pollen tube growth_Briscoe Runquist et al.csv'},None),
  'frayer':('10.5061/dryad.xsj3tx9tr','introgression and parental conflict',{'heat_map_data.csv','README.md','corallinusXdecorus_crosses.xlsx'},None),
  'phlox':('10.5061/dryad.fttdz091s','mismatch between pollen and pistil size',None,None),
  'arabis':('10.5061/dryad.7d7wm3808','differences in mating system and predicted parental conflict',{'SeedsPetrenEtal.csv','F1PlantsPetrenEtal.csv','README.md'},None),

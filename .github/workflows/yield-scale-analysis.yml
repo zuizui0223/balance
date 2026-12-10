@@ -1,0 +1,45 @@
+name: Reciprocal best-worst yield audit and Clarkia original source
+on:
+  push:
+    branches: [analysis/reciprocal-yield-scale-1211]
+    paths:
+      - scripts/analyze_reciprocal_yield_scale.py
+      - scripts/recover_yield_scale_sources.py
+      - data/reciprocal_ri/PHLOX_FELLER2024_TABLE2.csv
+      - tests/test_reciprocal_yield_scale.py
+      - .github/workflows/yield-scale-analysis.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  contrast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install pytest
+      - run: python -m pytest -q tests/test_reciprocal_yield_scale.py
+      - run: python -m scripts.analyze_reciprocal_yield_scale --out artifacts/yield_scale/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yield-scale
+          path: artifacts/yield_scale/RESULT.json
+          if-no-files-found: error
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python -m scripts.recover_yield_scale_sources --source clarkia --out artifacts/clarkia
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clarkia-source
+          path: artifacts/clarkia/
+          if-no-files-found: error
