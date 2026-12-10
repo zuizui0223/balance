@@ -1,0 +1,30 @@
+name: Recover independent mating system and Eunanus cross data
+on:
+  push:
+    branches: [analysis/mating-system-stage-cancellation-1211]
+    paths:
+      - scripts/recover_mating_system_crosses.py
+      - .github/workflows/mating-system-cross-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        dataset: [arabis, eunanus]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python -m scripts.recover_mating_system_crosses --source ${{ matrix.dataset }} --out artifacts/${{ matrix.dataset }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cross-source-${{ matrix.dataset }}
+          path: artifacts/${{ matrix.dataset }}/
+          if-no-files-found: error
