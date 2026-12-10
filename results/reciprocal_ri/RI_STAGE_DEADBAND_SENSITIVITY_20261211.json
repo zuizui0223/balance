@@ -1,0 +1,266 @@
+{
+  "provenance": {
+    "run": 48649066106,
+    "head": "42ed5413b41dd14f17b18e20c3416cb09a434364",
+    "artifacts": [
+      {
+        "id": 16458120475,
+        "name": "stage-eunanus",
+        "digest": "sha256:74f5c0a458ac6cd5d3409bba9443e847b272dc378c452be3c5a2aae57b677115"
+      },
+      {
+        "id": 16457740049,
+        "name": "stage-arabis",
+        "digest": "sha256:c11fce57f7462a417783483816a6030348bdda439ca02aafd6147a3db47b71f5"
+      }
+    ]
+  },
+  "source": "verified original analysis summaries; arithmetic deadband sensitivity not new independent fit",
+  "variants": {
+    "all_available_shared_parental_mean": {
+      "groups": {
+        "mixed": {
+          "n": 9,
+          "reversal_thresholds": {
+            "1": [
+              "It6-S1",
+              "It9-Fr2",
+              "It6-E3"
+            ],
+            "1.1": [
+              "It9-Fr2",
+              "It6-E3"
+            ],
+            "1.25": []
+          },
+          "mean_relative_cumulative": 0.0720182329144027,
+          "mean_relative_asymmetry": 0.784820261312231,
+          "mean_absolute_difference": 0.11118435397675894
+        },
+        "same": {
+          "n": 6,
+          "reversal_thresholds": {
+            "1": [
+              "It9-It6"
+            ],
+            "1.1": [],
+            "1.25": []
+          },
+          "mean_relative_cumulative": 0.9457638388008119,
+          "mean_relative_asymmetry": 0.07903063138152652,
+          "mean_absolute_difference": 0.15216827576185288
+        }
+      },
+      "leave_one_population": {
+        "lower_mean_cumulative": 6,
+        "higher_relative_asymmetry": 6,
+        "lower_absolute_difference": 5
+      }
+    },
+    "all_available_own_maternal": {
+      "groups": {
+        "mixed": {
+          "n": 9,
+          "reversal_thresholds": {
+            "1": [
+              "It6-S1",
+              "It9-Fr2",
+              "It6-E3",
+              "G2-E3"
+            ],
+            "1.1": [
+              "It9-Fr2",
+              "It6-E3"
+            ],
+            "1.25": []
+          },
+          "mean_relative_cumulative": 0.07606066527685695,
+          "mean_relative_asymmetry": 0.7808522907163787,
+          "mean_absolute_difference": 0.11898268625259473
+        },
+        "same": {
+          "n": 6,
+          "reversal_thresholds": {
+            "1": [
+              "G2-It9"
+            ],
+            "1.1": [],
+            "1.25": []
+          },
+          "mean_relative_cumulative": 0.9500149620188071,
+          "mean_relative_asymmetry": 0.10349218919517117,
+          "mean_absolute_difference": 0.20017540297094571
+        }
+      },
+      "leave_one_population": {
+        "lower_mean_cumulative": 6,
+        "higher_relative_asymmetry": 6,
+        "lower_absolute_difference": 5
+      }
+    },
+    "matched_complete_shared_parental_mean": {
+      "groups": {
+        "mixed": {
+          "n": 9,
+          "reversal_thresholds": {
+            "1": [
+              "It6-S1",
+              "It9-Fr2",
+              "It6-E3",
+              "G2-E3"
+            ],
+            "1.1": [
+              "It9-Fr2",
+              "It6-E3"
+            ],
+            "1.25": []
+          },
+          "mean_relative_cumulative": 0.07260262538039995,
+          "mean_relative_asymmetry": 0.7758893297202485,
+          "mean_absolute_difference": 0.11255518808008388
+        },
+        "same": {
+          "n": 6,
+          "reversal_thresholds": {
+            "1": [],
+            "1.1": [],
+            "1.25": []
+          },
+          "mean_relative_cumulative": 1.0204655815464363,
+          "mean_relative_asymmetry": 0.09157517214285116,
+          "mean_absolute_difference": 0.1893340069805031
+        }
+      },
+      "leave_one_population": {
+        "lower_mean_cumulative": 6,
+        "higher_relative_asymmetry": 6,
+        "lower_absolute_difference": 6
+      }
+    },
+    "matched_complete_own_maternal": {
+      "groups": {
+        "mixed": {
+          "n": 9,
+          "reversal_thresholds": {
+            "1": [
+              "It6-S1",
+              "It9-Fr2",
+              "It6-E3",
+              "G2-E3"
+            ],
+            "1.1": [
+              "It9-Fr2",
+              "It6-E3"
+            ],
+            "1.25": []
+          },
+          "mean_relative_cumulative": 0.07667627166217773,
+          "mean_relative_asymmetry": 0.7887692749184009,
+          "mean_absolute_difference": 0.12151393645709102
+        },
+        "same": {
+          "n": 6,
+          "reversal_thresholds": {
+            "1": [
+              "G2-It9"
+            ],
+            "1.1": [],
+            "1.25": []
+          },
+          "mean_relative_cumulative": 1.0218779819368091,
+          "mean_relative_asymmetry": 0.0737019523830899,
+          "mean_absolute_difference": 0.1503509230047442
+        }
+      },
+      "leave_one_population": {
+        "lower_mean_cumulative": 6,
+        "higher_relative_asymmetry": 6,
+        "lower_absolute_difference": 5
+      }
+    }
+  },
+  "intersection": {
+    "1": {
+      "mixed": [
+        "It6-S1",
+        "It9-Fr2",
+        "It6-E3"
+      ],
+      "same": []
+    },
+    "1.1": {
+      "mixed": [
+        "It9-Fr2",
+        "It6-E3"
+      ],
+      "same": []
+    },
+    "1.25": {
+      "mixed": [],
+      "same": []
+    }
+  },
+  "eunanus": {
+    "all_attempted_crosses": {
+      "n": 3,
+      "pairs": [
+        {
+          "pair": "B-J",
+          "relative_A": 0.0009093182386505715,
+          "relative_B": 0,
+          "max": 0.0009093182386505715,
+          "upstream_ratio": 0.28267591987917484,
+          "absolute_difference": 0.0009093182386505715
+        },
+        {
+          "pair": "B-S",
+          "relative_A": 0.0024872528292500928,
+          "relative_B": 0,
+          "max": 0.0024872528292500928,
+          "upstream_ratio": 0.27296093279520384,
+          "absolute_difference": 0.0024872528292500928
+        },
+        {
+          "pair": "F-J",
+          "relative_A": 0.010036496350364963,
+          "relative_B": 0,
+          "max": 0.010036496350364963,
+          "upstream_ratio": 0.7469845868055782,
+          "absolute_difference": 0.010036496350364963
+        }
+      ],
+      "all_under_four_percent": true
+    },
+    "same_mother_batch": {
+      "n": 3,
+      "pairs": [
+        {
+          "pair": "B-J",
+          "relative_A": 0.0017283097131005876,
+          "relative_B": 0,
+          "max": 0.0017283097131005876,
+          "upstream_ratio": 0.24663617366086657,
+          "absolute_difference": 0.0017283097131005876
+        },
+        {
+          "pair": "F-J",
+          "relative_A": 0.0025564550489987213,
+          "relative_B": 0,
+          "max": 0.0025564550489987213,
+          "upstream_ratio": 0.3001845303695004,
+          "absolute_difference": 0.0025564550489987213
+        },
+        {
+          "pair": "J-S",
+          "relative_A": 0.03680981595092024,
+          "relative_B": 0,
+          "max": 0.03680981595092024,
+          "upstream_ratio": 0.9240924092409237,
+          "absolute_difference": 0.03680981595092024
+        }
+      ],
+      "all_under_four_percent": true
+    }
+  },
+  "threshold": "a direction counts if x > f*y+1e-12 or y > f*x+1e-12; a true observed zero retained; both zero tie. No sampling intervals."
+}
