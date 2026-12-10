@@ -1,0 +1,79 @@
+{
+  "provenance": {
+    "run": 48668726656,
+    "job": 149588723917,
+    "head": "0f108831379ec47b71125c785f8f17310e2c3e5d",
+    "artifact_id": 16467280281,
+    "artifact_digest": "sha256:0c8723c1cf994af92ced598abb044c398cc079fb5c3b4a9cbcaff2454f452238"
+  },
+  "doi": "10.1093/aobpla/plag052",
+  "source": "Table 1, reported RI=1-H/C for seed production (not RI4A); pre-pollination reported indices used as survival factors in authors sequential convention",
+  "reported_indices": {
+    "incanum": [
+      0.398,
+      0.271,
+      0.986,
+      0.143
+    ],
+    "wilczekianum": [
+      0.398,
+      0.075,
+      0.986,
+      0.926
+    ]
+  },
+  "cumulative": [
+    {
+      "stage": "ecogeographical",
+      "incanum": 0.602,
+      "wilczekianum": 0.602,
+      "ratio_I_W": 1,
+      "absolute_gap": 0
+    },
+    {
+      "stage": "phenology",
+      "incanum": 0.43885799999999997,
+      "wilczekianum": 0.55685,
+      "ratio_I_W": 0.7881081081081082,
+      "absolute_gap": 0.11799199999999999
+    },
+    {
+      "stage": "pollinator_preference",
+      "incanum": 0.006144012000000005,
+      "wilczekianum": 0.007795900000000007,
+      "ratio_I_W": 0.788108108108108,
+      "absolute_gap": 0.0016518880000000015
+    },
+    {
+      "stage": "hybrid_seed_formation",
+      "incanum": 0.005265418284000004,
+      "wilczekianum": 0.0005768966000000001,
+      "ratio_I_W": 9.127143900657419,
+      "absolute_gap": 0.0046885216840000035
+    }
+  ],
+  "rounding_reference": {
+    "pre_ratio_range": [
+      0.7316400650895547,
+      0.8489342082234671
+    ],
+    "seed_ratio_range": [
+      8.411405580526234,
+      9.904232429273783
+    ],
+    "all_reverse": true
+  },
+  "scope": "Model-based multiplication of reported rounded indices, not measured gene flow; no sampling CI, independence or causal stage inference. Selfed versus outcrossed parental controls differ. F1 viability values share incanum-maternal hybrids against two parental references; do not append as reciprocal stages.",
+  "source_receipt": {
+    "record": 23020229,
+    "expected_doi": "10.5281/zenodo.23020229",
+    "files": [],
+    "downloads": [],
+    "title": "Reproductive isolation in Erysimum",
+    "doi": "10.5281/zenodo.23020229",
+    "creators": [
+      "Ana García-Muñoz"
+    ],
+    "related_identifiers": []
+  }
+}
