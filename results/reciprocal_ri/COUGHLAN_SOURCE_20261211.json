@@ -1,0 +1,777 @@
+{
+  "provenance": {
+    "run": 48668162348,
+    "head": "b55b479334434415e021590c8580957119073c5f",
+    "artifacts": [
+      {
+        "id": 16466860477,
+        "name": "direction-source-coughlan",
+        "digest": "sha256:8b38e2c9ef8fba6f4a19873e6bdc79b289aecec2a0540b1516ed6685368ebfd1"
+      },
+      {
+        "id": 16465921686,
+        "name": "direction-source-erysimum",
+        "digest": "sha256:3b8bd745c718c9278baee5f4f21da4527bf46f73f7af9225b742f23010327349"
+      },
+      {
+        "id": 16465628693,
+        "name": "direction-source-boechera",
+        "digest": "sha256:97b7f5da5c02916c8b74fb11d98dc5f5649387163b16dfaa512aec5d246fb16d"
+      }
+    ]
+  },
+  "doi": "10.5061/dryad.cz8w9ghzr",
+  "official_files": {
+    "Coughlan_et_al._2019._README.txt": {
+      "size": 525,
+      "algorithm": "sha256",
+      "digest": "7b51d88219ca9ce9a278df1e9bed1c7a8c5f2ed16b56178774e7761d936b08c1",
+      "id": "1172709"
+    },
+    "Patterns_of_HSI_Mdecorus_guttatus.xlsx": {
+      "size": 197976,
+      "algorithm": "sha256",
+      "digest": "360459f316b4adda337272a85de5abf5b8c249af9585c53978123419b12a6a0f",
+      "id": "1172710"
+    },
+    "Patterns_of_HSI_WithinMdecorus.xlsx": {
+      "size": 133899,
+      "algorithm": "sha256",
+      "digest": "ccf00026fc1b78185a2ec7b9c801cfe64e5a5019182f0e34163da3e65d2664f0",
+      "id": "1172711"
+    }
+  },
+  "attempts": [],
+  "mirrors": [
+    {
+      "id": 5715252,
+      "title": "Patterns of hybrid seed inviability in perennials of the Mimulus guttatus sp. complex reveal a potential role of parental conflict in reproductive isolation",
+      "identifiers": [
+        "10.5061/dryad.cz8w9ghzr",
+        "10.5061/dryad.cz8w9ghzr",
+        "10.1016/j.cub.2019.11.023"
+      ],
+      "files": [
+        {
+          "key": "Coughlan_et_al._2019._README.txt",
+          "size": 525,
+          "checksum": "md5:b436f28c4cf01746ef28a92d692deeac"
+        },
+        {
+          "key": "Patterns_of_HSI_WithinMdecorus.xlsx",
+          "size": 133899,
+          "checksum": "md5:c7ed36df4d65372717523b1af74c3784"
+        },
+        {
+          "key": "Patterns_of_HSI_Mdecorus_guttatus.xlsx",
+          "size": 197976,
+          "checksum": "md5:dc88cd8979bb843388d3d57a77d5ff8b"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "Coughlan_et_al._2019._README.txt",
+      "url": "https://datadryad.org/downloads/file_stream/1172709",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Patterns_of_HSI_Mdecorus_guttatus.xlsx",
+      "url": "https://datadryad.org/downloads/file_stream/1172710",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Patterns_of_HSI_WithinMdecorus.xlsx",
+      "url": "https://datadryad.org/downloads/file_stream/1172711",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Coughlan_et_al._2019._README.txt",
+      "url": "https://zenodo.org/api/records/5715252/files/Coughlan_et_al._2019._README.txt/content",
+      "authenticated": true,
+      "sha256": "7b51d88219ca9ce9a278df1e9bed1c7a8c5f2ed16b56178774e7761d936b08c1",
+      "schema": {
+        "text": "Coughlan et al.2019.README\n\nThis submission contains 2 data files:\n1) Patterns_of_HSI_Mdecorus_guttatus.xlsx\n\t\t- patterns of hybrid seed inviability, germination and seed size for crosses between 19 populations of M. decorus and 1-5 populations of M. guttatus\n2) Patterns_of_HSI_WithinMdecorus.xlsx\n\t\t- patterns of hybrid seed inviability and seed size for crosses between all populations of M. decorus and 2 focal populations: one from the northern diploid clade (IMP), and one from the southern diploid clade (Odell Creek)."
+      }
+    },
+    {
+      "name": "Patterns_of_HSI_WithinMdecorus.xlsx",
+      "url": "https://zenodo.org/api/records/5715252/files/Patterns_of_HSI_WithinMdecorus.xlsx/content",
+      "authenticated": true,
+      "sha256": "ccf00026fc1b78185a2ec7b9c801cfe64e5a5019182f0e34163da3e65d2664f0",
+      "schema": {
+        "Crosses.to.Odell.viability": {
+          "rows": 239,
+          "cols": 10,
+          "first_rows": [
+            [
+              "Mat",
+              "Mat. Rep",
+              "Pat",
+              "Pat. Rep",
+              "cross.type(P=4x decorus, S=southern decorus, N=northern decorus, O=Odell Creek- 'southern focal individual')",
+              "clade",
+              "Total seeds",
+              "viable looking",
+              "inviable looking",
+              "prop.viable"
+            ],
+            [
+              "Trill II",
+              6.2,
+              "Trill II",
+              6.2,
+              "PxP",
+              "4x",
+              225,
+              224,
+              1,
+              0.995555556
+            ],
+            [
+              "Trill II",
+              5,
+              "Trill II",
+              5,
+              "PxP",
+              "4x",
+              387,
+              363,
+              24,
+              0.937984496
+            ],
+            [
+              "ZIG",
+              4.2,
+              "ZIG",
+              4.2,
+              "PxP",
+              "4x",
+              49,
+              45,
+              4,
+              0.918367347
+            ],
+            [
+              "ZIG",
+              4.2,
+              "ZIG",
+              4.2,
+              "PxP",
+              "4x",
+              11,
+              10,
+              1,
+              0.909090909
+            ],
+            [
+              "ZIG",
+              4.2,
+              "ZIG",
+              4.2,
+              "PxP",
+              "4x",
+              51,
+              38,
+              13,
+              0.745098039
+            ],
+            [
+              "ZIG",
+              4,
+              "ZIG",
+              4,
+              "PxP",
+              "4x",
+              12,
+              12,
+              0,
+              1
+            ],
+            [
+              "ZIG",
+              4,
+              "ZIG",
+              4,
+              "PxP",
+              "4x",
+              9,
+              9,
+              0,
+              1
+            ]
+          ]
+        },
+        "Crosses.to.Odell.Size": {
+          "rows": 1451,
+          "cols": 7,
+          "first_rows": [
+            [
+              "Mat",
+              "Pat",
+              "decorus.line",
+              "dec.population",
+              "clade",
+              "Cross type",
+              "seed size"
+            ],
+            [
+              "35-48",
+              "Odell",
+              "Odell",
+              "35-48",
+              "4x",
+              "4x2",
+              0.033
+            ],
+            [
+              "35-48",
+              "Odell",
+              "Odell",
+              "35-48",
+              "4x",
+              "4x2",
+              0.034
+            ],
+            [
+              "35-48",
+              "Odell",
+              "Odell",
+              "35-48",
+              "4x",
+              "4x2",
+              0.02
+            ],
+            [
+              "35-48",
+              "Odell",
+              "Odell",
+              "35-48",
+              "4x",
+              "4x2",
+              0.02
+            ],
+            [
+              "35-48",
+              "Odell",
+              "Odell",
+              "35-48",
+              "4x",
+              "4x2",
+              0.035
+            ],
+            [
+              "35-48",
+              "Odell",
+              "Odell",
+              "35-48",
+              "4x",
+              "4x2",
+              0.029
+            ],
+            [
+              "35-48",
+              "Odell",
+              "Odell",
+              "35-48",
+              "4x",
+              "4x2",
+              0.035
+            ]
+          ]
+        },
+        "Crosses.to.IMP.viability": {
+          "rows": 237,
+          "cols": 10,
+          "first_rows": [
+            [
+              "Mat",
+              "rep",
+              "Pat",
+              "rep",
+              "cross.type(P=4x decorus, S=southern decorus, N=northern decorus, I=IMP- 'northern focal individual')",
+              "clade",
+              "#seed",
+              "#inv",
+              "#via",
+              "prop.viableseed"
+            ],
+            [
+              "HAM",
+              26,
+              "HAM",
+              21,
+              "PxP",
+              "4x",
+              620,
+              8,
+              612,
+              0.987096774
+            ],
+            [
+              "HAM",
+              26,
+              "HAM",
+              21,
+              "PxP",
+              "4x",
+              522,
+              5,
+              517,
+              0.990421456
+            ],
+            [
+              "HAM",
+              26,
+              "HAM",
+              21,
+              "PxP",
+              "4x",
+              314,
+              3,
+              311,
+              0.99044586
+            ],
+            [
+              "HAM",
+              26,
+              "HAM",
+              21,
+              "PxP",
+              "4x",
+              588,
+              24,
+              564,
+              0.959183673
+            ],
+            [
+              "Odell",
+              7,
+              "Odell",
+              7,
+              "SxS",
+              "South",
+              "NA",
+              "NA",
+              "NA",
+              0.816494687
+            ],
+            [
+              "Odell",
+              7,
+              "Odell",
+              7,
+              "SxS",
+              "South",
+              "NA",
+              "NA",
+              "NA",
+              0.926335287
+            ],
+            [
+              "Odell",
+              7,
+              "Odell",
+              7,
+              "SxS",
+              "South",
+              "NA",
+              "NA",
+              "NA",
+              0.909504667
+            ]
+          ]
+        },
+        "Crosses.to.IMP.Size": {
+          "rows": 2059,
+          "cols": 7,
+          "first_rows": [
+            [
+              "Mat",
+              "Pat",
+              "decorus.line",
+              "dec.population",
+              "clade",
+              "croOO.tyNe2",
+              "seed size"
+            ],
+            [
+              "IMP",
+              "IMP",
+              "IMP",
+              "IMP",
+              "North",
+              "IxI",
+              0.035
+            ],
+            [
+              "IMP",
+              "IMP",
+              "IMP",
+              "IMP",
+              "North",
+              "IxI",
+              0.011
+            ],
+            [
+              "IMP",
+              "IMP",
+              "IMP",
+              "IMP",
+              "North",
+              "IxI",
+              0.033
+            ],
+            [
+              "IMP",
+              "IMP",
+              "IMP",
+              "IMP",
+              "North",
+              "IxI",
+              0.025
+            ],
+            [
+              "IMP",
+              "IMP",
+              "IMP",
+              "IMP",
+              "North",
+              "IxI",
+              0.011
+            ],
+            [
+              "IMP",
+              "IMP",
+              "IMP",
+              "IMP",
+              "North",
+              "IxI",
+              0.033
+            ],
+            [
+              "IMP",
+              "IMP",
+              "IMP",
+              "IMP",
+              "North",
+              "IxI",
+              0.022
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "name": "Patterns_of_HSI_Mdecorus_guttatus.xlsx",
+      "url": "https://zenodo.org/api/records/5715252/files/Patterns_of_HSI_Mdecorus_guttatus.xlsx/content",
+      "authenticated": true,
+      "sha256": "360459f316b4adda337272a85de5abf5b8c249af9585c53978123419b12a6a0f",
+      "schema": {
+        "germination": {
+          "rows": 744,
+          "cols": 9,
+          "first_rows": [
+            [
+              "Mat",
+              "Pat",
+              "rep",
+              "cross.type",
+              "dec.clade",
+              "dec.population",
+              "total germ",
+              "percent germ",
+              "av_germ"
+            ],
+            [
+              "BR",
+              "BR",
+              2,
+              "DxD",
+              "northern",
+              "BR",
+              20,
+              1,
+              0.88
+            ],
+            [
+              "BR",
+              "BR",
+              5,
+              "DxD",
+              "northern",
+              "BR",
+              19,
+              0.95,
+              "NA"
+            ],
+            [
+              "BR",
+              "BR",
+              4,
+              "DxD",
+              "northern",
+              "BR",
+              16,
+              0.8,
+              "NA"
+            ],
+            [
+              "BR",
+              "BR",
+              1,
+              "DxD",
+              "northern",
+              "BR",
+              16,
+              0.8,
+              "NA"
+            ],
+            [
+              "BR",
+              "BR",
+              3,
+              "DxD",
+              "northern",
+              "BR",
+              17,
+              0.85,
+              "NA"
+            ],
+            [
+              "ICS",
+              "BR",
+              1,
+              "GxD",
+              "northern",
+              "BR",
+              7,
+              0.35,
+              0.47
+            ],
+            [
+              "ICS",
+              "BR",
+              2,
+              "GxD",
+              "northern",
+              "BR",
+              12,
+              0.6,
+              "NA"
+            ]
+          ]
+        },
+        "viability": {
+          "rows": 1390,
+          "cols": 13,
+          "first_rows": [
+            [
+              "Mat",
+              "rep",
+              "species",
+              "Dec.Population",
+              "dec.category",
+              "Pat",
+              "rep",
+              "species",
+              "species.cross.type",
+              "seed count",
+              "inviable-looking seeds",
+              "viable-looking seeds",
+              "proportion viable"
+            ],
+            [
+              "35-48",
+              4,
+              "M.decorus",
+              "35-48",
+              "Polyploid_limited",
+              "35-48",
+              1,
+              "M.decorus",
+              "DxD",
+              33,
+              9,
+              24,
+              0.727272727
+            ],
+            [
+              "35-48",
+              4,
+              "M.decorus",
+              "35-48",
+              "Polyploid_limited",
+              "35-48",
+              1,
+              "M.decorus",
+              "DxD",
+              41,
+              9,
+              32,
+              0.780487805
+            ],
+            [
+              "35-48",
+              4,
+              "M.decorus",
+              "35-48",
+              "Polyploid_limited",
+              "35-48",
+              1,
+              "M.decorus",
+              "DxD",
+              131,
+              27,
+              104,
+              0.79389313
+            ],
+            [
+              "35-48",
+              3,
+              "M.decorus",
+              "35-48",
+              "Polyploid_limited",
+              "35-48",
+              5,
+              "M.decorus",
+              "DxD",
+              94,
+              13,
+              81,
+              0.861702128
+            ],
+            [
+              "35-48",
+              3,
+              "M.decorus",
+              "35-48",
+              "Polyploid_limited",
+              "35-48",
+              5,
+              "M.decorus",
+              "DxD",
+              136,
+              11,
+              125,
+              0.919117647
+            ],
+            [
+              "35-48",
+              5.2,
+              "M.decorus",
+              "35-48",
+              "Polyploid_limited",
+              "DNC",
+              3,
+              "M.guttatus",
+              "DxG",
+              34,
+              15,
+              19,
+              0.558823529
+            ],
+            [
+              "35-48",
+              5.2,
+              "M.decorus",
+              "35-48",
+              "Polyploid_limited",
+              "DNC",
+              3,
+              "M.guttatus",
+              "DxG",
+              189,
+              43,
+              145,
+              0.767195767
+            ]
+          ]
+        },
+        "seed size": {
+          "rows": 2451,
+          "cols": 7,
+          "first_rows": [
+            [
+              "Pop",
+              "cross (maternal parent listed first)",
+              "guttatus.line",
+              "dec.line",
+              "genetic.clade",
+              "ploidy",
+              "size"
+            ],
+            [
+              "35-48",
+              "GxD",
+              "OPB",
+              "35-48",
+              "4x",
+              "4x",
+              0.022
+            ],
+            [
+              "35-48",
+              "GxD",
+              "OPB",
+              "35-48",
+              "4x",
+              "4x",
+              0.017
+            ],
+            [
+              "35-48",
+              "GxD",
+              "OPB",
+              "35-48",
+              "4x",
+              "4x",
+              0.017
+            ],
+            [
+              "35-48",
+              "GxD",
+              "OPB",
+              "35-48",
+              "4x",
+              "4x",
+              0.017
+            ],
+            [
+              "35-48",
+              "GxD",
+              "OPB",
+              "35-48",
+              "4x",
+              "4x",
+              0.017
+            ],
+            [
+              "35-48",
+              "GxD",
+              "OPB",
+              "35-48",
+              "4x",
+              "4x",
+              0.017
+            ],
+            [
+              "35-48",
+              "GxD",
+              "OPB",
+              "35-48",
+              "4x",
+              "4x",
+              0.017
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "all_expected_authenticated": true
+}

@@ -1,0 +1,435 @@
+{
+  "provenance": {
+    "run": 48668162348,
+    "head": "b55b479334434415e021590c8580957119073c5f",
+    "artifacts": [
+      {
+        "id": 16466860477,
+        "name": "direction-source-coughlan",
+        "digest": "sha256:8b38e2c9ef8fba6f4a19873e6bdc79b289aecec2a0540b1516ed6685368ebfd1"
+      },
+      {
+        "id": 16465921686,
+        "name": "direction-source-erysimum",
+        "digest": "sha256:3b8bd745c718c9278baee5f4f21da4527bf46f73f7af9225b742f23010327349"
+      },
+      {
+        "id": 16465628693,
+        "name": "direction-source-boechera",
+        "digest": "sha256:97b7f5da5c02916c8b74fb11d98dc5f5649387163b16dfaa512aec5d246fb16d"
+      }
+    ]
+  },
+  "doi": "10.5061/dryad.73n5tb2vq",
+  "official_files": {
+    "F1germination_data.csv": {
+      "size": 50499,
+      "algorithm": "sha256",
+      "digest": "bf971aac12aadeca2c8ba75e5a04a710265e7af7522b4f0a8fc4215edc78a0ca",
+      "id": "437730"
+    },
+    "F1success_data.csv": {
+      "size": 17056,
+      "algorithm": "sha256",
+      "digest": "7048f5afde7d932c04525c0027972ceb94780386542a4e5c38b26ae2ca565324",
+      "id": "437729"
+    },
+    "README.txt": {
+      "size": 4022,
+      "algorithm": "sha256",
+      "digest": "3cb6636ad7d5d8eae9b1676d591c9a3ce80a2858789318399870920db19e3c63",
+      "id": "437731"
+    }
+  },
+  "attempts": [],
+  "mirrors": [
+    {
+      "id": 4086366,
+      "title": "The evolution of sex is tempered by costly hybridization in Boechera (rock cress)",
+      "identifiers": [
+        "10.5061/dryad.73n5tb2vq",
+        "10.5061/dryad.73n5tb2vq"
+      ],
+      "files": [
+        {
+          "key": "F1success_data.csv",
+          "size": 17056,
+          "checksum": "md5:68698ae5acaa195261b8e98219943573"
+        },
+        {
+          "key": "RushworthMitchellOlds_analysesscript.R",
+          "size": 17764,
+          "checksum": "md5:4b2f2133fbd2c9fc82d63cdc3c463984"
+        },
+        {
+          "key": "F1germination_data.csv",
+          "size": 50499,
+          "checksum": "md5:c42211ccd218a46213554b13135db4e6"
+        },
+        {
+          "key": "README.txt",
+          "size": 4022,
+          "checksum": "md5:fc56f7572e06268c745422bad34177ce"
+        },
+        {
+          "key": "Greenhouseexpt_data.csv",
+          "size": 35372,
+          "checksum": "md5:20695185acc206c4cdd460882ff064d4"
+        },
+        {
+          "key": "trnL_alignment.nexus",
+          "size": 62363,
+          "checksum": "md5:adf89a7eb1a81fa758b1c5c5d28dc08d"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "F1germination_data.csv",
+      "url": "https://datadryad.org/downloads/file_stream/437730",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "F1success_data.csv",
+      "url": "https://datadryad.org/downloads/file_stream/437729",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "README.txt",
+      "url": "https://datadryad.org/downloads/file_stream/437731",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "F1success_data.csv",
+      "url": "https://zenodo.org/api/records/4086366/files/F1success_data.csv/content",
+      "authenticated": true,
+      "sha256": "7048f5afde7d932c04525c0027972ceb94780386542a4e5c38b26ae2ca565324",
+      "schema": {
+        "rows": 353,
+        "first_rows": [
+          [
+            "Pcode",
+            "Mcode",
+            "Mat_Pat",
+            "Crosstype",
+            "Symallo",
+            "Flnum",
+            "Frnum",
+            "Cross_success_rate",
+            "Fryn",
+            "Seednum",
+            "Frnum_viableseed",
+            "Prop_fr_viabseed",
+            "Germ",
+            "Died_post_germ"
+          ],
+          [
+            "AL3",
+            "CN10",
+            "CN10_AL3",
+            "Br",
+            "NA",
+            "3",
+            "2",
+            "0.666666667",
+            "1",
+            "43",
+            "1",
+            "0.5",
+            "1",
+            "0"
+          ],
+          [
+            "AL3",
+            "ES0",
+            "ES0_AL3",
+            "Br",
+            "NA",
+            "2",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "NA",
+            "0",
+            "0"
+          ],
+          [
+            "AL3",
+            "ES3",
+            "ES3_AL3",
+            "Br",
+            "NA",
+            "3",
+            "1",
+            "0.333333333",
+            "1",
+            "2",
+            "1",
+            "1",
+            "1",
+            "0"
+          ],
+          [
+            "AL3",
+            "MK4",
+            "MK4_AL3",
+            "Br",
+            "NA",
+            "3",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "NA",
+            "0",
+            "0"
+          ],
+          [
+            "AL3",
+            "ML7",
+            "ML7_AL3",
+            "Br",
+            "NA",
+            "3",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "NA",
+            "0",
+            "0"
+          ],
+          [
+            "AL3",
+            "RU19",
+            "RU19_AL3",
+            "Br",
+            "NA",
+            "3",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "NA",
+            "0",
+            "0"
+          ],
+          [
+            "AL3",
+            "SV5",
+            "SV5_AL3",
+            "Br",
+            "NA",
+            "3",
+            "0",
+            "0",
+            "0",
+            "0",
+            "0",
+            "NA",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "F1germination_data.csv",
+      "url": "https://zenodo.org/api/records/4086366/files/F1germination_data.csv/content",
+      "authenticated": true,
+      "sha256": "bf971aac12aadeca2c8ba75e5a04a710265e7af7522b4f0a8fc4215edc78a0ca",
+      "schema": {
+        "rows": 726,
+        "first_rows": [
+          [
+            "Pcode",
+            "Mcode",
+            "Mat_Pat",
+            "Frnum",
+            "Individual",
+            "Type",
+            "Crosstype",
+            "FL_success",
+            "Seednum",
+            "Germ_total",
+            "Didnotgerm",
+            "NumPlanted",
+            "NumGerms_died",
+            "NumPlants_left",
+            "NumReprod_lines",
+            "NumSterile",
+            "Prop_germ",
+            "Prop_surv",
+            "Prop_reprod"
+          ],
+          [
+            "AL3",
+            "CN10",
+            "CN10_AL3",
+            "o",
+            "CN10_AL3.o",
+            "cross",
+            "Br_cross",
+            "1",
+            "15",
+            "14",
+            "1",
+            "10",
+            "2",
+            "8",
+            "8",
+            "0",
+            "0.933333333",
+            "0.8",
+            "1"
+          ],
+          [
+            "AL3",
+            "ES3",
+            "ES3_AL3",
+            "o",
+            "ES3_AL3.o",
+            "cross",
+            "Br_cross",
+            "1",
+            "2",
+            "1",
+            "1",
+            "1",
+            "0",
+            "1",
+            "1",
+            "0",
+            "0.5",
+            "1",
+            "1"
+          ],
+          [
+            "BN2",
+            "TW3",
+            "TW3_BN2",
+            "o",
+            "TW3_BN2.o",
+            "cross",
+            "Br_cross",
+            "1",
+            "4",
+            "4",
+            "0",
+            "4",
+            "1",
+            "3",
+            "3",
+            "0",
+            "1",
+            "0.75",
+            "1"
+          ],
+          [
+            "CN10",
+            "MK4",
+            "MK4_CN10",
+            "o",
+            "MK4_CN10.o",
+            "cross",
+            "Br_cross",
+            "1",
+            "15",
+            "14",
+            "1",
+            "10",
+            "0",
+            "10",
+            "10",
+            "0",
+            "0.933333333",
+            "1",
+            "1"
+          ],
+          [
+            "CN10",
+            "RU19",
+            "RU19_CN10",
+            "o",
+            "RU19_CN10.o",
+            "cross",
+            "Br_cross",
+            "1",
+            "15",
+            "10",
+            "5",
+            "10",
+            "0",
+            "10",
+            "10",
+            "0",
+            "0.666666667",
+            "1",
+            "1"
+          ],
+          [
+            "ES0",
+            "BN2",
+            "BN2_ES0",
+            "1",
+            "BN2_ES0.1",
+            "cross",
+            "Br_cross",
+            "1",
+            "7",
+            "6",
+            "1",
+            "6",
+            "0",
+            "6",
+            "6",
+            "0",
+            "0.857142857",
+            "1",
+            "1"
+          ],
+          [
+            "ES0",
+            "BN2",
+            "BN2_ES0",
+            "2",
+            "BN2_ES0.2",
+            "cross",
+            "Br_cross",
+            "1",
+            "11",
+            "7",
+            "4",
+            "7",
+            "1",
+            "6",
+            "6",
+            "0",
+            "0.636363636",
+            "0.857142857",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "README.txt",
+      "url": "https://zenodo.org/api/records/4086366/files/README.txt/content",
+      "authenticated": true,
+      "sha256": "3cb6636ad7d5d8eae9b1676d591c9a3ce80a2858789318399870920db19e3c63",
+      "schema": {
+        "text": "Rushworth and Mitchell-Olds J. Heredity\n\"The evolution of sex is tempered by costly hybridization in Boechera (rock cress)\"\n\n\nThe R script for this article uses three datasets. Headers for each dataset explained below.\n\n\nF1success_data.csv\n\nPcode: Paternal parent code \nMcode: Maternal parent code\nMat_Pat: concatenated Mcode and Pcode, in that order\nCrosstype: a factor containing levels Br (outcrossed Boechera retrofracta), Bs_M (B. stricta x B. retrofracta, B. stricta as maternal parent), Bs_P (B. retrofracta x B. stricta, B. stricta as paternal parent), self_Bs (selfed B. stricta)\nSymallo: Sympatric parents (\"sym\") or allopatric parents (\"allo\"); NA when not relevant\nFlnum: number of flowers crossed per combination\nFrnum: number of fruits produced\nCross_success_rate: number of fruits divided by number of fruits attempted (that is, number of flowers crossed); so Frnum/Flnum for each row\nFryn: whether or not a combination produced fruits (binary, 1 for fruits produced, 0 for no fruits produced)\nSeednum: number of seeds produced in total\nFrnum_viableseed: number of fruits that produced viable seed\nProp_fr_viabseed: Proportion of fruits that produced viable seed (Frnum_viableseed/Frnum)\nGerm: whether or not seeds germinated from this cross (binary, 1 for germinated, 0 for did not germinate)\nDied_post_germ: whether or not seedlings died before maturity (binary, 1 for died, 0 for survived)\n\n\n\nF1germination_data.csv\n\nPcode: Paternal parent code \nMcode: Maternal parent code\nMat_Pat: concatenated Mcode and Pcode, in that order \nFrnum: a factor identifying which fruit is represented in a given row (A or B for selfed, o if only one fruit, otherwise a number)\nIndividual: Mat_Pat concatenated with Frnum\nType: a factor with levels \"self\" and \"cross\"\nCrosstype: a factor containing levels Br_cross (outcrossed B. retrofracta), Br (selfed Boechera retrofracta), Bs (selfed B. stricta), Bs_M (B. stricta x B. retrofracta, B. stricta as maternal parent), Bs_P (B. retrofracta x B. stricta, B. stricta as paternal parent) \nFL_success: whether or not a cross resulted in fruits (binary, 1 if fruits were produced, 0 if not)\nSeednum: Number of seeds placed on plates to germinate (capped at 15)\nGerm_total: Number of seeds that succeeded in germinating (out of max Seednum)\nDidnotgerm: Number of seeds that did not germinate (out of max Seednum)\nNumPlanted: Number of germinants planted on soil\nNumGerms_died: Number of germinants on soil that died (out of NumPlanted)\nNumPlants_left: Remainder of germinants that thrived\nNumReprod_lines: Number of germinants that reproduced\nNumSterile: Number of germinants that thrived but were sterile\nProp_germ: Proportion germinated (Germ_total/Seednum)\nProp_surv: Proportion survived (NumPlants_left/NumPlanted)\nProp_reprod: Proportion reproduced (NumReprod_lines/NumPlants_left)\n\n\n\nGreenhouseexpt_data.csv\n\nNum: individual number\nBlock: experimental block\nGeno: A factor containing all possible values of genotype. Selfed lines of B. stricta are H, T, J, and U. E is B. retrofracta. Hybrid genotypes are EJ1, EJ2, EH, ET1, ET2, EU4, and EU5. \nRep: Replicate of a given genotype\nIndividual: Identity of individual plant\nHybN: Hybrid status, binary (\"H\" for hybrids, \"N\" for selfed lines)\nPar1: First parent of a given cross; Par1 for all hybrids is E\nPar2: Second parent of a given cross\nW_early: Width of rosette in mm at start of experiment\nSurv_early: Survival of an individual in early life, at the very start of experiment (1 survived/0 died)\nSurv: Survival of an individual for the remainder of the experiment, binary (1 survived/0 died)\nReprod: Reproduction of an individual, binary (1 reproduced/0 did not reproduce)\nW_max: Maximum width of plant during experiment (in mm)\nH_max: Maximum height of plant during experiment (in mm)\nFRN_max: Maximum number of fruits a plant produced\nAbFRN_max: Maximum number of fruits lacking viable seeds (empty or very reduced fruits) a plant produced\nSeed: Average seed set per genotype\nFRNseed: Compiled fitness, FRN_max*Seed\n\n\n"
+      }
+    }
+  ],
+  "all_expected_authenticated": true
+}
