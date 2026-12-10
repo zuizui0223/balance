@@ -9,10 +9,13 @@ SHA='33e8b7c2603550ec73601b6fb03f72022d3d059eca8fffed7176c5c9697c9af2'
 def avg(x):return statistics.mean(x)
 def read():
     rows=get(7587678,'SeedsPetrenEtal.csv',SHA,74681)
-    a=[];ids=set();checks=[];missing=collections.Counter()
+    a=[];ids=set();checks=[];missing=collections.Counter();excluded_self=[];other=[]
     for i,r in enumerate(rows,2):
         m,p=r['MatPop'],r['PatPop'];t=r['PollType']
-        if m not in RANK or p not in RANK or r['MaternalSys']!=SYS[m] or r['PaternalSys']!=SYS[p] or t not in ('cr','s'):raise ValueError('identity '+str(i))
+        if t=='s':
+            excluded_self.append({'row':i,'mat':m,'pat':p,'maternal_sys':r['MaternalSys'],'paternal_sys':r['PaternalSys']});continue
+        if t!='cr' or m not in RANK or p not in RANK or r['MaternalSys']!=SYS[m] or r['PaternalSys']!=SYS[p]:
+            other.append({'row':i,'record':r});continue
         k=(r['MaternalPlantID'],r['PaternalPlantID'],r['FruitID'],t)
         if k in ids:raise ValueError('duplicate fruit key')
         ids.add(k);n,pl,g=(num(r[j]) for j in ('Seeds','SeedsPlanted','SeedsGerm'))
@@ -23,8 +26,9 @@ def read():
         for j,v in [('seed',n),('planted',pl),('germinated',g)]:
             if v is None:missing[j]+=1
         a.append({'row':i,'pair':r['Pair'],'mat':r['MaternalPlantID'],'pat':r['PaternalPlantID'],'m':m,'p':p,'type':t,'n':n,'planted':pl,'germ':g,'seedmass':num(r['SeedMass'],False)})
-    if len(a)!=824:raise ValueError('source row count')
-    return a,{'n_rows':len(a),'missing':dict(missing),'prop_germ_discrepancies':checks}
+    if len(rows)!=824 or len(a)+len(excluded_self)+len(other)!=824:raise ValueError('source row count')
+    if other:raise ValueError('unexpected cross identity '+str(other[:3]))
+    return a,{'n_rows':len(rows),'n_cross_rows':len(a),'n_excluded_self_rows':len(excluded_self),'self_labels':dict(collections.Counter(str((r['mat'],r['pat'],r['maternal_sys'],r['paternal_sys'])) for r in excluded_self)),'missing':dict(missing),'prop_germ_discrepancies':checks}
 def maternal(rows):
     out=[]
     for (m,p,mat,pat),q in group(rows,lambda r:(r['m'],r['p'],r['mat'],r['pat'])).items():
@@ -85,7 +89,7 @@ def analyse(mothers,subset,baseline_mode):
 def main():
     p=argparse.ArgumentParser();p.add_argument('--out',type=pathlib.Path,required=True);a=p.parse_args()
     rows,audit=read();m=maternal([r for r in rows if r['type']=='cr'])
-    audit.update(cross_rows=sum(r['type']=='cr' for r in rows),self_rows=sum(r['type']=='s' for r in rows),
+    audit.update(cross_rows=sum(r['type']=='cr' for r in rows),self_rows=audit['n_excluded_self_rows'],
        maternal_cross_keys=len(m),unique_mothers=len({r['mat'] for r in m}),observed_germination_mothers=sum(r['germ_fraction'] is not None for r in m),
        multiple_germination_row_mothers=[r for r in m if r['n_germ_rows']>1],
        seeds_planted_raw_sum=sum(r['planted'] or 0 for r in rows if r['type']=='cr'),
