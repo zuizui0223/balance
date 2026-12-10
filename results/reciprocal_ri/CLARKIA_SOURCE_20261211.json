@@ -1,0 +1,566 @@
+{
+  "provenance": {
+    "run": 48659239057,
+    "head": "1a37181f0cfef9d52511214b18d01f16b1639bbf",
+    "artifacts": [
+      {
+        "id": 16460973203,
+        "name": "yield-scale",
+        "digest": "sha256:f9e47e0105ebf0a48381a12b0df8737469529b83a812435ed7a154422be9d5f1"
+      },
+      {
+        "id": 16460058962,
+        "name": "clarkia-source",
+        "digest": "sha256:12e8f61101f0c0c7ca2cd381cb41429fd92941ae8ec24cc72ee8ac8b11a784bf"
+      }
+    ],
+    "job": 149555358929
+  },
+  "doi": "10.5061/dryad.n4mm0",
+  "official_files": {
+    "F1 seed viab_Briscoe Runquist et al.csv": {
+      "size": 743,
+      "algorithm": "md5",
+      "digest": "616dfdfe698e316c40476da0e196c531",
+      "id": "39063"
+    },
+    "Pollen tube growth_Briscoe Runquist et al.csv": {
+      "size": 35959,
+      "algorithm": "md5",
+      "digest": "a5186f1edefb9c07bd9b14e1e31e583c",
+      "id": "39067"
+    },
+    "Single-donor crosses_Briscoe Runquist et al.csv": {
+      "size": 45677,
+      "algorithm": "md5",
+      "digest": "4cedfb0a9e9c99a82d93ca3fdf535b42",
+      "id": "39070"
+    }
+  },
+  "attempts": [],
+  "mirrors": [
+    {
+      "id": 4995818,
+      "title": "Data from: Rapid evolution of reproductive isolation between incipient outcrossing and selfing Clarkia species",
+      "identifiers": [
+        "10.5061/dryad.n4mm0",
+        "10.5061/dryad.n4mm0",
+        "10.1111/evo.12488"
+      ],
+      "files": [
+        {
+          "key": "Phenology Data and RI calcs_Briscoe Runquist et al.xlsx",
+          "size": 23002,
+          "checksum": "md5:47fd533c23a1c058acd99c312b7a9b72"
+        },
+        {
+          "key": "Gametophyte_comp_Briscoe Runquist et al.csv",
+          "size": 3489,
+          "checksum": "md5:b917d733bcaf34eb58b0ab9cdea0d4e7"
+        },
+        {
+          "key": "F1-growth_Briscoe Runquist et al.csv",
+          "size": 9330,
+          "checksum": "md5:802157999fcda1d2503715bc907e8e2d"
+        },
+        {
+          "key": "Single-donor crosses_Briscoe Runquist et al.csv",
+          "size": 45677,
+          "checksum": "md5:4cedfb0a9e9c99a82d93ca3fdf535b42"
+        },
+        {
+          "key": "Pollinator_transitions-constancy_Briscoe Runquist et al.csv",
+          "size": 5351,
+          "checksum": "md5:e24d017ebe8595ee4c15f67af85b506b"
+        },
+        {
+          "key": "F1 polle viab and pollen prod_Briscoe Runquist et al .csv",
+          "size": 8089,
+          "checksum": "md5:86c7829c06d376826957923dfa612fbd"
+        },
+        {
+          "key": "Ecogeography populations_Briscoe Runquist et al .csv",
+          "size": 8332,
+          "checksum": "md5:5196646cd2cf588b5a0190a6fa0cd2d7"
+        },
+        {
+          "key": "Pollinator-pref-data_Briscoe Runquist et al.csv",
+          "size": 10036,
+          "checksum": "md5:104d2ad360c3731533a21efb3b9a1285"
+        },
+        {
+          "key": "Pollen tube growth_Briscoe Runquist et al.csv",
+          "size": 35959,
+          "checksum": "md5:a5186f1edefb9c07bd9b14e1e31e583c"
+        },
+        {
+          "key": "F1 seed viab_Briscoe Runquist et al.csv",
+          "size": 743,
+          "checksum": "md5:616dfdfe698e316c40476da0e196c531"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "F1 seed viab_Briscoe Runquist et al.csv",
+      "url": "https://datadryad.org/downloads/file_stream/39063",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Pollen tube growth_Briscoe Runquist et al.csv",
+      "url": "https://datadryad.org/downloads/file_stream/39067",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Single-donor crosses_Briscoe Runquist et al.csv",
+      "url": "https://datadryad.org/downloads/file_stream/39070",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Single-donor crosses_Briscoe Runquist et al.csv",
+      "url": "https://zenodo.org/api/records/4995818/files/Single-donor%20crosses_Briscoe%20Runquist%20et%20al.csv/content",
+      "authenticated": true,
+      "sha256": "c8215abe65ebb0d097e4090b1bd519ea870f465105d6d391b08f065a88c9e707",
+      "schema": {
+        "rows": 1086,
+        "first_rows": [
+          [
+            "",
+            "Pop.type",
+            "Pat.ssp",
+            "Paternal.Pop",
+            "Mat.ssp",
+            "Maternal.Pop",
+            "Maternal.Genotype",
+            "Treatment",
+            "Fruit.Aborted",
+            "seeds",
+            "aborted",
+            "unfert",
+            "tot.seed",
+            "trt"
+          ],
+          [
+            "1",
+            "S",
+            "P",
+            "77P",
+            "P",
+            "77P",
+            "P27-3",
+            "4",
+            "1",
+            "79",
+            "0",
+            "24",
+            "103",
+            "4"
+          ],
+          [
+            "4",
+            "S",
+            "P",
+            "77P",
+            "P",
+            "77P",
+            "P27-2",
+            "4",
+            "1",
+            "78",
+            "0",
+            "26",
+            "104",
+            "4"
+          ],
+          [
+            "6",
+            "S",
+            "P",
+            "77P",
+            "P",
+            "77P",
+            "P27-1",
+            "4",
+            "1",
+            "94",
+            "0",
+            "17",
+            "111",
+            "4"
+          ],
+          [
+            "7",
+            "S",
+            "P",
+            "77P",
+            "P",
+            "77P",
+            "P27-1",
+            "4",
+            "1",
+            "91",
+            "0",
+            "19",
+            "110",
+            "4"
+          ],
+          [
+            "9",
+            "S",
+            "P",
+            "77P",
+            "P",
+            "77P",
+            "P26-3",
+            "4",
+            "1",
+            "85",
+            "0",
+            "29",
+            "114",
+            "4"
+          ],
+          [
+            "10",
+            "S",
+            "P",
+            "77P",
+            "P",
+            "77P",
+            "P26-3",
+            "4",
+            "1",
+            "83",
+            "0",
+            "21",
+            "104",
+            "4"
+          ],
+          [
+            "11",
+            "S",
+            "P",
+            "77P",
+            "P",
+            "77P",
+            "P26-3",
+            "4",
+            "1",
+            "77",
+            "2",
+            "24",
+            "103",
+            "4"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Pollen tube growth_Briscoe Runquist et al.csv",
+      "url": "https://zenodo.org/api/records/4995818/files/Pollen%20tube%20growth_Briscoe%20Runquist%20et%20al.csv/content",
+      "authenticated": true,
+      "sha256": "b807a0401eb2d4d3873e0a27c52bf588a62a3a423b03bdc738c92ec057aa7d64",
+      "schema": {
+        "rows": 250,
+        "first_rows": [
+          [
+            "",
+            "vial.num",
+            "Date",
+            "Date.since.1900",
+            "day",
+            "mat.ssp",
+            "pat.ssp",
+            "cross.type",
+            "rack",
+            "Time.Pollinated",
+            "Time.Collected",
+            "time.poll",
+            "time.coll",
+            "hours",
+            "time",
+            "site",
+            "Maternal.Genotype",
+            "Paternal.Genotype",
+            "ptube.len",
+            "style.len",
+            "day.fac",
+            "rate",
+            "prop",
+            "prop.rate"
+          ],
+          [
+            "1",
+            "1",
+            "9/14/12",
+            "41166",
+            "1",
+            "X",
+            "X",
+            "XX",
+            "16",
+            "10:39:00",
+            "15:02:00",
+            "10.65",
+            "15.03333333",
+            "4.383333333",
+            "4",
+            "S",
+            "X30,X3",
+            "X30,X16",
+            "3",
+            "15",
+            "1",
+            "0.684410646",
+            "0.2",
+            "0.045627376"
+          ],
+          [
+            "2",
+            "2",
+            "9/14/12",
+            "41166",
+            "1",
+            "P",
+            "P",
+            "PS",
+            "15",
+            "10:45:00",
+            "15:04:00",
+            "10.75",
+            "15.06666667",
+            "4.316666667",
+            "4",
+            "B",
+            "P26",
+            "",
+            "4",
+            "11",
+            "1",
+            "0.926640927",
+            "0.363636364",
+            "0.084240084"
+          ],
+          [
+            "3",
+            "4",
+            "9/14/12",
+            "41166",
+            "1",
+            "X",
+            "X",
+            "XX",
+            "15",
+            "10:51:00",
+            "15:06:00",
+            "10.85",
+            "15.1",
+            "4.25",
+            "4",
+            "B",
+            "X107,X101,X102,X30",
+            "X105,X15",
+            "4",
+            "15.5",
+            "1",
+            "0.941176471",
+            "0.258064516",
+            "0.060721063"
+          ],
+          [
+            "4",
+            "5",
+            "9/14/12",
+            "41166",
+            "1",
+            "P",
+            "X",
+            "XP",
+            "15",
+            "10:54:00",
+            "15:07:00",
+            "10.9",
+            "15.11666667",
+            "4.216666667",
+            "4",
+            "B",
+            "P28",
+            "X107,X101,X102,X30",
+            "4.5",
+            "6.5",
+            "1",
+            "1.067193676",
+            "0.692307692",
+            "0.164183642"
+          ],
+          [
+            "5",
+            "6",
+            "9/14/12",
+            "41166",
+            "1",
+            "P",
+            "P",
+            "PP",
+            "15",
+            "10:55:00",
+            "15:08:00",
+            "10.91666667",
+            "15.13333333",
+            "4.216666667",
+            "4",
+            "B",
+            "P28",
+            "P26",
+            "3",
+            "11",
+            "1",
+            "0.711462451",
+            "0.272727273",
+            "0.064678405"
+          ],
+          [
+            "6",
+            "8",
+            "9/14/12",
+            "41166",
+            "1",
+            "P",
+            "P",
+            "PP",
+            "14",
+            "11:02:00",
+            "15:10:00",
+            "11.03333333",
+            "15.16666667",
+            "4.133333333",
+            "4",
+            "S",
+            "P103",
+            "P26",
+            "0",
+            "11",
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "7",
+            "9",
+            "9/14/12",
+            "41166",
+            "1",
+            "X",
+            "X",
+            "XX",
+            "12",
+            "11:07:00",
+            "15:11:00",
+            "11.11666667",
+            "15.18333333",
+            "4.066666667",
+            "4",
+            "S",
+            "X26,X101",
+            "X30,X3",
+            "4.5",
+            "19",
+            "1",
+            "1.106557377",
+            "0.236842105",
+            "0.058239862"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "F1 seed viab_Briscoe Runquist et al.csv",
+      "url": "https://zenodo.org/api/records/4995818/files/F1%20seed%20viab_Briscoe%20Runquist%20et%20al.csv/content",
+      "authenticated": true,
+      "sha256": "7ed87b74e9dd772356a429f18632c84e9aeb154562cf9bf3d1f4af4c27585721",
+      "schema": {
+        "rows": 33,
+        "first_rows": [
+          [
+            "Family",
+            "xtype",
+            "mat.ssp",
+            "pat.ssp",
+            "viable",
+            "nonviable",
+            "total"
+          ],
+          [
+            "F1P-1",
+            "F1P",
+            "P",
+            "X",
+            "18",
+            "2",
+            "20"
+          ],
+          [
+            "F1P-2",
+            "F1P",
+            "P",
+            "X",
+            "10",
+            "10",
+            "20"
+          ],
+          [
+            "F1P-4",
+            "F1P",
+            "P",
+            "X",
+            "12",
+            "8",
+            "20"
+          ],
+          [
+            "F1P-6",
+            "F1P",
+            "P",
+            "X",
+            "12",
+            "8",
+            "20"
+          ],
+          [
+            "F1P-17",
+            "F1P",
+            "P",
+            "X",
+            "16",
+            "4",
+            "20"
+          ],
+          [
+            "F1P-29",
+            "F1P",
+            "P",
+            "X",
+            "9",
+            "11",
+            "20"
+          ],
+          [
+            "F1P-30",
+            "F1P",
+            "P",
+            "X",
+            "5",
+            "15",
+            "20"
+          ]
+        ]
+      }
+    }
+  ],
+  "all_expected_authenticated": true
+}
