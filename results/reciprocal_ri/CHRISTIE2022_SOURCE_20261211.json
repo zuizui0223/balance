@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "run": 48581468686,
+    "head": "c6aa5275a21b09958c31b4857a8767131551c34e",
+    "artifacts": [
+      {
+        "id": 16422357417,
+        "name": "ri-source-christie",
+        "digest": "sha256:102c1ea998da081248b8c3d48d7ba921c69769069077eeeea1c15878373c8b19"
+      },
+      {
+        "id": 16421379501,
+        "name": "ri-source-jewelflower",
+        "digest": "sha256:b1f8134655ce89d7fed103b8b7c6f8fe7755738af9df27f99299fd1f3cc31757"
+      },
+      {
+        "id": 16421022783,
+        "name": "ri-source-mimulus",
+        "digest": "sha256:96570355fe7cfda12f588982a7e530877fdb914ba2d2a279df36bf0070b8e5b2"
+      }
+    ]
+  },
+  "doi": "10.25338/B8GS8S",
+  "official_files": {
+    "README.txt": {
+      "size": 7661,
+      "algorithm": "sha256",
+      "digest": "73740ea577dc05dc2be40327ce1c936c5ab14c27cb1874d03e864554c690fa26",
+      "id": "1628045"
+    },
+    "RI_data_FINAL.csv": {
+      "size": 40624,
+      "algorithm": "sha256",
+      "digest": "152d60d3fc6166940987923bdc4e0c773f51deb839d5e03b8ec1168a7e3c2f7f",
+      "id": "1628046"
+    }
+  },
+  "attempts": [],
+  "mirrors": [
+    {
+      "id": 6784799,
+      "title": "Data and code used in: The strength of reproductive isolating barriers in seed plants: insights from studies quantifying premating and postmating reproductive barriers over the past 15 years",
+      "identifiers": [
+        "10.5281/zenodo.6784799",
+        "10.5281/zenodo.6784799",
+        "10.25338/B8GS8S"
+      ],
+      "files": [
+        {
+          "key": "03_calculate_total_RI_Fig3.R",
+          "size": 16556,
+          "checksum": "md5:7702873a7bd275067f34e081ef998b9e"
+        },
+        {
+          "key": "04_calculate_asymmetry_Fig4.R",
+          "size": 5526,
+          "checksum": "md5:d1f8883d3f561dac7ce728af81071f2a"
+        },
+        {
+          "key": "01_summarize_studies_Fig1.R",
+          "size": 9705,
+          "checksum": "md5:880d209224a02be4b451463dbdb5c8da"
+        },
+        {
+          "key": "02_calculate_barrier_strengths_Fig2.R",
+          "size": 15357,
+          "checksum": "md5:cd994ec771bfeec6ecd4f4724e1e3e3d"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "README.txt",
+      "url": "https://datadryad.org/downloads/file_stream/1628045",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "RI_data_FINAL.csv",
+      "url": "https://datadryad.org/downloads/file_stream/1628046",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "all_expected_authenticated": false
+}

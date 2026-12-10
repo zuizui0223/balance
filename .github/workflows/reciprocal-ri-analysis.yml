@@ -1,0 +1,42 @@
+name: Reciprocal Mimulus seed budgets and 89-pair supplement source
+on:
+  push:
+    branches: [analysis/reciprocal-barrier-cancellation-1211]
+    paths:
+      - scripts/analyze_mimulus_reciprocal_budgets.py
+      - scripts/recover_ri_article_supplement.py
+      - .github/workflows/reciprocal-ri-analysis.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mimulus:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6 openpyxl==3.1.5
+      - run: python -m scripts.analyze_mimulus_reciprocal_budgets --out artifacts/mimulus_budget/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mimulus-reciprocal
+          path: artifacts/mimulus_budget/RESULT.json
+          if-no-files-found: error
+  supplement:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python -m scripts.recover_ri_article_supplement --out artifacts/ri_supp
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ri-article-supplement
+          path: artifacts/ri_supp/
+          if-no-files-found: error
