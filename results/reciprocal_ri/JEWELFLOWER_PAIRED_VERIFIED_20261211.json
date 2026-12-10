@@ -1,0 +1,1554 @@
+{
+  "provenance": {
+    "run": 48587305427,
+    "job": 149297264057,
+    "head": "322ad4d1c4da81fab38951a9749728b8a577330e",
+    "artifact_id": 16426260374,
+    "artifact_digest": "sha256:8ade06f910effdb1b24e4275751d4e19c355acff0d3130547a2ccea156e99d30"
+  },
+  "crossing": {
+    "n_rows": 396,
+    "excluded_no_valid_paternal_species": [
+      {
+        "row": 322,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 323,
+        "mother": "Shes",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 324,
+        "mother": "Shes",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 325,
+        "mother": "Shes",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 326,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 327,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 328,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 329,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 330,
+        "mother": "Shes",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 331,
+        "mother": "Shes",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 332,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 333,
+        "mother": "Shes",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 334,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 335,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 336,
+        "mother": "Shes",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 337,
+        "mother": "Shes",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 338,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 339,
+        "mother": "Shes",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      },
+      {
+        "row": 340,
+        "mother": "Sbre",
+        "father": "NA",
+        "fruitset": 0,
+        "seedset": 0,
+        "viable": 0
+      }
+    ],
+    "nonclosing_or_missing_cross_rows": [],
+    "raw_groups": {
+      "SbrexSbre": {
+        "n": 90,
+        "n_mothers": 34,
+        "n_fathers": 17,
+        "fruit_count": 46,
+        "viable_seed_count": 662,
+        "seeded_crosses": 46
+      },
+      "SbrexShes": {
+        "n": 94,
+        "n_mothers": 32,
+        "n_fathers": 14,
+        "fruit_count": 38,
+        "viable_seed_count": 36,
+        "seeded_crosses": 17
+      },
+      "ShesxSbre": {
+        "n": 122,
+        "n_mothers": 26,
+        "n_fathers": 15,
+        "fruit_count": 42,
+        "viable_seed_count": 298,
+        "seeded_crosses": 36
+      },
+      "ShesxShes": {
+        "n": 90,
+        "n_mothers": 26,
+        "n_fathers": 19,
+        "fruit_count": 26,
+        "viable_seed_count": 144,
+        "seeded_crosses": 21
+      }
+    },
+    "paired_profiles": {
+      "all": {
+        "mothers": {
+          "Sbre": {
+            "n_paired_mothers": 24,
+            "all_mothers": 42,
+            "n_rows_in_pairs": 136,
+            "within_mean": [
+              0.47256944444444454,
+              5.799305555555556
+            ],
+            "between_mean": [
+              0.4013888888888888,
+              0.34027777777777785
+            ],
+            "budget": {
+              "fruit": -0.16325395341914373,
+              "viable_per_fruit": -2.6724772266294132,
+              "viable_per_pollination": -2.835731180048557,
+              "fruit_ratio": 0.8493754592211605,
+              "viable_ratio": 0.05867560771165131
+            },
+            "conditional_intervals": {
+              "fruit": {
+                "valid": 20000,
+                "percentile95": [
+                  -0.5689302660316049,
+                  0.11947365313429117
+                ]
+              },
+              "viable_per_fruit": {
+                "valid": 20000,
+                "percentile95": [
+                  -3.567273252862606,
+                  -1.9994050060545094
+                ]
+              },
+              "viable_per_pollination": {
+                "valid": 20000,
+                "percentile95": [
+                  -3.860375744799641,
+                  -2.1100198169829585
+                ]
+              }
+            },
+            "leave_one_mother": [
+              {
+                "fruit": -0.18055036238517896,
+                "viable_per_fruit": -2.604326678685408,
+                "viable_per_pollination": -2.7848770410705868,
+                "fruit_ratio": 0.8348106365834004,
+                "viable_ratio": 0.06173667964031675
+              },
+              {
+                "fruit": -0.18055036238517896,
+                "viable_per_fruit": -2.7656781416583027,
+                "viable_per_pollination": -2.9462285040434817,
+                "fruit_ratio": 0.8348106365834004,
+                "viable_ratio": 0.052537477650942105
+              },
+              {
+                "fruit": -0.1426670444828776,
+                "viable_per_fruit": -2.5843851433603326,
+                "viable_per_pollination": -2.7270521878432104,
+                "fruit_ratio": 0.8670427074939564,
+                "viable_ratio": 0.06541182752636499
+              },
+              {
+                "fruit": -0.1965379131454911,
+                "viable_per_fruit": -2.597689984197771,
+                "viable_per_pollination": -2.794227897343262,
+                "fruit_ratio": 0.8215701823949247,
+                "viable_ratio": 0.06116207951070337
+              },
+              {
+                "fruit": -0.21616948197813632,
+                "viable_per_fruit": -2.629245335261179,
+                "viable_per_pollination": -2.8454148172393157,
+                "fruit_ratio": 0.8055987558320373,
+                "viable_ratio": 0.058110156644770095
+              },
+              {
+                "fruit": -0.176803214055508,
+                "viable_per_fruit": -2.604507818250297,
+                "viable_per_pollination": -2.7813110323058052,
+                "fruit_ratio": 0.8379446640316204,
+                "viable_ratio": 0.061957226182760866
+              },
+              {
+                "fruit": -0.1758906664636643,
+                "viable_per_fruit": -2.632528018979335,
+                "viable_per_pollination": -2.8084186854429993,
+                "fruit_ratio": 0.8387096774193548,
+                "viable_ratio": 0.06030027073590944
+              },
+              {
+                "fruit": -0.212273879077306,
+                "viable_per_fruit": -2.571855139901341,
+                "viable_per_pollination": -2.784129018978647,
+                "fruit_ratio": 0.808743169398907,
+                "viable_ratio": 0.06178287731685791
+              },
+              {
+                "fruit": -0.1992198737867157,
+                "viable_per_fruit": -2.6537459483718178,
+                "viable_per_pollination": -2.8529658221585334,
+                "fruit_ratio": 0.8193697156033818,
+                "viable_ratio": 0.05767301905717152
+              },
+              {
+                "fruit": -0.17146601100454467,
+                "viable_per_fruit": -2.701596305319668,
+                "viable_per_pollination": -2.8730623163242126,
+                "fruit_ratio": 0.8424289008455033,
+                "viable_ratio": 0.05652556211531215
+              },
+              {
+                "fruit": -0.11816742928018291,
+                "viable_per_fruit": -2.673498366989607,
+                "viable_per_pollination": -2.79166579626979,
+                "fruit_ratio": 0.888547271329746,
+                "viable_ratio": 0.061318983856838954
+              },
+              {
+                "fruit": -0.16325395341914362,
+                "viable_per_fruit": -2.6724772266294132,
+                "viable_per_pollination": -2.835731180048557,
+                "fruit_ratio": 0.8493754592211606,
+                "viable_ratio": 0.05867560771165131
+              },
+              {
+                "fruit": -0.16325395341914362,
+                "viable_per_fruit": -2.6724772266294132,
+                "viable_per_pollination": -2.835731180048557,
+                "fruit_ratio": 0.8493754592211606,
+                "viable_ratio": 0.05867560771165131
+              },
+              {
+                "fruit": -0.16325395341914362,
+                "viable_per_fruit": -2.6724772266294132,
+                "viable_per_pollination": -2.835731180048557,
+                "fruit_ratio": 0.8493754592211606,
+                "viable_ratio": 0.05867560771165131
+              },
+              {
+                "fruit": -0.16325395341914362,
+                "viable_per_fruit": -2.6724772266294132,
+                "viable_per_pollination": -2.835731180048557,
+                "fruit_ratio": 0.8493754592211606,
+                "viable_ratio": 0.05867560771165131
+              },
+              {
+                "fruit": -0.16325395341914362,
+                "viable_per_fruit": -2.6724772266294132,
+                "viable_per_pollination": -2.835731180048557,
+                "fruit_ratio": 0.8493754592211606,
+                "viable_ratio": 0.05867560771165131
+              },
+              {
+                "fruit": -0.20513856380059584,
+                "viable_per_fruit": -3.071519136429001,
+                "viable_per_pollination": -3.2766577002295967,
+                "fruit_ratio": 0.8145344436033306,
+                "viable_ratio": 0.037754232127633666
+              },
+              {
+                "fruit": -0.13342325529000296,
+                "viable_per_fruit": -2.648180828626721,
+                "viable_per_pollination": -2.781604083916724,
+                "fruit_ratio": 0.8750946252838755,
+                "viable_ratio": 0.06193907217798004
+              },
+              {
+                "fruit": -0.16325395341914362,
+                "viable_per_fruit": -2.6724772266294132,
+                "viable_per_pollination": -2.835731180048557,
+                "fruit_ratio": 0.8493754592211606,
+                "viable_ratio": 0.05867560771165131
+              },
+              {
+                "fruit": -0.07095173597228484,
+                "viable_per_fruit": -2.6746170502126754,
+                "viable_per_pollination": -2.7455687861849607,
+                "fruit_ratio": 0.9315068493150681,
+                "viable_ratio": 0.06421176778928059
+              },
+              {
+                "fruit": -0.1714660110045448,
+                "viable_per_fruit": -2.7129702924849584,
+                "viable_per_pollination": -2.8844363034895033,
+                "fruit_ratio": 0.8424289008455031,
+                "viable_ratio": 0.05588628356214312
+              },
+              {
+                "fruit": -0.16325395341914362,
+                "viable_per_fruit": -2.6724772266294132,
+                "viable_per_pollination": -2.835731180048557,
+                "fruit_ratio": 0.8493754592211606,
+                "viable_ratio": 0.05867560771165131
+              },
+              {
+                "fruit": -0.07095173597228484,
+                "viable_per_fruit": -2.7131772830063623,
+                "viable_per_pollination": -2.784129018978647,
+                "fruit_ratio": 0.9315068493150681,
+                "viable_ratio": 0.06178287731685791
+              },
+              {
+                "fruit": -0.16325395341914362,
+                "viable_per_fruit": -2.6724772266294132,
+                "viable_per_pollination": -2.835731180048557,
+                "fruit_ratio": 0.8493754592211606,
+                "viable_ratio": 0.05867560771165131
+              }
+            ],
+            "paired_mother_ids": [
+              "12_a10",
+              "12_d10",
+              "12_f4",
+              "12_f6",
+              "12_h5",
+              "13_a10",
+              "13_a4",
+              "13_a5",
+              "13_b6",
+              "13_b9",
+              "664",
+              "665",
+              "666",
+              "668",
+              "672",
+              "677",
+              "678",
+              "679",
+              "680",
+              "682",
+              "683",
+              "685",
+              "688",
+              "689"
+            ]
+          },
+          "Shes": {
+            "n_paired_mothers": 24,
+            "all_mothers": 28,
+            "n_rows_in_pairs": 203,
+            "within_mean": [
+              0.1978174603174603,
+              0.9184854497354497
+            ],
+            "between_mean": [
+              0.20615721084471084,
+              0.995197163947164
+            ],
+            "budget": {
+              "fruit": 0.041294349293271235,
+              "viable_per_fruit": 0.038920459759537306,
+              "viable_per_pollination": 0.08021480905280866,
+              "fruit_ratio": 1.0421588191146867,
+              "viable_ratio": 1.0835197925386946
+            },
+            "conditional_intervals": {
+              "fruit": {
+                "valid": 19999,
+                "percentile95": [
+                  -0.31060592885310745,
+                  0.41491528889876766
+                ]
+              },
+              "viable_per_fruit": {
+                "valid": 19998,
+                "percentile95": [
+                  -0.5876020791327216,
+                  0.5409066628047083
+                ]
+              },
+              "viable_per_pollination": {
+                "valid": 19998,
+                "percentile95": [
+                  -0.5219880894820191,
+                  0.5651061765082569
+                ]
+              }
+            },
+            "leave_one_mother": [
+              {
+                "fruit": 0.08433377877437932,
+                "viable_per_fruit": 0.0423067552150295,
+                "viable_per_pollination": 0.1266405339894089,
+                "fruit_ratio": 1.0879919818401493,
+                "viable_ratio": 1.1350089473038747
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": 0.08433377877437932,
+                "viable_per_fruit": 0.004995347052408539,
+                "viable_per_pollination": 0.089329125826788,
+                "fruit_ratio": 1.0879919818401493,
+                "viable_ratio": 1.0934404766109158
+              },
+              {
+                "fruit": 0.09538943231354532,
+                "viable_per_fruit": -0.0037686880748680636,
+                "viable_per_pollination": 0.09162074423867722,
+                "fruit_ratio": 1.100087181214762,
+                "viable_ratio": 1.0959490982433444
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": 0.032484769702844994,
+                "viable_per_fruit": 0.0582219870563146,
+                "viable_per_pollination": 0.09070675675915978,
+                "fruit_ratio": 1.0330181598506205,
+                "viable_ratio": 1.094947872113135
+              },
+              {
+                "fruit": 0.05203092001879618,
+                "viable_per_fruit": 0.07460961397061282,
+                "viable_per_pollination": 0.1266405339894089,
+                "fruit_ratio": 1.0534083134146666,
+                "viable_ratio": 1.1350089473038747
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": 0.09538943231354532,
+                "viable_per_fruit": 0.03125110167586362,
+                "viable_per_pollination": 0.1266405339894089,
+                "fruit_ratio": 1.100087181214762,
+                "viable_ratio": 1.1350089473038747
+              },
+              {
+                "fruit": 0.000032439451109739636,
+                "viable_per_fruit": 0.07177356436419645,
+                "viable_per_pollination": 0.07180600381530614,
+                "fruit_ratio": 1.0000324399772744,
+                "viable_ratio": 1.0744468852479656
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": -0.028452781272724836,
+                "viable_per_fruit": 0.1086675903255335,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 0.9719481872189997,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": -0.010554659778263075,
+                "viable_per_fruit": 0.09076946883107165,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 0.9895008451929214,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": 0.043002869002385036,
+                "viable_per_fruit": 0.058032962221675914,
+                "viable_per_pollination": 0.10103583122406075,
+                "fruit_ratio": 1.0439408899152192,
+                "viable_ratio": 1.1063162817198176
+              },
+              {
+                "fruit": 0.01990950708256406,
+                "viable_per_fruit": 0.12555554864985755,
+                "viable_per_pollination": 0.14546505573242144,
+                "fruit_ratio": 1.0201090232081969,
+                "viable_ratio": 1.1565773181287515
+              },
+              {
+                "fruit": 0.0418737378391865,
+                "viable_per_fruit": -0.22141622088499793,
+                "viable_per_pollination": -0.1795424830458113,
+                "fruit_ratio": 1.0427628089530072,
+                "viable_ratio": 0.8356524491277718
+              },
+              {
+                "fruit": 0.08580090195365649,
+                "viable_per_fruit": 0.012104223095997695,
+                "viable_per_pollination": 0.09790512504965426,
+                "fruit_ratio": 1.0895893715928158,
+                "viable_ratio": 1.1028581465329057
+              },
+              {
+                "fruit": 0.041294349293271235,
+                "viable_per_fruit": 0.03892045975953752,
+                "viable_per_pollination": 0.08021480905280866,
+                "fruit_ratio": 1.0421588191146867,
+                "viable_ratio": 1.0835197925386946
+              },
+              {
+                "fruit": -0.015404282424240252,
+                "viable_per_fruit": 0.05681423672168476,
+                "viable_per_pollination": 0.04140995429744425,
+                "fruit_ratio": 0.9847137566545792,
+                "viable_ratio": 1.0422793048535623
+              }
+            ],
+            "paired_mother_ids": [
+              "12_o1",
+              "12_q7",
+              "12_s2",
+              "12_t4",
+              "13_m6",
+              "13_n2",
+              "13_p1",
+              "13_p5",
+              "13_t4",
+              "13_u3",
+              "144",
+              "14_q7",
+              "14_s3",
+              "14_t3",
+              "14_t8",
+              "154",
+              "159",
+              "160",
+              "541",
+              "544",
+              "547",
+              "549",
+              "559",
+              "571"
+            ]
+          }
+        },
+        "direction_difference": {
+          "fruit": {
+            "Sbre_minus_Shes": -0.20454830271241498,
+            "valid": 19999,
+            "percentile95": [
+              -0.7476656886804229,
+              0.24796908089159353
+            ]
+          },
+          "viable_per_fruit": {
+            "Sbre_minus_Shes": -2.7113976863889504,
+            "valid": 19998,
+            "percentile95": [
+              -3.7111578797912825,
+              -1.7827132526511205
+            ]
+          },
+          "viable_per_pollination": {
+            "Sbre_minus_Shes": -2.9159459891013655,
+            "valid": 19998,
+            "percentile95": [
+              -4.022204354743882,
+              -1.9573080493146835
+            ]
+          }
+        }
+      },
+      "sympatric": {
+        "mothers": {
+          "Sbre": {
+            "n_paired_mothers": 10,
+            "all_mothers": 10,
+            "n_rows_in_pairs": 85,
+            "within_mean": [
+              0.7675000000000001,
+              10.251666666666667
+            ],
+            "between_mean": [
+              0.8466666666666665,
+              0.4666666666666667
+            ],
+            "budget": {
+              "fruit": 0.09816859188312,
+              "viable_per_fruit": -3.1877489379222386,
+              "viable_per_pollination": -3.089580346039119,
+              "fruit_ratio": 1.10314875135722,
+              "viable_ratio": 0.045521053487237846
+            },
+            "conditional_intervals": {
+              "fruit": {
+                "valid": 20000,
+                "percentile95": [
+                  -0.058961984739549965,
+                  0.2519639898497018
+                ]
+              },
+              "viable_per_fruit": {
+                "valid": 20000,
+                "percentile95": [
+                  -3.9103440549389963,
+                  -2.7398625484178627
+                ]
+              },
+              "viable_per_pollination": {
+                "valid": 20000,
+                "percentile95": [
+                  -3.8523008742112546,
+                  -2.629811921267572
+                ]
+              }
+            },
+            "leave_one_mother": [
+              {
+                "fruit": 0.11207946590657111,
+                "viable_per_fruit": -3.156792361682184,
+                "viable_per_pollination": -3.044712895775613,
+                "fruit_ratio": 1.1186017478152308,
+                "viable_ratio": 0.04760997905160922
+              },
+              {
+                "fruit": 0.11207946590657111,
+                "viable_per_fruit": -3.4958783048881372,
+                "viable_per_pollination": -3.383798838981566,
+                "fruit_ratio": 1.1186017478152308,
+                "viable_ratio": 0.03391835929796884
+              },
+              {
+                "fruit": 0.1557545294092328,
+                "viable_per_fruit": -3.094727469144115,
+                "viable_per_pollination": -2.938972939734882,
+                "fruit_ratio": 1.1685393258426966,
+                "viable_ratio": 0.052920052920052925
+              },
+              {
+                "fruit": 0.0874173035225023,
+                "viable_per_fruit": -3.1453729202566247,
+                "viable_per_pollination": -3.057955616734123,
+                "fruit_ratio": 1.0913520097442144,
+                "viable_ratio": 0.04698364968990791
+              },
+              {
+                "fruit": 0.05742105336870696,
+                "viable_per_fruit": -3.1869846745562187,
+                "viable_per_pollination": -3.1295636211875117,
+                "fruit_ratio": 1.0591016548463354,
+                "viable_ratio": 0.043736878936319105
+              },
+              {
+                "fruit": 0.10899028370840488,
+                "viable_per_fruit": -3.133230234885151,
+                "viable_per_pollination": -3.0242399511767464,
+                "fruit_ratio": 1.115151515151515,
+                "viable_ratio": 0.04859474161378059
+              },
+              {
+                "fruit": 0.10824443979073099,
+                "viable_per_fruit": -3.160559564754992,
+                "viable_per_pollination": -3.052315124964261,
+                "fruit_ratio": 1.1143200962695545,
+                "viable_ratio": 0.04724940938238272
+              },
+              {
+                "fruit": 0.06334875300198223,
+                "viable_per_fruit": -3.08220446438447,
+                "viable_per_pollination": -3.018855711382488,
+                "fruit_ratio": 1.0653983353151009,
+                "viable_ratio": 0.04885709300296633
+              },
+              {
+                "fruit": 0.07277973021844841,
+                "viable_per_fruit": -3.2127854929288637,
+                "viable_per_pollination": -3.1400057627104156,
+                "fruit_ratio": 1.0754936120789778,
+                "viable_ratio": 0.0432825484764543
+              },
+              {
+                "fruit": 0.10466340862367027,
+                "viable_per_fruit": -3.282890835014062,
+                "viable_per_pollination": -3.178227426390392,
+                "fruit_ratio": 1.1103368176538906,
+                "viable_ratio": 0.04165943412601979
+              }
+            ],
+            "paired_mother_ids": [
+              "12_a10",
+              "12_d10",
+              "12_f4",
+              "12_f6",
+              "12_h5",
+              "13_a10",
+              "13_a4",
+              "13_a5",
+              "13_b6",
+              "13_b9"
+            ]
+          },
+          "Shes": {
+            "n_paired_mothers": 14,
+            "all_mothers": 14,
+            "n_rows_in_pairs": 93,
+            "within_mean": [
+              0.15,
+              0.3607142857142857
+            ],
+            "between_mean": [
+              0.10357142857142856,
+              0.12142857142857143
+            ],
+            "budget": {
+              "fruit": -0.37037378829689427,
+              "viable_per_fruit": -0.7183862039282036,
+              "viable_per_pollination": -1.088759992225098,
+              "fruit_ratio": 0.6904761904761905,
+              "viable_ratio": 0.33663366336633666
+            },
+            "conditional_intervals": {
+              "fruit": {
+                "valid": 19331,
+                "percentile95": [
+                  -1.8245492920510458,
+                  0.1512309697239235
+                ]
+              },
+              "viable_per_fruit": {
+                "valid": 17729,
+                "percentile95": [
+                  -2.851562482724413,
+                  0.5622082993806784
+                ]
+              },
+              "viable_per_pollination": {
+                "valid": 17729,
+                "percentile95": [
+                  -3.2676659890376327,
+                  -0.2101841663971911
+                ]
+              }
+            },
+            "leave_one_mother": [
+              {
+                "fruit": -0.2702903297399117,
+                "viable_per_fruit": -0.5977983003163659,
+                "viable_per_pollination": -0.8680886300562776,
+                "fruit_ratio": 0.7631578947368421,
+                "viable_ratio": 0.419753086419753
+              },
+              {
+                "fruit": -0.37037378829689444,
+                "viable_per_fruit": -0.7183862039282036,
+                "viable_per_pollination": -1.088759992225098,
+                "fruit_ratio": 0.6904761904761904,
+                "viable_ratio": 0.33663366336633666
+              },
+              {
+                "fruit": -0.2702903297399117,
+                "viable_per_fruit": -0.7780601241473096,
+                "viable_per_pollination": -1.0483504538872213,
+                "fruit_ratio": 0.7631578947368421,
+                "viable_ratio": 0.35051546391752586
+              },
+              {
+                "fruit": -0.24362208265775043,
+                "viable_per_fruit": -0.7943655841939241,
+                "viable_per_pollination": -1.0379876668516745,
+                "fruit_ratio": 0.7837837837837838,
+                "viable_ratio": 0.35416666666666674
+              },
+              {
+                "fruit": -0.37037378829689444,
+                "viable_per_fruit": -0.7183862039282036,
+                "viable_per_pollination": -1.088759992225098,
+                "fruit_ratio": 0.6904761904761904,
+                "viable_ratio": 0.33663366336633666
+              },
+              {
+                "fruit": -0.37037378829689444,
+                "viable_per_fruit": -0.7183862039282036,
+                "viable_per_pollination": -1.088759992225098,
+                "fruit_ratio": 0.6904761904761904,
+                "viable_ratio": 0.33663366336633666
+              },
+              {
+                "fruit": -0.37037378829689444,
+                "viable_per_fruit": -0.7183862039282036,
+                "viable_per_pollination": -1.088759992225098,
+                "fruit_ratio": 0.6904761904761904,
+                "viable_ratio": 0.33663366336633666
+              },
+              {
+                "fruit": -0.45953232937844,
+                "viable_per_fruit": -2.3882798140989285,
+                "viable_per_pollination": -2.847812143477369,
+                "fruit_ratio": 0.6315789473684211,
+                "viable_ratio": 0.057971014492753624
+              },
+              {
+                "fruit": -0.8938178760220964,
+                "viable_per_fruit": 0.02572924596581916,
+                "viable_per_pollination": -0.8680886300562773,
+                "fruit_ratio": 0.4090909090909091,
+                "viable_ratio": 0.4197530864197531
+              },
+              {
+                "fruit": -0.37037378829689444,
+                "viable_per_fruit": -0.7183862039282036,
+                "viable_per_pollination": -1.088759992225098,
+                "fruit_ratio": 0.6904761904761904,
+                "viable_ratio": 0.33663366336633666
+              },
+              {
+                "fruit": -0.24362208265775043,
+                "viable_per_fruit": -0.6244665473985269,
+                "viable_per_pollination": -0.8680886300562773,
+                "fruit_ratio": 0.7837837837837838,
+                "viable_ratio": 0.4197530864197531
+              },
+              {
+                "fruit": -0.5187937934151675,
+                "viable_per_fruit": -0.6951293417639365,
+                "viable_per_pollination": -1.2139231351791042,
+                "fruit_ratio": 0.5952380952380952,
+                "viable_ratio": 0.297029702970297
+              },
+              {
+                "fruit": -0.37037378829689444,
+                "viable_per_fruit": -0.7183862039282036,
+                "viable_per_pollination": -1.088759992225098,
+                "fruit_ratio": 0.6904761904761904,
+                "viable_ratio": 0.33663366336633666
+              },
+              {
+                "fruit": -0.37037378829689444,
+                "viable_per_fruit": -0.7183862039282036,
+                "viable_per_pollination": -1.088759992225098,
+                "fruit_ratio": 0.6904761904761904,
+                "viable_ratio": 0.33663366336633666
+              }
+            ],
+            "paired_mother_ids": [
+              "12_o1",
+              "12_q7",
+              "12_s2",
+              "12_t4",
+              "13_m6",
+              "13_n2",
+              "13_p1",
+              "13_p5",
+              "13_t4",
+              "13_u3",
+              "14_q7",
+              "14_s3",
+              "14_t3",
+              "14_t8"
+            ]
+          }
+        },
+        "direction_difference": {
+          "fruit": {
+            "Sbre_minus_Shes": 0.46854238018001426,
+            "valid": 19331,
+            "percentile95": [
+              -0.07976631370987083,
+              1.9170776927054929
+            ]
+          },
+          "viable_per_fruit": {
+            "Sbre_minus_Shes": -2.4693627339940347,
+            "valid": 17729,
+            "percentile95": [
+              -3.962145149881937,
+              -0.28431907009767865
+            ]
+          },
+          "viable_per_pollination": {
+            "Sbre_minus_Shes": -2.000820353814021,
+            "valid": 17729,
+            "percentile95": [
+              -3.2101819238630456,
+              0.23607455894215834
+            ]
+          }
+        }
+      },
+      "allopatric": {
+        "mothers": {
+          "Sbre": {
+            "n_paired_mothers": 14,
+            "all_mothers": 32,
+            "n_rows_in_pairs": 51,
+            "within_mean": [
+              0.2619047619047619,
+              2.6190476190476195
+            ],
+            "between_mean": [
+              0.08333333333333333,
+              0.25
+            ],
+            "budget": {
+              "fruit": -1.1451323043030028,
+              "viable_per_fruit": -1.2039728043259361,
+              "viable_per_pollination": -2.349105108628939,
+              "fruit_ratio": 0.3181818181818181,
+              "viable_ratio": 0.09545454545454543
+            },
+            "conditional_intervals": {
+              "fruit": {
+                "valid": 17662,
+                "percentile95": [
+                  -2.302585092994046,
+                  0
+                ]
+              },
+              "viable_per_fruit": {
+                "valid": 17662,
+                "percentile95": [
+                  -2.473345827386924,
+                  -0.6198159074743954
+                ]
+              },
+              "viable_per_pollination": {
+                "valid": 17662,
+                "percentile95": [
+                  -4.650780697240143,
+                  -0.8056251639866356
+                ]
+              }
+            },
+            "leave_one_mother": [
+              {
+                "fruit": -0.9985288301111273,
+                "viable_per_fruit": -1.1718844897744352,
+                "viable_per_pollination": -2.1704133198855624,
+                "fruit_ratio": 0.3684210526315789,
+                "viable_ratio": 0.1141304347826087
+              },
+              {
+                "fruit": -1.1451323043030028,
+                "viable_per_fruit": -1.203972804325936,
+                "viable_per_pollination": -2.3491051086289385,
+                "fruit_ratio": 0.3181818181818181,
+                "viable_ratio": 0.09545454545454544
+              },
+              {
+                "fruit": -1.1451323043030028,
+                "viable_per_fruit": -1.203972804325936,
+                "viable_per_pollination": -2.3491051086289385,
+                "fruit_ratio": 0.3181818181818181,
+                "viable_ratio": 0.09545454545454544
+              },
+              {
+                "fruit": -1.1451323043030028,
+                "viable_per_fruit": -1.203972804325936,
+                "viable_per_pollination": -2.3491051086289385,
+                "fruit_ratio": 0.3181818181818181,
+                "viable_ratio": 0.09545454545454544
+              },
+              {
+                "fruit": -1.1451323043030028,
+                "viable_per_fruit": -1.203972804325936,
+                "viable_per_pollination": -2.3491051086289385,
+                "fruit_ratio": 0.3181818181818181,
+                "viable_ratio": 0.09545454545454544
+              },
+              {
+                "fruit": -1.1451323043030028,
+                "viable_per_fruit": -1.203972804325936,
+                "viable_per_pollination": -2.3491051086289385,
+                "fruit_ratio": 0.3181818181818181,
+                "viable_ratio": 0.09545454545454544
+              },
+              {
+                "fruit": -1.897119984885881,
+                "viable_per_fruit": -2.33214389523559,
+                "viable_per_pollination": -4.229263880121471,
+                "fruit_ratio": 0.15000000000000002,
+                "viable_ratio": 0.014563106796116509
+              },
+              {
+                "fruit": -1.0498221244986778,
+                "viable_per_fruit": -1.076139432816051,
+                "viable_per_pollination": -2.125961557314729,
+                "fruit_ratio": 0.35,
+                "viable_ratio": 0.11931818181818181
+              },
+              {
+                "fruit": -1.1451323043030028,
+                "viable_per_fruit": -1.203972804325936,
+                "viable_per_pollination": -2.3491051086289385,
+                "fruit_ratio": 0.3181818181818181,
+                "viable_ratio": 0.09545454545454544
+              },
+              {
+                "fruit": -0.826678573184468,
+                "viable_per_fruit": -1.1260112628562242,
+                "viable_per_pollination": -1.9526898360406921,
+                "fruit_ratio": 0.43749999999999994,
+                "viable_ratio": 0.14189189189189189
+              },
+              {
+                "fruit": -1.55814461804655,
+                "viable_per_fruit": -0.8890217037586036,
+                "viable_per_pollination": -2.4471663218051534,
+                "fruit_ratio": 0.21052631578947367,
+                "viable_ratio": 0.08653846153846154
+              },
+              {
+                "fruit": -1.1451323043030028,
+                "viable_per_fruit": -1.203972804325936,
+                "viable_per_pollination": -2.3491051086289385,
+                "fruit_ratio": 0.3181818181818181,
+                "viable_ratio": 0.09545454545454544
+              },
+              {
+                "fruit": -0.826678573184468,
+                "viable_per_fruit": -1.3105825393841941,
+                "viable_per_pollination": -2.137261112568662,
+                "fruit_ratio": 0.43749999999999994,
+                "viable_ratio": 0.11797752808988764
+              },
+              {
+                "fruit": -1.1451323043030028,
+                "viable_per_fruit": -1.203972804325936,
+                "viable_per_pollination": -2.3491051086289385,
+                "fruit_ratio": 0.3181818181818181,
+                "viable_ratio": 0.09545454545454544
+              }
+            ],
+            "paired_mother_ids": [
+              "664",
+              "665",
+              "666",
+              "668",
+              "672",
+              "677",
+              "678",
+              "679",
+              "680",
+              "682",
+              "683",
+              "685",
+              "688",
+              "689"
+            ]
+          },
+          "Shes": {
+            "n_paired_mothers": 10,
+            "all_mothers": 14,
+            "n_rows_in_pairs": 110,
+            "within_mean": [
+              0.26476190476190475,
+              1.6993650793650794
+            ],
+            "between_mean": [
+              0.349777306027306,
+              2.2184731934731934
+            ],
+            "budget": {
+              "fruit": 0.2784657339641423,
+              "viable_per_fruit": -0.011901223950403333,
+              "viable_per_pollination": 0.26656451001373904,
+              "fruit_ratio": 1.321101335714645,
+              "viable_ratio": 1.3054718026229328
+            },
+            "conditional_intervals": {
+              "fruit": {
+                "valid": 19885,
+                "percentile95": [
+                  -0.011299069794534322,
+                  1.0409189724350916
+                ]
+              },
+              "viable_per_fruit": {
+                "valid": 19885,
+                "percentile95": [
+                  -0.7735741223443652,
+                  0.5799184880332979
+                ]
+              },
+              "viable_per_pollination": {
+                "valid": 19885,
+                "percentile95": [
+                  -0.10051080125248553,
+                  0.9695565755985924
+                ]
+              }
+            },
+            "leave_one_mother": [
+              {
+                "fruit": 0.2784657339641423,
+                "viable_per_fruit": -0.011901223950403222,
+                "viable_per_pollination": 0.26656451001373904,
+                "fruit_ratio": 1.321101335714645,
+                "viable_ratio": 1.3054718026229328
+              },
+              {
+                "fruit": 0.1783152548888344,
+                "viable_per_fruit": 0.08824925512490471,
+                "viable_per_pollination": 0.26656451001373904,
+                "fruit_ratio": 1.1952020551391056,
+                "viable_ratio": 1.3054718026229328
+              },
+              {
+                "fruit": 0.2784657339641423,
+                "viable_per_fruit": -0.011901223950403222,
+                "viable_per_pollination": 0.26656451001373904,
+                "fruit_ratio": 1.321101335714645,
+                "viable_ratio": 1.3054718026229328
+              },
+              {
+                "fruit": 0.20430878571966848,
+                "viable_per_fruit": 0.06225572429407055,
+                "viable_per_pollination": 0.26656451001373904,
+                "fruit_ratio": 1.2266768752829904,
+                "viable_ratio": 1.3054718026229328
+              },
+              {
+                "fruit": 0.3497039235551249,
+                "viable_per_fruit": 0.04145424953343972,
+                "viable_per_pollination": 0.39115817308856476,
+                "fruit_ratio": 1.4186474583109197,
+                "viable_ratio": 1.478692384258078
+              },
+              {
+                "fruit": 0.32074817283759877,
+                "viable_per_fruit": 0.09736416565314945,
+                "viable_per_pollination": 0.4181123384907481,
+                "fruit_ratio": 1.378158479451583,
+                "viable_ratio": 1.5190913172430685
+              },
+              {
+                "fruit": 0.3479917022529087,
+                "viable_per_fruit": -0.33651041640039486,
+                "viable_per_pollination": 0.011481285852513755,
+                "fruit_ratio": 1.4162204982517481,
+                "viable_ratio": 1.01154744878432
+              },
+              {
+                "fruit": 0.4047397949885325,
+                "viable_per_fruit": -0.09401140948539505,
+                "viable_per_pollination": 0.31072838550313747,
+                "fruit_ratio": 1.4989124247845176,
+                "viable_ratio": 1.3644185749872446
+              },
+              {
+                "fruit": 0.2784657339641423,
+                "viable_per_fruit": -0.011901223950403222,
+                "viable_per_pollination": 0.26656451001373904,
+                "fruit_ratio": 1.321101335714645,
+                "viable_ratio": 1.3054718026229328
+              },
+              {
+                "fruit": 0.19728638430245213,
+                "viable_per_fruit": 0.02743662860023737,
+                "viable_per_pollination": 0.22472301290268926,
+                "fruit_ratio": 1.2180928334255672,
+                "viable_ratio": 1.251975886993634
+              }
+            ],
+            "paired_mother_ids": [
+              "144",
+              "154",
+              "159",
+              "160",
+              "541",
+              "544",
+              "547",
+              "549",
+              "559",
+              "571"
+            ]
+          }
+        },
+        "direction_difference": {
+          "fruit": {
+            "Sbre_minus_Shes": -1.4235980382671451,
+            "valid": 17564,
+            "percentile95": [
+              -2.729493195120489,
+              -0.19549859511872797
+            ]
+          },
+          "viable_per_fruit": {
+            "Sbre_minus_Shes": -1.1920715803755328,
+            "valid": 17564,
+            "percentile95": [
+              -2.7087294043068026,
+              -0.22104313058426137
+            ]
+          },
+          "viable_per_pollination": {
+            "Sbre_minus_Shes": -2.615669618642678,
+            "valid": 17564,
+            "percentile95": [
+              -4.998818697551505,
+              -1.0198375875434773
+            ]
+          }
+        }
+      }
+    }
+  },
+  "f1_audit": {
+    "n_target_rows": 455,
+    "nonmonotone_rows": [
+      {
+        "row": 1312,
+        "s": "Sbre",
+        "t": "Sbre",
+        "mat": "681",
+        "pat": "233",
+        "sample": "NO",
+        "survival": [
+          0,
+          1,
+          1
+        ],
+        "matched_cross_key": true
+      },
+      {
+        "row": 1314,
+        "s": "Sbre",
+        "t": "Sbre",
+        "mat": "681",
+        "pat": "233",
+        "sample": "NO",
+        "survival": [
+          0,
+          1,
+          1
+        ],
+        "matched_cross_key": true
+      },
+      {
+        "row": 1921,
+        "s": "Shes",
+        "t": "Sbre",
+        "mat": "549",
+        "pat": "233",
+        "sample": "NO",
+        "survival": [
+          0,
+          1,
+          1
+        ],
+        "matched_cross_key": true
+      }
+    ],
+    "all_target": {
+      "SbrexSbre": {
+        "n_seeds": 87,
+        "n_parent_cross_keys": 7,
+        "n_matched_cross_rows": 80,
+        "sample_labels": {
+          "NO": 87
+        },
+        "alive_counts": [
+          77,
+          79,
+          68
+        ]
+      },
+      "SbrexShes": {
+        "n_seeds": 16,
+        "n_parent_cross_keys": 4,
+        "n_matched_cross_rows": 16,
+        "sample_labels": {
+          "NO": 16
+        },
+        "alive_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      "ShesxSbre": {
+        "n_seeds": 248,
+        "n_parent_cross_keys": 10,
+        "n_matched_cross_rows": 248,
+        "sample_labels": {
+          "NO": 248
+        },
+        "alive_counts": [
+          178,
+          178,
+          140
+        ]
+      },
+      "ShesxShes": {
+        "n_seeds": 104,
+        "n_parent_cross_keys": 7,
+        "n_matched_cross_rows": 104,
+        "sample_labels": {
+          "NO": 104
+        },
+        "alive_counts": [
+          100,
+          100,
+          84
+        ]
+      }
+    },
+    "matched_cross_keys_only": {
+      "SbrexSbre": {
+        "n_seeds": 80,
+        "n_parent_cross_keys": 6,
+        "n_matched_cross_rows": 80,
+        "sample_labels": {
+          "NO": 80
+        },
+        "alive_counts": [
+          71,
+          73,
+          65
+        ]
+      },
+      "SbrexShes": {
+        "n_seeds": 16,
+        "n_parent_cross_keys": 4,
+        "n_matched_cross_rows": 16,
+        "sample_labels": {
+          "NO": 16
+        },
+        "alive_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      "ShesxSbre": {
+        "n_seeds": 248,
+        "n_parent_cross_keys": 10,
+        "n_matched_cross_rows": 248,
+        "sample_labels": {
+          "NO": 248
+        },
+        "alive_counts": [
+          178,
+          178,
+          140
+        ]
+      },
+      "ShesxShes": {
+        "n_seeds": 104,
+        "n_parent_cross_keys": 7,
+        "n_matched_cross_rows": 104,
+        "sample_labels": {
+          "NO": 104
+        },
+        "alive_counts": [
+          100,
+          100,
+          84
+        ]
+      }
+    },
+    "control_yes_for_conspecific_only_sensitivity": {
+      "SbrexShes": {
+        "n_seeds": 16,
+        "n_parent_cross_keys": 4,
+        "n_matched_cross_rows": 16,
+        "sample_labels": {
+          "NO": 16
+        },
+        "alive_counts": [
+          6,
+          6,
+          6
+        ]
+      },
+      "ShesxSbre": {
+        "n_seeds": 248,
+        "n_parent_cross_keys": 10,
+        "n_matched_cross_rows": 248,
+        "sample_labels": {
+          "NO": 248
+        },
+        "alive_counts": [
+          178,
+          178,
+          140
+        ]
+      }
+    },
+    "scope": "Seed cohort includes visually viable and inviable seeds, some conspecific seeds subsampled; different denominator from viable seed count. No cross-stage product. Exact parent key match is not fruit identity. No final flowering inference until census and subsampling reconcile paper."
+  },
+  "scope": "Christie & Strauss 2019, DOI 10.1111/evo.13767. Equal maternal genotype weights and within-genotype heterospecific/conspecific contrast in observed paired mothers. Fruit and visually viable seeds per pollination; ratio-of-means viable per fruit. Observed fruitset 0 and viable 0 are true source zeros, not imputed. Conditional maternal bootstrap ignores shared pollen donors and geography; study not independent across strata. Inter-specific directional difference of H/C is not actual gene flow or a mechanistic postzygotic decomposition. No pooled macro RI claim.",
+  "derived_final_census": {
+    "by_mother": {
+      "Sbre": {
+        "hybrid_n": 16,
+        "hybrid_final_alive": 6,
+        "conspecific_n": 87,
+        "conspecific_final_alive": 68,
+        "hybrid_fraction": 0.375,
+        "conspecific_fraction": 0.7816091954022989,
+        "ratio": 0.47977941176470584,
+        "log_ratio": -0.7344288395332493
+      },
+      "Shes": {
+        "hybrid_n": 248,
+        "hybrid_final_alive": 140,
+        "conspecific_n": 104,
+        "conspecific_final_alive": 84,
+        "hybrid_fraction": 0.5645161290322581,
+        "conspecific_fraction": 0.8076923076923077,
+        "ratio": 0.6989247311827957,
+        "log_ratio": -0.35821222325761876
+      }
+    },
+    "log_response_difference": -0.3762166162756306,
+    "scope": "Descriptive final alive fraction ratios, distinct seed cohort, no new fit, no multiplication with viable seed production."
+  }
+}

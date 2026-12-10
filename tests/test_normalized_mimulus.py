@@ -1,5 +1,6 @@
 import pytest
-import numpy as np
+np=pytest.importorskip('numpy')
+pytest.importorskip('openpyxl')
 from scripts.analyze_normalized_mimulus import build
 from scripts.analyze_mimulus_reciprocal_budgets import budget
 def test_baseline_equal_father_weight_and_self_exclusion():
