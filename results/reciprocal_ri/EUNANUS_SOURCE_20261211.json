@@ -1,0 +1,330 @@
+{
+  "provenance": {
+    "run": 48648436834,
+    "head": "114019f78f716fe5b56f23e0bbb1aceaf24208cc",
+    "artifacts": [
+      {
+        "id": 16456503438,
+        "name": "cross-source-arabis",
+        "digest": "sha256:c64c66d2728749fbb18226a2034ef0b31749b266b319e9b8c328dab4a151ca24"
+      },
+      {
+        "id": 16455953766,
+        "name": "cross-source-eunanus",
+        "digest": "sha256:253f55c810e9e6db09434447c617c829a0f107772e096ceb1585702e994d2b6e"
+      }
+    ]
+  },
+  "doi": "10.5061/dryad.7wm37pvzc",
+  "official_files": {
+    "Crosses_seed_counts.csv": {
+      "size": 32068,
+      "algorithm": "sha256",
+      "digest": "be8634851cbb029a77b807113fc83591c326fcfa01537b71751563d8279814fd",
+      "id": "3270654"
+    },
+    "Pollen_counts.csv": {
+      "size": 2200,
+      "algorithm": "sha256",
+      "digest": "166dce77fb91ded82b78bb3b03b436d99763cbc21ceed7503faa49ea728c885c",
+      "id": "3270653"
+    },
+    "README.md": {
+      "size": 11051,
+      "algorithm": "sha256",
+      "digest": "128633652ce63b14335af0f657c949913e58243208c48a0bf8fda88482b9ef51",
+      "id": "3277737"
+    }
+  },
+  "attempts": [],
+  "mirrors": [
+    {
+      "id": 12608905,
+      "title": "Crossing data and genomic data for: Strong postmating reproductive isolation in Mimulus section Eunanus",
+      "identifiers": [
+        "10.5061/dryad.7wm37pvzc",
+        "10.5061/dryad.7wm37pvzc",
+        "10.1101/2022.12.21.521469",
+        "10.1111/jeb.14219"
+      ],
+      "files": [
+        {
+          "key": "Eunanus_allsamples.complete.NJ.tre",
+          "size": 1647,
+          "checksum": "md5:c594137c462860901e077ca76e106b4e"
+        },
+        {
+          "key": "Crosses_seed_counts.csv",
+          "size": 32068,
+          "checksum": "md5:bb4202273de5a07d345ccc92db252f0d"
+        },
+        {
+          "key": "Seed_sizes_measured.csv",
+          "size": 32598,
+          "checksum": "md5:8a7986a4efbee30083c0285f94ab783a"
+        },
+        {
+          "key": "Eunanus_allsamples.genes.ASTRAL.tre",
+          "size": 8002,
+          "checksum": "md5:5dae27b5d8e06b083fded3008906fe26"
+        },
+        {
+          "key": "README.md",
+          "size": 11051,
+          "checksum": "md5:58763aa9d848db0324b667c59eee67d6"
+        },
+        {
+          "key": "Pollen_counts.csv",
+          "size": 2200,
+          "checksum": "md5:e6796adeb50b71559bb26dc944cffa44"
+        },
+        {
+          "key": "Eunanus_allsamples.complete.RAxML.tre",
+          "size": 2330,
+          "checksum": "md5:f44d361b734a508b02e938a6aa2bdfd0"
+        },
+        {
+          "key": "Eunanus_allsamples.complete.vcf.gz",
+          "size": 5259706171,
+          "checksum": "md5:0a45349d0fa58a219a5cdae8590ca7f4"
+        }
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "Crosses_seed_counts.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3270654",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Pollen_counts.csv",
+      "url": "https://datadryad.org/downloads/file_stream/3270653",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "README.md",
+      "url": "https://datadryad.org/downloads/file_stream/3277737",
+      "authenticated": false,
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "Crosses_seed_counts.csv",
+      "url": "https://zenodo.org/api/records/12608905/files/Crosses_seed_counts.csv/content",
+      "authenticated": true,
+      "sha256": "be8634851cbb029a77b807113fc83591c326fcfa01537b71751563d8279814fd",
+      "schema": {
+        "rows": 478,
+        "first_rows": [
+          [
+            "Batch",
+            "Maternal",
+            "Paternal",
+            "Mat_Family",
+            "Pat_Family",
+            "Mat_Species",
+            "Pat_Species",
+            "Cross_type",
+            "Good_seeds",
+            "Shriveled_seeds",
+            "Total_seeds"
+          ],
+          [
+            "Spring2021",
+            "BF3_1",
+            "B19_1_11",
+            "BF3",
+            "B19",
+            "BxF",
+            "Brevipes",
+            "HxB",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Spring2021",
+            "BF3_1",
+            "BF3_1",
+            "BF3",
+            "BF3",
+            "BxF",
+            "BxF",
+            "HxH",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Spring2021",
+            "F21_4_11",
+            "BF3_1",
+            "F21",
+            "BF3",
+            "Fremontii",
+            "BxF",
+            "FxH",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Spring2021",
+            "F21_4_13",
+            "BF3_2",
+            "F21",
+            "BF3",
+            "Fremontii",
+            "BxF",
+            "FxH",
+            "24",
+            "0",
+            "24"
+          ],
+          [
+            "Spring2021",
+            "BF3_2",
+            "F21_4_13",
+            "BF3",
+            "F21",
+            "BxF",
+            "Fremontii",
+            "HxF",
+            "137",
+            "17",
+            "154"
+          ],
+          [
+            "Spring2021",
+            "BF3_2",
+            "F21_4_13",
+            "BF3",
+            "F21",
+            "BxF",
+            "Fremontii",
+            "HxF",
+            "70",
+            "6",
+            "76"
+          ],
+          [
+            "Spring2021",
+            "BF3_1",
+            "F21_3_11",
+            "BF3",
+            "F21",
+            "BxF",
+            "Fremontii",
+            "HxF",
+            "1",
+            "0",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "name": "README.md",
+      "url": "https://zenodo.org/api/records/12608905/files/README.md/content",
+      "authenticated": true,
+      "sha256": "128633652ce63b14335af0f657c949913e58243208c48a0bf8fda88482b9ef51",
+      "schema": {
+        "text": "# Crossing data for 'Strong postmating reproductive isolation in Mimulus section Eunanus.'\n\n---\n\nThe data in this repository represent data related to the assessment of genomic relationships within selected members of Mimulus (syn. Diplacus) section Eunanus, as well as postmating reproductive barriers between Mimulus brevipes, Mimulus fremontii, Mimulus johnstonii, and Mimulus sp. 'Sespe Creek.'\n\nPhenotypic data were collected using plants grown in growth chambers at the University of Georgia, using a combination of wild-collected seeds and seeds produced by hand-pollination of growth-chamber-grown individuals. Data were collected by Matthew Farnitano between 2019 and 2022.\n\nSNP data and phylogenetic trees were produced from raw illumina sequencing data (separately archived at the NCBI Sequence Read Archive, accession PRJNA922914), using a subset of the same individuals for which phenotypic data were collected. Data were sequenced at the Duke University Center for Genomic and Computational Biology and processed at the University of Georgia using the Georgia Advanced Computing Resource Center cluster. Data processing details are provided in the associated manuscript.\n\n## Description of the data and file structure\n\n### Raw data files included in this repository:\n\n1. Crosses_seed_counts.csv\n2. Seed_sizes_measured.csv\n3. Pollen_counts.csv\n4. Eunanus_allsamples.complete.vcf.gz\n5. Eunanus_allsamples.SNPs.RAxML.tre\n6. Eunanus_allsamples.SNPs.NJ.tre\n7. Eunanus_allsamples.genes.ASTRAL.tre\n\n### File descriptions\n\n'Crosses_seed_counts.csv' contains counts of viable and inviable seeds from hand-pollination crosses. Seeds were scored by eye as viable or inviable based on shape (plumpness, filled vs. empty or shriveled). Each line represents an individual fruit which is the result of one attempted hand pollination. Fruits which failed to produce any seeds after pollination are included with counts of 0 for both viable and inviable seeds; these are analyzed under \"crossing success\" in the paper. Some very small particles were assumed to be unfertilized ovules and were not included in either inviable or viable seed counts; some of these may have been seeds that aborted very early.\n\nVariables included in 'Crosses_seed_counts.csv':\n\n* Batch: Which of three growth chamber grow-outs these seeds came from. \n* Maternal: The ID of the maternal (seed) parent of the seeds counted. The format of the ID is Population_MaternalFamily_Individual. Population codes starting with BF indicate F1 hybrids between *M. brevipes* and *M. fremontii*; otherwise the starting letter indicates species, B=*M. brevipes, F*=M. fremontii, J=*M. johnstonii*, S=M. *'Sespe Creek'*. See supplemental information in the associated article for details about each Population and F1 line. An -X- in the ID indicates self-fertilization, with the following number indicating the offspring resulting from that self-fertilization. For example, S25_1_2-X-6 is the sixth offspring from a self-fertilization of individual S25_1_2. Population JX2 is derived from an intraspecific outcross between different families of population J31.\n* Paternal: The ID of the paternal (pollen) parent of the seeds counted. The format is the same is for Maternal.\n* Mat_family: The population or hybrid line that the maternal parent of the cross came from (see Maternal for details).\n* Pat_family: The population or hybrid line that the paternal parent of the cross came from (see Maternal for details).\n* Mat_Species: The species of the maternal parent of the cross. BxF indicates the maternal parent was an F1 hybrid between *M. brevipes* and *M. fremontii*. \n* Pat_Species: The species of the paternal parent of the cross. BxF indicates the maternal parent was an F1 hybrid between *M. brevipes* and *M. fremontii*. \n* Cross_type: categorization of the type and direction of the cross, indicating maternal and paternal species. Format is Maternal X Paternal. H indicates an F1 hybrid between *M. brevipes* and *M. fremontii*. \n* Good seeds: the number of seeds that were counted and categorized as 'good' (e.g., assumed to be viable). Scoring is by eye based on plumpness, size, and shape. \n* Shriveled seeds: the number of seeds that were counted and categorized as 'shriveled' (e.g., assumed to be inviable). Again, scoring is by eye. All seeds were categorized as either 'good' or 'shriveled'. \n* Total seeds: the sum of good and shriveled seeds, equal to the total number of seeds produced by this fruit. \n\n'Seed_sizes_measured.csv' contains seed length and width data for a subset of seeds from a subset of crosses. For majority 'viable' crosses, only viable seeds were measured; for majority 'inviable' crosses, only inviable seeds were measured. Therefore this data represents a comparison of inviable hybrid seeds to their viable parental counterparts. For fruits with many seeds, a random subset of seeds from the fruit were measured. Measurements were made by photographing seeds under a dissecting scope and measuring lengths in the software imageJ relative to a standard length. Length is the distance between the two furthest points of the seed (in mm) , while width is the largest distance perpendicular to the length measurement (in mm).\n\nVariables included in 'Seed_sizes_measured.csv':\n\n* Maternal: The ID of the maternal (seed) parent of the measured seeds. See description of 'Crosses_seed_counts.csv' for formatting details. \n* Paternal: The ID of the paternal (pollen) parent of the measured seeds. The format is the same is for Maternal.\n* Mat_family: The population or hybrid line that the maternal parent of the cross came from (see Maternal for details).\n* Pat_family: The population or hybrid line that the paternal parent of the cross came from (see Maternal for details).\n* Mat_species: The species of the maternal parent of the cross, abbreviated. BREV=*M. brevipes*, FREM=*M. fremontii,* JOHN=*M. johnstonii,* SESP=*M. 'Sespe Creek'*\n* Pat_species: The species of the paternal parent of the cross, abbreviated (same format as Mat_species). \n* Cross_type: categorization of the type and direction of the cross, indicating maternal and paternal species. Format is Maternal X Paternal.\n* Fruit_ID: identifier of the fruit within a particular cross type. Individual seeds with the same fruit ID and the same Cross type are from the same fruit. \n* Seed_ID: identifies the seed within a particular fruit and cross type. \n* Length: distance in mm between the two furthest points of the seed, measured manually in imageJ from a microscopy photograph.\n* Width: largest distance (in mm) across the seed perpendicular to the length measurement, measured manually in imageJ from a microscopy photograph. \n\n'Pollen_counts.csv' contains counts of viable and inviable pollen after staining with aniline blue. Pollen was counted using a hemocytometer under a dissecting scope. Squares_counted refers to the number of 1mm squares of the hemocytometer that were counted; each square represents a volume of 0.1mm^3 = 0.1uL out of a total sample volume of 50uL for each flower. All anthers from a single flower were placed in a 50uL sample.\n\nVariables included in 'Pollen_counts.csv':\n\n* Flower: unique identifier of the flower from which pollen was collected. If only a single flower was collected from an individual, this is just the individual ID. If multiple flowers were collected from one individual, \\_flowerX or \\_fX is used to distinguish each flower, where X is a unique number. \n* Group: The species or hybrid type of the individual from which pollen was collected*.* BxF indicates an F1 hybrid between* M. brevipes* and* M. fremontii*. \n* Population_Line: The population or hybrid line of the individual that pollen was collected from. BF2, BF3, and BF5 represent independent F1 hybrid crosses from which multiple seeds were derived. Details on the parentage of these crosses is in the associated article supplemental materials. \n* Individual: The individual ID of the plant that pollen was collected from. Format is as in Maternal in 'Crosses_seed_counts.csv' above. \n* Squares: the number of 1mmx1mmx0.1mm grid squares on a hemocytometer that were counted. Entire squares were always counted.\n* n_viable: the number of blue-stained (i.e. viable) pollen grains counted within the hemocytometer squares. \n* n_inviable: the number of unstained (i.e. inviable) pollen grains counted within the hemocytometer squares. \n* Date_counted: the date that pollen was counted using the hemocytometer.\n\n'Eunanus_allsamples.complete.vcf.gz' is a variant call file containing SNP calls for 33 Eunanus section samples plus 5 outgroup samples in section Diplacus. The file contains both invariant sites and biallelic SNP variants. Sites have been filtered for various quality metrics, and to retain only sites for which at least 80% of samples have a called genotype. The file is in gzipped .vcf format and can be viewed using the bcftools utilities ([https://samtools.github.io/bcftools/](https://samtools.github.io/bcftools/)) or other open-source tools for reading vcf files.\n\n'Eunanus_allsamples.SNPs.RAxML.tre' is a phylogenetic tree file in newick (text) format, giving the inferred relationships between samples. The tree was produced using the maximum-likelihood program RAxML ([https://raxml-ng.vital-it.ch/#/](https://raxml-ng.vital-it.ch/#/)) with model GTR+Gamma and an ascertainment bias correction. The dataset was an alignment constructed from the variant sites in 'Eunanus_allsamples.complete.vcf.gz', with heterozygous sites randomly called to one or the other allele. Bootstrap proportions (from 1000 rapid bootstraps in RAxML) are provided as branch labels.\n\n'Eunanus_allsamples.SNPs.NJ.tre' is a phylogenetic tree file in newick (text) format, constructed using a neighbor-joining approach with the R package phangorn ([https://cran.r-project.org/web/packages/phangorn/index.html](https://cran.r-project.org/web/packages/phangorn/index.html)). The dataset was the same alignment as the above RAxML tree. Bootstrap proportions (from 1000 bootstrap replicates) are included in the tree.\n\n'Eunanus_allsamples.genes.ASTRAL.tre' is a phylogenetic tree file in newick (text) format, constructed using ASTRAL from a set of gene trees. Each gene tree was constructed using RAxML. The tree is provided in ASTRAL's full annotation format, with quartet and posterior probability information embedded in a branch label string.\n\n## Sharing/Access information\n\n### These data are associated with the following publication:\n\nFarnitano, M.C. and Sweigart, A.L. Strong postmating reproductive isolation in Mimulus section Eunanus. *Journal of Evolutionary Biology*, Volume 36, Issue 10, 1 October 2023, Pages 1393–1410. [https://doi.org/10.1111/jeb.14219](https://doi.org/10.1111/jeb.14219)\n\nCorresponding Author:\nMatthew C. Farnitano\n[mattfarnitano@gmail.com](mailto:mattfarnitano@gmail.com)\n\nAn earlier version of this manuscript was preprinted at: [https://doi.org/10.1101/2022.12.21.521469](https://doi.org/10.1101/2022.12.21.521469)\n"
+      }
+    },
+    {
+      "name": "Pollen_counts.csv",
+      "url": "https://zenodo.org/api/records/12608905/files/Pollen_counts.csv/content",
+      "authenticated": true,
+      "sha256": "166dce77fb91ded82b78bb3b03b436d99763cbc21ceed7503faa49ea728c885c",
+      "schema": {
+        "rows": 48,
+        "first_rows": [
+          [
+            "Flower",
+            "Group",
+            "Population_Line",
+            "Individual",
+            "Squares_counted",
+            "n_viable",
+            "n_inviable",
+            "Date_counted"
+          ],
+          [
+            "B11_3_1-X-1",
+            "Brevipes",
+            "B11",
+            "B11_3_1-X-1",
+            "5",
+            "104",
+            "1",
+            "7/20/21"
+          ],
+          [
+            "B11_6_4",
+            "Brevipes",
+            "B11",
+            "B11_6_4",
+            "6",
+            "62",
+            "14",
+            "7/15/21"
+          ],
+          [
+            "BX3_5",
+            "Brevipes",
+            "B11",
+            "BX3_5",
+            "5",
+            "114",
+            "8",
+            "7/20/21"
+          ],
+          [
+            "B12_2_15",
+            "Brevipes",
+            "B12",
+            "B12_2_15",
+            "3",
+            "141",
+            "34",
+            "7/20/21"
+          ],
+          [
+            "B12_5_2-X-2",
+            "Brevipes",
+            "B12",
+            "B12_5_2-X-2",
+            "5",
+            "121",
+            "11",
+            "7/20/21"
+          ],
+          [
+            "BX1_1",
+            "Brevipes",
+            "B12",
+            "BX1_1",
+            "5",
+            "130",
+            "14",
+            "7/20/21"
+          ],
+          [
+            "B19_1_1_X_1_flower1",
+            "Brevipes",
+            "B19",
+            "B19_1_1-X-1",
+            "2",
+            "145",
+            "20",
+            "9/13/22"
+          ]
+        ]
+      }
+    }
+  ],
+  "all_expected_authenticated": true
+}
