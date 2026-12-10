@@ -1,0 +1,30 @@
+{
+  "provenance": {
+    "run": 48668162348,
+    "head": "b55b479334434415e021590c8580957119073c5f",
+    "artifacts": [
+      {
+        "id": 16466860477,
+        "name": "direction-source-coughlan",
+        "digest": "sha256:8b38e2c9ef8fba6f4a19873e6bdc79b289aecec2a0540b1516ed6685368ebfd1"
+      },
+      {
+        "id": 16465921686,
+        "name": "direction-source-erysimum",
+        "digest": "sha256:3b8bd745c718c9278baee5f4f21da4527bf46f73f7af9225b742f23010327349"
+      },
+      {
+        "id": 16465628693,
+        "name": "direction-source-boechera",
+        "digest": "sha256:97b7f5da5c02916c8b74fb11d98dc5f5649387163b16dfaa512aec5d246fb16d"
+      }
+    ]
+  },
+  "record": 23020229,
+  "expected_doi": "10.5281/zenodo.23020229",
+  "files": [],
+  "downloads": [],
+  "title": "Reproductive isolation in Erysimum",
+  "doi": "10.5281/zenodo.23020229",
+  "error": "record identity mismatch"
+}

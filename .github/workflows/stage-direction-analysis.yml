@@ -1,0 +1,49 @@
+name: Large reciprocal population and Boechera original stage analysis
+on:
+  push:
+    branches: [analysis/stage-direction-evidence-1211]
+    paths:
+      - scripts/analyze_coughlan_stage.py
+      - scripts/analyze_boechera_stage.py
+      - scripts/analyze_erysimum_table.py
+      - scripts/recover_erysimum_2026.py
+      - .github/workflows/stage-direction-analysis.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  original:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        source: [coughlan,boechera]
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy==2.2.6 openpyxl==3.1.5
+      - run: python -m scripts.analyze_${{ matrix.source }}_stage --out artifacts/${{ matrix.source }}/RESULT.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: direction-${{ matrix.source }}
+          path: artifacts/${{ matrix.source }}/RESULT.json
+          if-no-files-found: error
+  erysimum:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python -m scripts.analyze_erysimum_table --out artifacts/erysimum_table/RESULT.json
+      - run: python -m scripts.recover_erysimum_2026 --out artifacts/erysimum_source
+      - uses: actions/upload-artifact@v4
+        with:
+          name: direction-erysimum
+          path: artifacts/erysimum_*/
+          if-no-files-found: error

@@ -10,7 +10,9 @@ def main():
     try:
         d=meta('https://zenodo.org/api/records/'+str(REC))
         m=d['metadata'];r['title']=m['title'];r['doi']=d.get('doi',m.get('doi'))
-        if d['id']!=REC or TITLE not in m['title'].lower():raise ValueError('record identity mismatch')
+        r['creators']=[x.get('name') for x in m.get('creators',[])]; r['related_identifiers']=m.get('related_identifiers',[])
+        if d['id']!=REC or r['doi']!='10.5281/zenodo.23020229' or m['title'].lower()!='reproductive isolation in erysimum':raise ValueError('record identity mismatch')
+        # Exact DOI is declared in the published article; title confirmed by first API receipt.
         for f in d.get('files',[]):
             k=f['key'];n=int(f['size']);r['files'].append({'name':k,'size':n,'checksum':f['checksum']})
             if n>5000000 or pathlib.Path(k).name!=k:continue
