@@ -1,0 +1,5419 @@
+{
+  "provenance": {
+    "run": 48586837014,
+    "head": "afad4fc956e420164a3107469ed72e4bd8302590",
+    "artifacts": [
+      {
+        "id": 16425915117,
+        "name": "normalized-mimulus",
+        "digest": "sha256:819cf0022d211fe35ce06ec531c03c7d3e586527765c0de715b6e778606e6940"
+      },
+      {
+        "id": 16423838464,
+        "name": "jewelflower-original",
+        "digest": "sha256:745194aacd2f7919eb79ebfb45802183c94a839b4948bfbc7459bb4ba36a8eac"
+      }
+    ],
+    "job": 149295575681
+  },
+  "source_sha256": "a3a3a8e545f16739f65aa9f26dcc76c9263312f385010201c4605edce96a3de8",
+  "n_closed_visual_rows": 369,
+  "source_audit": {
+    "nonstandard_rows": [
+      {
+        "row": 378,
+        "cells": [
+          "***Two crosses were tested for germination that were not tested for morphological seed viability (SABxSAB and PAG2xPAG2)",
+          "None",
+          "None",
+          "None",
+          "None",
+          "None",
+          "None",
+          "None",
+          "None",
+          "None",
+          "None",
+          "None"
+        ]
+      }
+    ],
+    "count_nonclosure": [
+      {
+        "row": 74,
+        "viable": 143,
+        "inviable": 8,
+        "total": 165
+      }
+    ],
+    "planted_exceeds_count": [
+      {
+        "row": 3,
+        "planted": 91,
+        "total": 90
+      }
+    ],
+    "source_rows": 377,
+    "line_species": {
+      "GAB1": "C",
+      "KCK1": "C",
+      "PAG1": "C",
+      "TWN36": "C",
+      "UTC1": "C",
+      "UTC2": "C",
+      "PAG2": "C",
+      "NOR511": "M",
+      "NOR523": "M",
+      "ICE10": "T",
+      "LVR": "T",
+      "SAB": "T",
+      "SOP12": "T"
+    }
+  },
+  "variants": {
+    "exclude_self": {
+      "baseline": {
+        "GAB1": {
+          "mean": [
+            278.3333333333333,
+            267.8
+          ],
+          "n_fruits": 12,
+          "n_paternal_lines": 5,
+          "paternal_lines": [
+            "KCK1",
+            "PAG1",
+            "TWN36",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "KCK1": {
+          "mean": [
+            171.6111111111111,
+            154.70000000000002
+          ],
+          "n_fruits": 13,
+          "n_paternal_lines": 6,
+          "paternal_lines": [
+            "GAB1",
+            "PAG1",
+            "PAG2",
+            "TWN36",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "PAG1": {
+          "mean": [
+            108.33333333333333,
+            103
+          ],
+          "n_fruits": 3,
+          "n_paternal_lines": 3,
+          "paternal_lines": [
+            "KCK1",
+            "TWN36",
+            "UTC2"
+          ]
+        },
+        "PAG2": {
+          "mean": [
+            129.83666666666664,
+            122.39666666666668
+          ],
+          "n_fruits": 20,
+          "n_paternal_lines": 5,
+          "paternal_lines": [
+            "KCK1",
+            "PAG1",
+            "TWN36",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "TWN36": {
+          "mean": [
+            206.5,
+            191.08333333333334
+          ],
+          "n_fruits": 18,
+          "n_paternal_lines": 6,
+          "paternal_lines": [
+            "GAB1",
+            "KCK1",
+            "PAG1",
+            "PAG2",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "UTC1": {
+          "mean": [
+            145.66666666666666,
+            141.29166666666666
+          ],
+          "n_fruits": 12,
+          "n_paternal_lines": 6,
+          "paternal_lines": [
+            "GAB1",
+            "KCK1",
+            "PAG1",
+            "PAG2",
+            "TWN36",
+            "UTC2"
+          ]
+        },
+        "UTC2": {
+          "mean": [
+            120.375,
+            111
+          ],
+          "n_fruits": 17,
+          "n_paternal_lines": 6,
+          "paternal_lines": [
+            "GAB1",
+            "KCK1",
+            "PAG1",
+            "PAG2",
+            "TWN36",
+            "UTC1"
+          ]
+        },
+        "NOR511": {
+          "mean": [
+            248,
+            233
+          ],
+          "n_fruits": 1,
+          "n_paternal_lines": 1,
+          "paternal_lines": [
+            "NOR523"
+          ]
+        },
+        "NOR523": {
+          "mean": [
+            427,
+            390
+          ],
+          "n_fruits": 1,
+          "n_paternal_lines": 1,
+          "paternal_lines": [
+            "NOR511"
+          ]
+        },
+        "ICE10": {
+          "mean": [
+            188.16666666666669,
+            174.16666666666669
+          ],
+          "n_fruits": 6,
+          "n_paternal_lines": 2,
+          "paternal_lines": [
+            "LVR",
+            "SOP12"
+          ]
+        },
+        "LVR": {
+          "mean": [
+            174.16666666666669,
+            148
+          ],
+          "n_fruits": 4,
+          "n_paternal_lines": 2,
+          "paternal_lines": [
+            "SAB",
+            "SOP12"
+          ]
+        },
+        "SAB": {
+          "mean": [
+            165.66666666666666,
+            148
+          ],
+          "n_fruits": 8,
+          "n_paternal_lines": 3,
+          "paternal_lines": [
+            "ICE10",
+            "LVR",
+            "SOP12"
+          ]
+        },
+        "SOP12": {
+          "mean": [
+            120.5,
+            106.33333333333333
+          ],
+          "n_fruits": 5,
+          "n_paternal_lines": 3,
+          "paternal_lines": [
+            "ICE10",
+            "LVR",
+            "SAB"
+          ]
+        }
+      },
+      "species_pairs": {
+        "CxM": {
+          "n": 9,
+          "holds": [],
+          "n_A_lines": 7,
+          "n_B_lines": 2,
+          "aggregate_relative_A": [
+            1.3029093965284588,
+            1.3289046385961367
+          ],
+          "aggregate_relative_B": [
+            0.9780903136270666,
+            0.9154506437768242
+          ],
+          "aggregate": {
+            "total_seed_ratio": 1.332095184233919,
+            "viable_seed_ratio": 1.4516398536938575,
+            "viable_fraction_ratio": 1.0897418374263457,
+            "log_total": 0.28675302920015366,
+            "log_fraction": 0.08594082179066673,
+            "log_viable": 0.3726938509908205,
+            "total_sign": 1,
+            "viable_sign": 1,
+            "fraction_sign": 1
+          },
+          "profiles": {
+            "absolute_reversals_same_pairs": 0,
+            "standardized_reversals": 0,
+            "standardized_opposing": 3,
+            "reversal_in_both": 0,
+            "total_order_changed_by_normalization": 4,
+            "viable_order_changed_by_normalization": 4
+          },
+          "crossed_parent_reference": {
+            "nonempty_draws": 19542,
+            "intervals_fixed_baseline": {
+              "log_total": {
+                "valid": 19542,
+                "percentile95": [
+                  -0.6192807792067913,
+                  0.8384012774878722
+                ]
+              },
+              "log_fraction": {
+                "valid": 19542,
+                "percentile95": [
+                  0.0074837809019350065,
+                  0.2598604848717111
+                ]
+              },
+              "log_viable": {
+                "valid": 19542,
+                "percentile95": [
+                  -0.6117969983048565,
+                  1.0982617623595834
+                ]
+              }
+            },
+            "reversal_fraction": 0.003633200286562276
+          },
+          "leave_parent_out_fixed_baseline": [
+            {
+              "removed": "GAB1",
+              "n": 8,
+              "total_seed_ratio": 1.2859573009996066,
+              "viable_seed_ratio": 1.4011201493095078,
+              "viable_fraction_ratio": 1.0895541774368263,
+              "log_total": 0.2515034223089925,
+              "log_fraction": 0.08576860104717582,
+              "log_viable": 0.3372720233561685,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "KCK1",
+              "n": 8,
+              "total_seed_ratio": 1.2622337181213528,
+              "viable_seed_ratio": 1.374551108316121,
+              "viable_fraction_ratio": 1.0889830374377385,
+              "log_total": 0.23288294358187606,
+              "log_fraction": 0.08524426755562634,
+              "log_viable": 0.3181272111375024,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "NOR511",
+              "n": 2,
+              "total_seed_ratio": 1.2955791488831168,
+              "viable_seed_ratio": 1.4702254011436329,
+              "viable_fraction_ratio": 1.1348016849538476,
+              "log_total": 0.25895781439355536,
+              "log_fraction": 0.126457908753931,
+              "log_viable": 0.3854157231474865,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "NOR523",
+              "n": 7,
+              "total_seed_ratio": 1.3407025838299662,
+              "viable_seed_ratio": 1.447559081842876,
+              "viable_fraction_ratio": 1.079701866246617,
+              "log_total": 0.29319379284808034,
+              "log_fraction": 0.07668495325572566,
+              "log_viable": 0.3698787461038061,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "PAG1",
+              "n": 8,
+              "total_seed_ratio": 1.3243322170665097,
+              "viable_seed_ratio": 1.459005717397712,
+              "viable_fraction_ratio": 1.1016916288795824,
+              "log_total": 0.2809083452743743,
+              "log_fraction": 0.09684684296847401,
+              "log_viable": 0.3777551882428485,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "PAG2",
+              "n": 8,
+              "total_seed_ratio": 1.4308934332903334,
+              "viable_seed_ratio": 1.5742739289879963,
+              "viable_fraction_ratio": 1.1002034759275958,
+              "log_total": 0.3582990277036777,
+              "log_fraction": 0.09549514081397886,
+              "log_viable": 0.4537941685176567,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "TWN36",
+              "n": 7,
+              "total_seed_ratio": 1.4075865281997026,
+              "viable_seed_ratio": 1.5581420762778528,
+              "viable_fraction_ratio": 1.106960066086104,
+              "log_total": 0.3418765556605435,
+              "log_fraction": 0.10161757907952497,
+              "log_viable": 0.4434941347400686,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "UTC1",
+              "n": 8,
+              "total_seed_ratio": 1.3665988522271335,
+              "viable_seed_ratio": 1.4681408353542877,
+              "viable_fraction_ratio": 1.0743026989680786,
+              "log_total": 0.3123250634894139,
+              "log_fraction": 0.07167179899110275,
+              "log_viable": 0.3839968624805165,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "UTC2",
+              "n": 7,
+              "total_seed_ratio": 1.249609139325889,
+              "viable_seed_ratio": 1.3283937487585598,
+              "viable_fraction_ratio": 1.0630474017460947,
+              "log_total": 0.22283081387766632,
+              "log_fraction": 0.06113969078901759,
+              "log_viable": 0.2839705046666838,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            }
+          ],
+          "pairs": [
+            {
+              "A": "GAB1",
+              "B": "NOR511",
+              "A_hybrid": [
+                165,
+                163
+              ],
+              "B_hybrid": [
+                36,
+                32
+              ],
+              "A_baseline": [
+                278.3333333333333,
+                267.8
+              ],
+              "B_baseline": [
+                248,
+                233
+              ],
+              "A_relative": [
+                0.592814371257485,
+                0.6086631814787155
+              ],
+              "B_relative": [
+                0.14516129032258066,
+                0.13733905579399142
+              ],
+              "absolute": {
+                "total_seed_ratio": 4.583333333333333,
+                "viable_seed_ratio": 5.09375,
+                "viable_fraction_ratio": 1.1113636363636366,
+                "log_total": 1.5224265354444706,
+                "log_fraction": 0.10558776256256534,
+                "log_viable": 1.6280142980070358,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 4.083832335329341,
+                "viable_seed_ratio": 4.431828790141897,
+                "viable_fraction_ratio": 1.0852132081432504,
+                "log_total": 1.407035845426707,
+                "log_fraction": 0.0817764728889572,
+                "log_viable": 1.4888123183156643,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "NOR511",
+              "A_hybrid": [
+                383,
+                376
+              ],
+              "B_hybrid": [
+                317.6666666666667,
+                304.3333333333333
+              ],
+              "A_baseline": [
+                171.6111111111111,
+                154.70000000000002
+              ],
+              "B_baseline": [
+                248,
+                233
+              ],
+              "A_relative": [
+                2.2317902233732605,
+                2.4305106658047833
+              ],
+              "B_relative": [
+                1.2809139784946237,
+                1.306151645207439
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.2056663168940187,
+                "viable_seed_ratio": 1.2354874041621031,
+                "viable_fraction_ratio": 1.0247341132867573,
+                "log_total": 0.18703237419455343,
+                "log_fraction": 0.024433177268482226,
+                "log_viable": 0.21146555146303586,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.7423420001990615,
+                "viable_seed_ratio": 1.8608181329655462,
+                "viable_fraction_ratio": 1.0679982074431706,
+                "log_total": 0.5552301853371189,
+                "log_fraction": 0.06578606211259702,
+                "log_viable": 0.621016247449716,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "PAG1",
+              "B": "NOR511",
+              "A_hybrid": [
+                190.5,
+                179.5
+              ],
+              "B_hybrid": [
+                316.5,
+                288
+              ],
+              "A_baseline": [
+                108.33333333333333,
+                103
+              ],
+              "B_baseline": [
+                248,
+                233
+              ],
+              "A_relative": [
+                1.7584615384615385,
+                1.7427184466019416
+              ],
+              "B_relative": [
+                1.2762096774193548,
+                1.2360515021459229
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6018957345971564,
+                "viable_seed_ratio": 0.6232638888888888,
+                "viable_fraction_ratio": 1.035501421697288,
+                "log_total": -0.5076710470174752,
+                "log_fraction": 0.034885774809863,
+                "log_viable": -0.47278527220761246,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.3778782355085675,
+                "viable_seed_ratio": 1.4099076321467097,
+                "viable_fraction_ratio": 1.023245447828937,
+                "log_total": 0.3205448054858793,
+                "log_fraction": 0.022979387642573002,
+                "log_viable": 0.34352419312845234,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "PAG2",
+              "B": "NOR511",
+              "A_hybrid": [
+                98.33333333333333,
+                93
+              ],
+              "B_hybrid": [
+                282,
+                262
+              ],
+              "A_baseline": [
+                129.83666666666664,
+                122.39666666666668
+              ],
+              "B_baseline": [
+                248,
+                233
+              ],
+              "A_relative": [
+                0.7573618135606276,
+                0.7598246139600751
+              ],
+              "B_relative": [
+                1.1370967741935485,
+                1.1244635193133048
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.3486997635933806,
+                "viable_seed_ratio": 0.3549618320610687,
+                "viable_fraction_ratio": 1.0179583387242852,
+                "log_total": -1.0535440032664034,
+                "log_fraction": 0.017798992658562583,
+                "log_viable": -1.035745010607841,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.6660486871029632,
+                "viable_seed_ratio": 0.6757218895141125,
+                "viable_fraction_ratio": 1.014523266239325,
+                "log_total": -0.4063925073554945,
+                "log_fraction": 0.014418813721424534,
+                "log_viable": -0.39197369363406986,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "NOR511",
+              "A_hybrid": [
+                170.33333333333334,
+                145.66666666666666
+              ],
+              "B_hybrid": [
+                115,
+                105
+              ],
+              "A_baseline": [
+                206.5,
+                191.08333333333334
+              ],
+              "B_baseline": [
+                248,
+                233
+              ],
+              "A_relative": [
+                0.824858757062147,
+                0.7623201046663758
+              ],
+              "B_relative": [
+                0.4637096774193548,
+                0.45064377682403434
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.4811594202898553,
+                "viable_seed_ratio": 1.3873015873015873,
+                "viable_fraction_ratio": 0.9366321871214238,
+                "log_total": 0.3928251731723448,
+                "log_fraction": -0.06546461690238768,
+                "log_viable": 0.3273605562699571,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.77882584131663,
+                "viable_seed_ratio": 1.691624613212053,
+                "viable_fraction_ratio": 0.950978209288868,
+                "log_total": 0.5759535069362395,
+                "log_fraction": -0.050264130170486206,
+                "log_viable": 0.5256893767657533,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "NOR523",
+              "A_hybrid": [
+                107,
+                95.66666666666667
+              ],
+              "B_hybrid": [
+                411,
+                360
+              ],
+              "A_baseline": [
+                206.5,
+                191.08333333333334
+              ],
+              "B_baseline": [
+                427,
+                390
+              ],
+              "A_relative": [
+                0.5181598062953995,
+                0.5006541648495421
+              ],
+              "B_relative": [
+                0.9625292740046838,
+                0.9230769230769231
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.26034063260340634,
+                "viable_seed_ratio": 0.2657407407407408,
+                "viable_fraction_ratio": 1.0207424714434061,
+                "log_total": -1.3457643800343284,
+                "log_fraction": 0.02053027567568427,
+                "log_viable": -1.3252341043586442,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.5383314775867046,
+                "viable_seed_ratio": 0.5423753452536705,
+                "viable_fraction_ratio": 1.0075118543784478,
+                "log_total": -0.6192807792067913,
+                "log_fraction": 0.0074837809019350065,
+                "log_viable": -0.6117969983048565,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "NOR511",
+              "A_hybrid": [
+                296.5,
+                291.5
+              ],
+              "B_hybrid": [
+                424.5,
+                349
+              ],
+              "A_baseline": [
+                145.66666666666666,
+                141.29166666666666
+              ],
+              "B_baseline": [
+                248,
+                233
+              ],
+              "A_relative": [
+                2.0354691075514877,
+                2.063108227661457
+              ],
+              "B_relative": [
+                1.7116935483870968,
+                1.497854077253219
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6984687868080094,
+                "viable_seed_ratio": 0.835243553008596,
+                "viable_fraction_ratio": 1.195820871002189,
+                "log_total": -0.3588647873136219,
+                "log_fraction": 0.17883287090174182,
+                "log_viable": -0.1800319164118801,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.1891550969912108,
+                "viable_seed_ratio": 1.3773759800719756,
+                "viable_fraction_ratio": 1.158281189356207,
+                "log_total": 0.17324305242388005,
+                "log_fraction": 0.14693717295224737,
+                "log_viable": 0.32018022537612756,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "NOR511",
+              "A_hybrid": [
+                162.5,
+                156.75
+              ],
+              "B_hybrid": [
+                275,
+                233.75
+              ],
+              "A_baseline": [
+                120.375,
+                111
+              ],
+              "B_baseline": [
+                248,
+                233
+              ],
+              "A_relative": [
+                1.3499480789200415,
+                1.412162162162162
+              ],
+              "B_relative": [
+                1.1088709677419355,
+                1.0032188841201717
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.5909090909090909,
+                "viable_seed_ratio": 0.6705882352941176,
+                "viable_fraction_ratio": 1.134841628959276,
+                "log_total": -0.5260930958967791,
+                "log_fraction": 0.1264931072410128,
+                "log_viable": -0.3995999886557664,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.2174077220806192,
+                "viable_seed_ratio": 1.4076311605723368,
+                "viable_fraction_ratio": 1.1562528601072244,
+                "log_total": 0.19672378014991337,
+                "log_fraction": 0.14518448344768667,
+                "log_viable": 0.34190826359759996,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "NOR523",
+              "A_hybrid": [
+                199.5,
+                186.5
+              ],
+              "B_hybrid": [
+                306,
+                218.5
+              ],
+              "A_baseline": [
+                120.375,
+                111
+              ],
+              "B_baseline": [
+                427,
+                390
+              ],
+              "A_relative": [
+                1.6573208722741433,
+                1.6801801801801801
+              ],
+              "B_relative": [
+                0.7166276346604216,
+                0.5602564102564103
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6519607843137255,
+                "viable_seed_ratio": 0.8535469107551488,
+                "viable_fraction_ratio": 1.3091997728875966,
+                "log_total": -0.4277708656224626,
+                "log_fraction": 0.269416090170688,
+                "log_viable": -0.15835477545177457,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 2.312666707389082,
+                "viable_seed_ratio": 2.998948605355928,
+                "viable_fraction_ratio": 1.296749157919791,
+                "log_total": 0.8384012774878722,
+                "log_fraction": 0.2598604848717111,
+                "log_viable": 1.0982617623595834,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            }
+          ]
+        },
+        "CxT": {
+          "n": 23,
+          "holds": [],
+          "n_A_lines": 7,
+          "n_B_lines": 4,
+          "aggregate_relative_A": [
+            0.9429951374262219,
+            0.21454476108551615
+          ],
+          "aggregate_relative_B": [
+            1.445669944810367,
+            1.4670223346049907
+          ],
+          "aggregate": {
+            "total_seed_ratio": 0.652289369929398,
+            "viable_seed_ratio": 0.14624505436945806,
+            "viable_fraction_ratio": 0.22420272521885065,
+            "log_total": -0.4272669966038462,
+            "log_fraction": -1.495204613115318,
+            "log_viable": -1.9224716097191643,
+            "total_sign": -1,
+            "viable_sign": -1,
+            "fraction_sign": -1
+          },
+          "profiles": {
+            "absolute_reversals_same_pairs": 5,
+            "standardized_reversals": 5,
+            "standardized_opposing": 5,
+            "reversal_in_both": 3,
+            "total_order_changed_by_normalization": 3,
+            "viable_order_changed_by_normalization": 1
+          },
+          "crossed_parent_reference": {
+            "nonempty_draws": 20000,
+            "intervals_fixed_baseline": {
+              "log_total": {
+                "valid": 20000,
+                "percentile95": [
+                  -0.7967580346276434,
+                  -0.08752655584355892
+                ]
+              },
+              "log_fraction": {
+                "valid": 19977,
+                "percentile95": [
+                  -3.565001096563201,
+                  -0.6855238004324662
+                ]
+              },
+              "log_viable": {
+                "valid": 19977,
+                "percentile95": [
+                  -3.8324673131530274,
+                  -1.1683940324591007
+                ]
+              }
+            },
+            "reversal_fraction": 0.0084
+          },
+          "leave_parent_out_fixed_baseline": [
+            {
+              "removed": "GAB1",
+              "n": 19,
+              "total_seed_ratio": 0.6806031781647144,
+              "viable_seed_ratio": 0.08526064486715153,
+              "viable_fraction_ratio": 0.12527218150385627,
+              "log_total": -0.3847758472748763,
+              "log_fraction": -2.0772664568619534,
+              "log_viable": -2.46204230413683,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "ICE10",
+              "n": 16,
+              "total_seed_ratio": 0.5925900019579206,
+              "viable_seed_ratio": 0.13995984414395865,
+              "viable_fraction_ratio": 0.23618326951438695,
+              "log_total": -0.5232525154701128,
+              "log_fraction": -1.4431472095887596,
+              "log_viable": -1.9663997250588725,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "KCK1",
+              "n": 19,
+              "total_seed_ratio": 0.6502217735196625,
+              "viable_seed_ratio": 0.1462537264155865,
+              "viable_fraction_ratio": 0.22492898941835246,
+              "log_total": -0.43044178425428664,
+              "log_fraction": -1.4919705291757939,
+              "log_viable": -1.9224123134300808,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "LVR",
+              "n": 18,
+              "total_seed_ratio": 0.603395383100291,
+              "viable_seed_ratio": 0.15867464648108665,
+              "viable_fraction_ratio": 0.26296960653859225,
+              "log_total": -0.5051826037609419,
+              "log_fraction": -1.3357168179745076,
+              "log_viable": -1.8408994217354495,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "PAG1",
+              "n": 22,
+              "total_seed_ratio": 0.6682391256620367,
+              "viable_seed_ratio": 0.15266153636736288,
+              "viable_fraction_ratio": 0.2284534540178537,
+              "log_total": -0.40310919695441816,
+              "log_fraction": -1.4764227917268828,
+              "log_viable": -1.879531988681301,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "PAG2",
+              "n": 21,
+              "total_seed_ratio": 0.640142383631056,
+              "viable_seed_ratio": 0.13696180152028237,
+              "viable_fraction_ratio": 0.21395521531225445,
+              "log_total": -0.4460646529486592,
+              "log_fraction": -1.541988560102997,
+              "log_viable": -1.9880532130516562,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "SAB",
+              "n": 18,
+              "total_seed_ratio": 0.68579501660796,
+              "viable_seed_ratio": 0.12726303364969815,
+              "viable_fraction_ratio": 0.1855700764335665,
+              "log_total": -0.37717650551812615,
+              "log_fraction": -1.6843226977406132,
+              "log_viable": -2.061499203258739,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "SOP12",
+              "n": 17,
+              "total_seed_ratio": 0.7339912081290081,
+              "viable_seed_ratio": 0.16192170338042025,
+              "viable_fraction_ratio": 0.22060441812807177,
+              "log_total": -0.30925822846523315,
+              "log_fraction": -1.5113841445841778,
+              "log_viable": -1.820642373049411,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "TWN36",
+              "n": 19,
+              "total_seed_ratio": 0.6611159102355348,
+              "viable_seed_ratio": 0.16630402473005934,
+              "viable_fraction_ratio": 0.2515504802642103,
+              "log_total": -0.4138260986252281,
+              "log_fraction": -1.380111592826953,
+              "log_viable": -1.793937691452181,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "UTC1",
+              "n": 19,
+              "total_seed_ratio": 0.6074325141354139,
+              "viable_seed_ratio": 0.1793729795029411,
+              "viable_fraction_ratio": 0.2952969676940174,
+              "log_total": -0.4985141977810851,
+              "log_fraction": -1.2197737588457087,
+              "log_viable": -1.718287956626794,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "UTC2",
+              "n": 19,
+              "total_seed_ratio": 0.6549096354292614,
+              "viable_seed_ratio": 0.1573381264236552,
+              "viable_fraction_ratio": 0.24024402438441408,
+              "log_total": -0.4232580140411038,
+              "log_fraction": -1.4261001039304921,
+              "log_viable": -1.849358117971596,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            }
+          ],
+          "pairs": [
+            {
+              "A": "GAB1",
+              "B": "ICE10",
+              "A_hybrid": [
+                382,
+                342
+              ],
+              "B_hybrid": [
+                247,
+                236
+              ],
+              "A_baseline": [
+                278.3333333333333,
+                267.8
+              ],
+              "B_baseline": [
+                188.16666666666669,
+                174.16666666666669
+              ],
+              "A_relative": [
+                1.3724550898203594,
+                1.2770724421209858
+              ],
+              "B_relative": [
+                1.3126660761736049,
+                1.355023923444976
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.5465587044534412,
+                "viable_seed_ratio": 1.4491525423728813,
+                "viable_fraction_ratio": 0.9370174815866537,
+                "log_total": 0.43603227197859795,
+                "log_fraction": -0.0650533399416029,
+                "log_viable": 0.370978932036995,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.0455477708550511,
+                "viable_seed_ratio": 0.9424722471867446,
+                "viable_fraction_ratio": 0.9014148118894547,
+                "log_total": 0.04454093071745931,
+                "log_fraction": -0.10378973676667982,
+                "log_viable": -0.05924880604922053,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "GAB1",
+              "B": "LVR",
+              "A_hybrid": [
+                122,
+                121
+              ],
+              "B_hybrid": [
+                313,
+                287
+              ],
+              "A_baseline": [
+                278.3333333333333,
+                267.8
+              ],
+              "B_baseline": [
+                174.16666666666669,
+                148
+              ],
+              "A_relative": [
+                0.4383233532934132,
+                0.45182972367438384
+              ],
+              "B_relative": [
+                1.7971291866028707,
+                1.9391891891891893
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.38977635782747605,
+                "viable_seed_ratio": 0.42160278745644597,
+                "viable_fraction_ratio": 1.0816530530644883,
+                "log_total": -0.9421821458068966,
+                "log_fraction": 0.0784904756440165,
+                "log_viable": -0.8636916701628801,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.24390197241300152,
+                "viable_seed_ratio": 0.2329993000132711,
+                "viable_fraction_ratio": 0.9552989576432419,
+                "log_total": -1.4109888868187859,
+                "log_fraction": -0.045730942837051335,
+                "log_viable": -1.4567198296558372,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "GAB1",
+              "B": "SAB",
+              "A_hybrid": [
+                64,
+                57.5
+              ],
+              "B_hybrid": [
+                132,
+                112.5
+              ],
+              "A_baseline": [
+                278.3333333333333,
+                267.8
+              ],
+              "B_baseline": [
+                165.66666666666666,
+                148
+              ],
+              "A_relative": [
+                0.22994011976047907,
+                0.21471247199402538
+              ],
+              "B_relative": [
+                0.7967806841046278,
+                0.7601351351351351
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.48484848484848486,
+                "viable_seed_ratio": 0.5111111111111111,
+                "viable_fraction_ratio": 1.0541666666666667,
+                "log_total": -0.723918839226699,
+                "log_fraction": 0.05275056538552896,
+                "log_viable": -0.6711682738411702,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.28858646343676286,
+                "viable_seed_ratio": 0.28246618537880674,
+                "viable_fraction_ratio": 0.9787922205876531,
+                "log_total": -1.2427605379809257,
+                "log_fraction": -0.021435895353201628,
+                "log_viable": -1.2641964333341271,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "GAB1",
+              "B": "SOP12",
+              "A_hybrid": [
+                248,
+                166
+              ],
+              "B_hybrid": [
+                215,
+                199.66666666666666
+              ],
+              "A_baseline": [
+                278.3333333333333,
+                267.8
+              ],
+              "B_baseline": [
+                120.5,
+                106.33333333333333
+              ],
+              "A_relative": [
+                0.8910179640718563,
+                0.619865571321882
+              ],
+              "B_relative": [
+                1.7842323651452283,
+                1.8777429467084639
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.1534883720930234,
+                "viable_seed_ratio": 0.8313856427378965,
+                "viable_fraction_ratio": 0.7207577144703539,
+                "log_total": 0.14279071803731946,
+                "log_fraction": -0.3274522391281157,
+                "log_viable": -0.18466152109079642,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.4993844868402729,
+                "viable_seed_ratio": 0.33011204883419093,
+                "viable_fraction_ratio": 0.6610378526631657,
+                "log_total": -0.6943789652147168,
+                "log_fraction": -0.4139441750164168,
+                "log_viable": -1.1083231402311335,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "ICE10",
+              "A_hybrid": [
+                223,
+                0
+              ],
+              "B_hybrid": [
+                141,
+                136.66666666666666
+              ],
+              "A_baseline": [
+                171.6111111111111,
+                154.70000000000002
+              ],
+              "B_baseline": [
+                188.16666666666669,
+                174.16666666666669
+              ],
+              "A_relative": [
+                1.2994496600841698,
+                0
+              ],
+              "B_relative": [
+                0.7493356953055801,
+                0.7846889952153109
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.5815602836879432,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.45841188108195047,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.734135539284903,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.5505090409811407,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "LVR",
+              "A_hybrid": [
+                168.5,
+                64
+              ],
+              "B_hybrid": [
+                356,
+                310
+              ],
+              "A_baseline": [
+                171.6111111111111,
+                154.70000000000002
+              ],
+              "B_baseline": [
+                174.16666666666669,
+                148
+              ],
+              "A_relative": [
+                0.9818711557138234,
+                0.4137039431157078
+              ],
+              "B_relative": [
+                2.0440191387559805,
+                2.0945945945945947
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.47331460674157305,
+                "viable_seed_ratio": 0.2064516129032258,
+                "viable_fraction_ratio": 0.4361826361634919,
+                "log_total": -0.747994981059614,
+                "log_fraction": -0.8296942330599061,
+                "log_viable": -1.57768921411952,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.48036299518770864,
+                "viable_seed_ratio": 0.19751026961653145,
+                "viable_fraction_ratio": 0.4111687860955058,
+                "log_total": -0.7332132209111744,
+                "log_fraction": -0.8887514770232513,
+                "log_viable": -1.6219646979344255,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "SAB",
+              "A_hybrid": [
+                282.3333333333333,
+                95.33333333333333
+              ],
+              "B_hybrid": [
+                355.3333333333333,
+                332.3333333333333
+              ],
+              "A_baseline": [
+                171.6111111111111,
+                154.70000000000002
+              ],
+              "B_baseline": [
+                165.66666666666666,
+                148
+              ],
+              "A_relative": [
+                1.6451926189705408,
+                0.6162464985994397
+              ],
+              "B_relative": [
+                2.1448692152917506,
+                2.2454954954954953
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.7945590994371482,
+                "viable_seed_ratio": 0.2868605817452357,
+                "viable_fraction_ratio": 0.36103114538420455,
+                "log_total": -0.2299679100737355,
+                "log_fraction": -1.0187910490682504,
+                "log_viable": -1.2487589591419856,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.7670363336100926,
+                "viable_seed_ratio": 0.2744367556450865,
+                "viable_fraction_ratio": 0.35778846922861784,
+                "log_total": -0.2652211076676334,
+                "log_fraction": -1.027813335289258,
+                "log_viable": -1.2930344429568912,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "SOP12",
+              "A_hybrid": [
+                95.5,
+                1
+              ],
+              "B_hybrid": [
+                223,
+                208.8
+              ],
+              "A_baseline": [
+                171.6111111111111,
+                154.70000000000002
+              ],
+              "B_baseline": [
+                120.5,
+                106.33333333333333
+              ],
+              "A_relative": [
+                0.5564907737131759,
+                0.006464124111182934
+              ],
+              "B_relative": [
+                1.8506224066390042,
+                1.9636363636363638
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.4282511210762332,
+                "viable_seed_ratio": 0.004789272030651341,
+                "viable_fraction_ratio": 0.011183326312410985,
+                "log_total": -0.8480455239734341,
+                "log_fraction": -4.49333133203505,
+                "log_viable": -5.341376856008484,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.30070465575084165,
+                "viable_seed_ratio": 0.0032919150566209383,
+                "viable_fraction_ratio": 0.010947336509975947,
+                "log_total": -1.2016267060651413,
+                "log_fraction": -4.514659093405628,
+                "log_viable": -5.71628579947077,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "PAG1",
+              "B": "ICE10",
+              "A_hybrid": [
+                47,
+                0
+              ],
+              "B_hybrid": [
+                271.5,
+                247
+              ],
+              "A_baseline": [
+                108.33333333333333,
+                103
+              ],
+              "B_baseline": [
+                188.16666666666669,
+                174.16666666666669
+              ],
+              "A_relative": [
+                0.4338461538461539,
+                0
+              ],
+              "B_relative": [
+                1.4428697962798935,
+                1.418181818181818
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.1731123388581952,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.7538145376639316,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.3006828162629268,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.201699336403952,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "PAG2",
+              "B": "ICE10",
+              "A_hybrid": [
+                105.5,
+                1.5
+              ],
+              "B_hybrid": [
+                211.5,
+                204
+              ],
+              "A_baseline": [
+                129.83666666666664,
+                122.39666666666668
+              ],
+              "B_baseline": [
+                188.16666666666669,
+                174.16666666666669
+              ],
+              "A_relative": [
+                0.8125593694641987,
+                0.012255235709033469
+              ],
+              "B_relative": [
+                1.1240035429583701,
+                1.171291866028708
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.4988179669030733,
+                "viable_seed_ratio": 0.007352941176470588,
+                "viable_fraction_ratio": 0.014740730415388904,
+                "log_total": -0.6955140455702115,
+                "log_fraction": -4.217140840165841,
+                "log_viable": -4.912654885736052,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.7229153097912375,
+                "viable_seed_ratio": 0.010463007611062072,
+                "viable_fraction_ratio": 0.014473351815005225,
+                "log_total": -0.32446320090267744,
+                "log_fraction": -4.235446126254447,
+                "log_viable": -4.559909327157125,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "PAG2",
+              "B": "SOP12",
+              "A_hybrid": [
+                121.75,
+                73.5
+              ],
+              "B_hybrid": [
+                118,
+                108
+              ],
+              "A_baseline": [
+                129.83666666666664,
+                122.39666666666668
+              ],
+              "B_baseline": [
+                120.5,
+                106.33333333333333
+              ],
+              "A_relative": [
+                0.9377166183153194,
+                0.6005065497426401
+              ],
+              "B_relative": [
+                0.979253112033195,
+                1.0156739811912225
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.0317796610169492,
+                "viable_seed_ratio": 0.6805555555555556,
+                "viable_fraction_ratio": 0.6595938854665754,
+                "log_total": 0.03128513749703444,
+                "log_fraction": -0.41613095840246317,
+                "log_viable": -0.3848458209054287,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.9575834958219999,
+                "viable_seed_ratio": 0.5912394733577228,
+                "viable_fraction_ratio": 0.6174286377504831,
+                "log_total": -0.04334235982632899,
+                "log_fraction": -0.4821917835542941,
+                "log_viable": -0.5255341433806231,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "ICE10",
+              "A_hybrid": [
+                200.66666666666666,
+                0
+              ],
+              "B_hybrid": [
+                118,
+                115.33333333333333
+              ],
+              "A_baseline": [
+                206.5,
+                191.08333333333334
+              ],
+              "B_baseline": [
+                188.16666666666669,
+                174.16666666666669
+              ],
+              "A_relative": [
+                0.9717514124293785,
+                0
+              ],
+              "B_relative": [
+                0.6271036315323294,
+                0.6622009569377989
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.7005649717514124,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.5309605321750466,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.5495866449615374,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.43798821469556626,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "LVR",
+              "A_hybrid": [
+                222.5,
+                0
+              ],
+              "B_hybrid": [
+                228.14285714285714,
+                182.28571428571428
+              ],
+              "A_baseline": [
+                206.5,
+                191.08333333333334
+              ],
+              "B_baseline": [
+                174.16666666666669,
+                148
+              ],
+              "A_relative": [
+                1.0774818401937045,
+                0
+              ],
+              "B_relative": [
+                1.3099111414900886,
+                1.2316602316602316
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.9752661239824671,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.0250448975534042,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.8225610165953819,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.1953326147836352,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "SAB",
+              "A_hybrid": [
+                104,
+                7.5
+              ],
+              "B_hybrid": [
+                245,
+                190.5
+              ],
+              "A_baseline": [
+                206.5,
+                191.08333333333334
+              ],
+              "B_baseline": [
+                165.66666666666666,
+                148
+              ],
+              "A_relative": [
+                0.5036319612590799,
+                0.03924989097252508
+              ],
+              "B_relative": [
+                1.4788732394366197,
+                1.287162162162162
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.42448979591836733,
+                "viable_seed_ratio": 0.03937007874015748,
+                "viable_fraction_ratio": 0.09274682010902482,
+                "log_total": -0.8568673114033544,
+                "log_fraction": -2.3778818626211367,
+                "log_viable": -3.2347491740244907,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.3405511357085207,
+                "viable_seed_ratio": 0.03049335361644993,
+                "viable_fraction_ratio": 0.08954118902880223,
+                "log_total": -1.0771899863759227,
+                "log_fraction": -2.413056546954357,
+                "log_viable": -3.49024653333028,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "SOP12",
+              "A_hybrid": [
+                56.666666666666664,
+                0
+              ],
+              "B_hybrid": [
+                157.2,
+                119.6
+              ],
+              "A_baseline": [
+                206.5,
+                191.08333333333334
+              ],
+              "B_baseline": [
+                120.5,
+                106.33333333333333
+              ],
+              "A_relative": [
+                0.2744148506860371,
+                0
+              ],
+              "B_relative": [
+                1.304564315352697,
+                1.1247648902821317
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.3604749787955895,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.020332731612954,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.21034980602841905,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.558983391083332,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "ICE10",
+              "A_hybrid": [
+                175.66666666666666,
+                8
+              ],
+              "B_hybrid": [
+                289,
+                269
+              ],
+              "A_baseline": [
+                145.66666666666666,
+                141.29166666666666
+              ],
+              "B_baseline": [
+                188.16666666666669,
+                174.16666666666669
+              ],
+              "A_relative": [
+                1.205949656750572,
+                0.056620465939250963
+              ],
+              "B_relative": [
+                1.5358724534986712,
+                1.5444976076555021
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6078431372549019,
+                "viable_seed_ratio": 0.02973977695167286,
+                "viable_fraction_ratio": 0.048926729823719865,
+                "log_total": -0.4978384282391796,
+                "log_fraction": -3.017431409682824,
+                "log_viable": -3.5152698379220033,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.7851886750123391,
+                "viable_seed_ratio": 0.03665947144146051,
+                "viable_fraction_ratio": 0.04668874196496073,
+                "log_total": -0.24183123974505283,
+                "log_fraction": -3.064252214783787,
+                "log_viable": -3.3060834545288396,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "LVR",
+              "A_hybrid": [
+                402,
+                0.5
+              ],
+              "B_hybrid": [
+                309,
+                275
+              ],
+              "A_baseline": [
+                145.66666666666666,
+                141.29166666666666
+              ],
+              "B_baseline": [
+                174.16666666666669,
+                148
+              ],
+              "A_relative": [
+                2.759725400457666,
+                0.0035387791212031852
+              ],
+              "B_relative": [
+                1.7741626794258372,
+                1.8581081081081081
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.3009708737864079,
+                "viable_seed_ratio": 0.0018181818181818182,
+                "viable_fraction_ratio": 0.0013975576662143827,
+                "log_total": 0.26311081172127565,
+                "log_fraction": -6.573029089947792,
+                "log_viable": -6.309918278226516,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.5555086534402705,
+                "viable_seed_ratio": 0.001904506581592987,
+                "viable_fraction_ratio": 0.001224362575792072,
+                "log_total": 0.4418026004646517,
+                "log_fraction": -6.7053349167047465,
+                "log_viable": -6.263532316240094,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "SAB",
+              "A_hybrid": [
+                78,
+                15
+              ],
+              "B_hybrid": [
+                278.25,
+                255
+              ],
+              "A_baseline": [
+                145.66666666666666,
+                141.29166666666666
+              ],
+              "B_baseline": [
+                165.66666666666666,
+                148
+              ],
+              "A_relative": [
+                0.5354691075514875,
+                0.10616337363609556
+              ],
+              "B_relative": [
+                1.6795774647887325,
+                1.722972972972973
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.2803234501347709,
+                "viable_seed_ratio": 0.058823529411764705,
+                "viable_fraction_ratio": 0.20984162895927602,
+                "log_total": -1.2718111634660625,
+                "log_fraction": -1.5614021805901537,
+                "log_viable": -2.833213344056216,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.31881179569103235,
+                "viable_seed_ratio": 0.061616389404478986,
+                "viable_fraction_ratio": 0.19326885089343684,
+                "log_total": -1.143154332465024,
+                "log_fraction": -1.6436730496047702,
+                "log_viable": -2.786827382069794,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "SOP12",
+              "A_hybrid": [
+                178,
+                1.6666666666666667
+              ],
+              "B_hybrid": [
+                238.2,
+                223.2
+              ],
+              "A_baseline": [
+                145.66666666666666,
+                141.29166666666666
+              ],
+              "B_baseline": [
+                120.5,
+                106.33333333333333
+              ],
+              "A_relative": [
+                1.2219679633867278,
+                0.011795930404010618
+              ],
+              "B_relative": [
+                1.9767634854771783,
+                2.0990595611285268
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.7472712006717045,
+                "viable_seed_ratio": 0.007467144563918758,
+                "viable_fraction_ratio": 0.009992549635536224,
+                "log_total": -0.29132710662911454,
+                "log_fraction": -4.605915500112051,
+                "log_viable": -4.897242606741165,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.6181659932330005,
+                "viable_seed_ratio": 0.0056196263424124655,
+                "viable_fraction_ratio": 0.009090804741655053,
+                "log_total": -0.48099826012588515,
+                "log_fraction": -4.700491844276238,
+                "log_viable": -5.1814901044021235,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "ICE10",
+              "A_hybrid": [
+                70.75,
+                0
+              ],
+              "B_hybrid": [
+                214,
+                203
+              ],
+              "A_baseline": [
+                120.375,
+                111
+              ],
+              "B_baseline": [
+                188.16666666666669,
+                174.16666666666669
+              ],
+              "A_relative": [
+                0.5877466251298027,
+                0
+              ],
+              "B_relative": [
+                1.1372896368467669,
+                1.1655502392344497
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.33060747663551404,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.1068234784985045,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.5167959032488686,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.6601072536951871,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "LVR",
+              "A_hybrid": [
+                148,
+                0
+              ],
+              "B_hybrid": [
+                197,
+                147.5
+              ],
+              "A_baseline": [
+                120.375,
+                111
+              ],
+              "B_baseline": [
+                174.16666666666669,
+                148
+              ],
+              "A_relative": [
+                1.2294911734164071,
+                0
+              ],
+              "B_relative": [
+                1.1311004784688994,
+                0.9966216216216216
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.751269035532995,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.2859914549738734,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.086986697309768,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.08340937007869356,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "SAB",
+              "A_hybrid": [
+                69,
+                56
+              ],
+              "B_hybrid": [
+                101,
+                87
+              ],
+              "A_baseline": [
+                120.375,
+                111
+              ],
+              "B_baseline": [
+                165.66666666666666,
+                148
+              ],
+              "A_relative": [
+                0.573208722741433,
+                0.5045045045045045
+              ],
+              "B_relative": [
+                0.6096579476861167,
+                0.5878378378378378
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6831683168316832,
+                "viable_seed_ratio": 0.6436781609195402,
+                "viable_fraction_ratio": 0.9421955688822257,
+                "log_total": -0.381014012244,
+                "log_fraction": -0.0595424156754343,
+                "log_viable": -0.4405564279194345,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.9402136475329775,
+                "viable_seed_ratio": 0.8582375478927202,
+                "viable_fraction_ratio": 0.9128112000337859,
+                "log_total": -0.06164814493377072,
+                "log_fraction": -0.09122621053388291,
+                "log_viable": -0.15287435546765366,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "SOP12",
+              "A_hybrid": [
+                138.33333333333334,
+                0
+              ],
+              "B_hybrid": [
+                320.5,
+                301.5
+              ],
+              "A_baseline": [
+                120.375,
+                111
+              ],
+              "B_baseline": [
+                120.5,
+                106.33333333333333
+              ],
+              "A_relative": [
+                1.1491865697473176,
+                0
+              ],
+              "B_relative": [
+                2.659751037344398,
+                2.835423197492163
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.43161726469058764,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.840216044798136,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.43206546538081675,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.8391781619857159,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            }
+          ]
+        },
+        "MxT": {
+          "n": 7,
+          "holds": [],
+          "n_A_lines": 2,
+          "n_B_lines": 4,
+          "aggregate_relative_A": [
+            0.7191309892545066,
+            0.002508292851640491
+          ],
+          "aggregate_relative_B": [
+            1.033978412794548,
+            0.932688086181734
+          ],
+          "aggregate": {
+            "total_seed_ratio": 0.6954990359140102,
+            "viable_seed_ratio": 0.002689315848247847,
+            "viable_fraction_ratio": 0.003866742740647518,
+            "log_total": -0.36312565379643674,
+            "log_fraction": -5.555342795426072,
+            "log_viable": -5.918468449222508,
+            "total_sign": -1,
+            "viable_sign": -1,
+            "fraction_sign": -1
+          },
+          "profiles": {
+            "absolute_reversals_same_pairs": 3,
+            "standardized_reversals": 1,
+            "standardized_opposing": 1,
+            "reversal_in_both": 1,
+            "total_order_changed_by_normalization": 2,
+            "viable_order_changed_by_normalization": 0
+          },
+          "crossed_parent_reference": {
+            "nonempty_draws": 19981,
+            "intervals_fixed_baseline": {
+              "log_total": {
+                "valid": 19981,
+                "percentile95": [
+                  -1.1281206345599941,
+                  0.7361806464157109
+                ]
+              },
+              "log_fraction": {
+                "valid": 17473,
+                "percentile95": [
+                  -6.8892644865705055,
+                  -4.534374404075066
+                ]
+              },
+              "log_viable": {
+                "valid": 17473,
+                "percentile95": [
+                  -7.749117521752584,
+                  -3.7194431316985157
+                ]
+              }
+            },
+            "reversal_fraction": 0.1983384215004254
+          },
+          "leave_parent_out_fixed_baseline": [
+            {
+              "removed": "ICE10",
+              "n": 5,
+              "total_seed_ratio": 0.9377881923837553,
+              "viable_seed_ratio": 0.004815015464040938,
+              "viable_fraction_ratio": 0.005134438141945138,
+              "log_total": -0.0642311631675327,
+              "log_fraction": -5.2717848589308485,
+              "log_viable": -5.336016022098382,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "LVR",
+              "n": 5,
+              "total_seed_ratio": 0.4736601667280943,
+              "viable_seed_ratio": 0.0006368909725992014,
+              "viable_fraction_ratio": 0.0013446158603512256,
+              "log_total": -0.747265162248088,
+              "log_fraction": -6.6116469124082275,
+              "log_viable": -7.358912074656315,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "NOR511",
+              "n": 3,
+              "total_seed_ratio": 0.8420286300225084,
+              "viable_seed_ratio": 0.0057299409265454335,
+              "viable_fraction_ratio": 0.006804924110944144,
+              "log_total": -0.17194126291584994,
+              "log_fraction": -4.990108794896197,
+              "log_viable": -5.1620500578120465,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "NOR523",
+              "n": 4,
+              "total_seed_ratio": 0.6458098715735292,
+              "viable_seed_ratio": 0.001729678021929055,
+              "viable_fraction_ratio": 0.002678308428012503,
+              "log_total": -0.43725013496876663,
+              "log_fraction": -5.9225698673170095,
+              "log_viable": -6.359820002285776,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "SAB",
+              "n": 6,
+              "total_seed_ratio": 0.6726675475733955,
+              "viable_seed_ratio": 0.003020687608352271,
+              "viable_fraction_ratio": 0.004490609988915334,
+              "log_total": -0.396504057163622,
+              "log_fraction": -5.405766731463149,
+              "log_viable": -5.80227078862677,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "SOP12",
+              "n": 5,
+              "total_seed_ratio": 0.7839739606134475,
+              "viable_seed_ratio": 0.0033538721260221475,
+              "viable_fraction_ratio": 0.004278040208628606,
+              "log_total": -0.24337947268656557,
+              "log_fraction": -5.454260269434675,
+              "log_viable": -5.697639742121241,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            }
+          ],
+          "pairs": [
+            {
+              "A": "NOR511",
+              "B": "ICE10",
+              "A_hybrid": [
+                165.66666666666666,
+                0
+              ],
+              "B_hybrid": [
+                342.6666666666667,
+                326
+              ],
+              "A_baseline": [
+                248,
+                233
+              ],
+              "B_baseline": [
+                188.16666666666669,
+                174.16666666666669
+              ],
+              "A_relative": [
+                0.668010752688172,
+                0
+              ],
+              "B_relative": [
+                1.821080602302923,
+                1.8717703349282295
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.4834630350194552,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.7267804199184817,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.36682107966193883,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.0028810711618568,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR511",
+              "B": "LVR",
+              "A_hybrid": [
+                343,
+                2
+              ],
+              "B_hybrid": [
+                61.666666666666664,
+                0
+              ],
+              "A_baseline": [
+                248,
+                233
+              ],
+              "B_baseline": [
+                174.16666666666669,
+                148
+              ],
+              "A_relative": [
+                1.3830645161290323,
+                0.008583690987124463
+              ],
+              "B_relative": [
+                0.354066985645933,
+                0
+              ],
+              "absolute": {
+                "total_seed_ratio": 5.562162162162163,
+                "viable_seed_ratio": null,
+                "viable_fraction_ratio": null,
+                "log_total": 1.7159869107557248,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 3.906222755013078,
+                "viable_seed_ratio": null,
+                "viable_fraction_ratio": null,
+                "log_total": 1.362570859761599,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "NOR511",
+              "B": "SAB",
+              "A_hybrid": [
+                188,
+                0
+              ],
+              "B_hybrid": [
+                146,
+                106
+              ],
+              "A_baseline": [
+                248,
+                233
+              ],
+              "B_baseline": [
+                165.66666666666666,
+                148
+              ],
+              "A_relative": [
+                0.7580645161290323,
+                0
+              ],
+              "B_relative": [
+                0.8812877263581489,
+                0.7162162162162162
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.2876712328767124,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.2528353411216128,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.860178229488879,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.15061566761485043,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR511",
+              "B": "SOP12",
+              "A_hybrid": [
+                169,
+                0
+              ],
+              "B_hybrid": [
+                283,
+                252.5
+              ],
+              "A_baseline": [
+                248,
+                233
+              ],
+              "B_baseline": [
+                120.5,
+                106.33333333333333
+              ],
+              "A_relative": [
+                0.6814516129032258,
+                0
+              ],
+              "B_relative": [
+                2.3485477178423237,
+                2.3746081504702197
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.5971731448763251,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.5155481827201641,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.29015872563547246,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.2373271759544366,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR523",
+              "B": "ICE10",
+              "A_hybrid": [
+                91,
+                0
+              ],
+              "B_hybrid": [
+                186,
+                176
+              ],
+              "A_baseline": [
+                427,
+                390
+              ],
+              "B_baseline": [
+                188.16666666666669,
+                174.16666666666669
+              ],
+              "A_relative": [
+                0.21311475409836064,
+                0
+              ],
+              "B_relative": [
+                0.9884853852967227,
+                1.0105263157894735
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.489247311827957,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.7148871671963511,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.21559727363534872,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.5343430855033688,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR523",
+              "B": "LVR",
+              "A_hybrid": [
+                324,
+                2
+              ],
+              "B_hybrid": [
+                135.5,
+                72.5
+              ],
+              "A_baseline": [
+                427,
+                390
+              ],
+              "B_baseline": [
+                174.16666666666669,
+                148
+              ],
+              "A_relative": [
+                0.7587822014051522,
+                0.005128205128205128
+              ],
+              "B_relative": [
+                0.7779904306220095,
+                0.48986486486486486
+              ],
+              "absolute": {
+                "total_seed_ratio": 2.3911439114391144,
+                "viable_seed_ratio": 0.027586206896551724,
+                "viable_fraction_ratio": 0.011536824180502342,
+                "log_total": 0.8717718754725738,
+                "log_fraction": -4.462211256773258,
+                "log_viable": -3.590439381300684,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.9753104556806693,
+                "viable_seed_ratio": 0.010468611847922193,
+                "viable_fraction_ratio": 0.010733620035495413,
+                "log_total": -0.02499944258519428,
+                "log_fraction": -4.534374404075066,
+                "log_viable": -4.559373846660261,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR523",
+              "B": "SOP12",
+              "A_hybrid": [
+                244,
+                1.5
+              ],
+              "B_hybrid": [
+                8,
+                7
+              ],
+              "A_baseline": [
+                427,
+                390
+              ],
+              "B_baseline": [
+                120.5,
+                106.33333333333333
+              ],
+              "A_relative": [
+                0.5714285714285714,
+                0.0038461538461538464
+              ],
+              "B_relative": [
+                0.06639004149377593,
+                0.06583072100313479
+              ],
+              "absolute": {
+                "total_seed_ratio": 30.5,
+                "viable_seed_ratio": 0.21428571428571427,
+                "viable_fraction_ratio": 0.00702576112412178,
+                "log_total": 3.417726683613366,
+                "log_fraction": -4.958171724560515,
+                "log_viable": -1.540445040947149,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 8.607142857142856,
+                "viable_seed_ratio": 0.05842490842490843,
+                "viable_fraction_ratio": 0.006787956165549528,
+                "log_total": 2.152592423315451,
+                "log_fraction": -4.992605389269557,
+                "log_viable": -2.8400129659541062,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            }
+          ]
+        }
+      }
+    },
+    "include_self": {
+      "baseline": {
+        "GAB1": {
+          "mean": [
+            247.8611111111111,
+            237.08333333333334
+          ],
+          "n_fruits": 14,
+          "n_paternal_lines": 6,
+          "paternal_lines": [
+            "GAB1",
+            "KCK1",
+            "PAG1",
+            "TWN36",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "KCK1": {
+          "mean": [
+            172.38095238095235,
+            153.67142857142858
+          ],
+          "n_fruits": 17,
+          "n_paternal_lines": 7,
+          "paternal_lines": [
+            "GAB1",
+            "KCK1",
+            "PAG1",
+            "PAG2",
+            "TWN36",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "PAG1": {
+          "mean": [
+            147.25,
+            135.25
+          ],
+          "n_fruits": 4,
+          "n_paternal_lines": 4,
+          "paternal_lines": [
+            "KCK1",
+            "PAG1",
+            "TWN36",
+            "UTC2"
+          ]
+        },
+        "PAG2": {
+          "mean": [
+            129.44722222222222,
+            121.83055555555556
+          ],
+          "n_fruits": 22,
+          "n_paternal_lines": 6,
+          "paternal_lines": [
+            "KCK1",
+            "PAG1",
+            "PAG2",
+            "TWN36",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "TWN36": {
+          "mean": [
+            200.57142857142858,
+            185.42857142857142
+          ],
+          "n_fruits": 22,
+          "n_paternal_lines": 7,
+          "paternal_lines": [
+            "GAB1",
+            "KCK1",
+            "PAG1",
+            "PAG2",
+            "TWN36",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "UTC1": {
+          "mean": [
+            144.46428571428572,
+            139.71428571428572
+          ],
+          "n_fruits": 16,
+          "n_paternal_lines": 7,
+          "paternal_lines": [
+            "GAB1",
+            "KCK1",
+            "PAG1",
+            "PAG2",
+            "TWN36",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "UTC2": {
+          "mean": [
+            124.65476190476191,
+            114.52380952380952
+          ],
+          "n_fruits": 20,
+          "n_paternal_lines": 7,
+          "paternal_lines": [
+            "GAB1",
+            "KCK1",
+            "PAG1",
+            "PAG2",
+            "TWN36",
+            "UTC1",
+            "UTC2"
+          ]
+        },
+        "NOR511": {
+          "mean": [
+            266.75,
+            255
+          ],
+          "n_fruits": 3,
+          "n_paternal_lines": 2,
+          "paternal_lines": [
+            "NOR511",
+            "NOR523"
+          ]
+        },
+        "NOR523": {
+          "mean": [
+            384.83333333333337,
+            342.33333333333337
+          ],
+          "n_fruits": 4,
+          "n_paternal_lines": 2,
+          "paternal_lines": [
+            "NOR511",
+            "NOR523"
+          ]
+        },
+        "ICE10": {
+          "mean": [
+            194.36111111111111,
+            178.5277777777778
+          ],
+          "n_fruits": 10,
+          "n_paternal_lines": 3,
+          "paternal_lines": [
+            "ICE10",
+            "LVR",
+            "SOP12"
+          ]
+        },
+        "LVR": {
+          "mean": [
+            189.91111111111113,
+            156.06666666666666
+          ],
+          "n_fruits": 9,
+          "n_paternal_lines": 3,
+          "paternal_lines": [
+            "LVR",
+            "SAB",
+            "SOP12"
+          ]
+        },
+        "SAB": {
+          "mean": [
+            172.75,
+            150
+          ],
+          "n_fruits": 10,
+          "n_paternal_lines": 4,
+          "paternal_lines": [
+            "ICE10",
+            "LVR",
+            "SAB",
+            "SOP12"
+          ]
+        },
+        "SOP12": {
+          "mean": [
+            117.29166666666667,
+            105.25
+          ],
+          "n_fruits": 8,
+          "n_paternal_lines": 4,
+          "paternal_lines": [
+            "ICE10",
+            "LVR",
+            "SAB",
+            "SOP12"
+          ]
+        }
+      },
+      "species_pairs": {
+        "CxM": {
+          "n": 9,
+          "holds": [],
+          "n_A_lines": 7,
+          "n_B_lines": 2,
+          "aggregate_relative_A": [
+            1.253336019640991,
+            1.2899901830844889
+          ],
+          "aggregate_relative_B": [
+            0.9428971725052055,
+            0.8736388038572204
+          ],
+          "aggregate": {
+            "total_seed_ratio": 1.329239344637097,
+            "viable_seed_ratio": 1.4765715274882791,
+            "viable_fraction_ratio": 1.1108394687876217,
+            "log_total": 0.284606857298786,
+            "log_fraction": 0.10511600767704567,
+            "log_viable": 0.3897228649758316,
+            "total_sign": 1,
+            "viable_sign": 1,
+            "fraction_sign": 1
+          },
+          "profiles": {
+            "absolute_reversals_same_pairs": 0,
+            "standardized_reversals": 0,
+            "standardized_opposing": 2,
+            "reversal_in_both": 0,
+            "total_order_changed_by_normalization": 4,
+            "viable_order_changed_by_normalization": 4
+          },
+          "crossed_parent_reference": {
+            "nonempty_draws": 19542,
+            "intervals_fixed_baseline": {
+              "log_total": {
+                "valid": 19542,
+                "percentile95": [
+                  -0.6941244754383312,
+                  0.6994914630598293
+                ]
+              },
+              "log_fraction": {
+                "valid": 19542,
+                "percentile95": [
+                  -0.01799445586858633,
+                  0.23715593793240622
+                ]
+              },
+              "log_viable": {
+                "valid": 19542,
+                "percentile95": [
+                  -0.7121189313069175,
+                  0.9366474009922354
+                ]
+              }
+            },
+            "reversal_fraction": 0.004503121481936342
+          },
+          "leave_parent_out_fixed_baseline": [
+            {
+              "removed": "GAB1",
+              "n": 8,
+              "total_seed_ratio": 1.2710071155746734,
+              "viable_seed_ratio": 1.411661368044306,
+              "viable_fraction_ratio": 1.110663623158425,
+              "log_total": 0.23980959059815532,
+              "log_fraction": 0.10495769537921319,
+              "log_viable": 0.3447672859773686,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "KCK1",
+              "n": 8,
+              "total_seed_ratio": 1.241666447461338,
+              "viable_seed_ratio": 1.3739302722006008,
+              "viable_fraction_ratio": 1.1065212199376766,
+              "log_total": 0.2164543866221932,
+              "log_fraction": 0.101221057855742,
+              "log_viable": 0.31767544447793533,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "NOR511",
+              "n": 2,
+              "total_seed_ratio": 1.145319815147761,
+              "viable_seed_ratio": 1.2689733072136427,
+              "viable_fraction_ratio": 1.1079641602550365,
+              "log_total": 0.13568391254468848,
+              "log_fraction": 0.10252424146171818,
+              "log_viable": 0.2382081540064066,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "NOR523",
+              "n": 7,
+              "total_seed_ratio": 1.3809790717217991,
+              "viable_seed_ratio": 1.5334031768538205,
+              "viable_fraction_ratio": 1.1103739428447525,
+              "log_total": 0.3227927198748157,
+              "log_fraction": 0.10469684403680538,
+              "log_viable": 0.4274895639116212,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "PAG1",
+              "n": 8,
+              "total_seed_ratio": 1.368067646714191,
+              "viable_seed_ratio": 1.5271386277130712,
+              "viable_fraction_ratio": 1.1162742071862712,
+              "log_total": 0.3133992673302586,
+              "log_fraction": 0.10999653914254216,
+              "log_viable": 0.4233958064728006,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "PAG2",
+              "n": 8,
+              "total_seed_ratio": 1.4161419403997657,
+              "viable_seed_ratio": 1.5868446330403123,
+              "viable_fraction_ratio": 1.120540665995923,
+              "log_total": 0.3479362306431101,
+              "log_fraction": 0.1138113063231025,
+              "log_viable": 0.46174753696621273,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "TWN36",
+              "n": 7,
+              "total_seed_ratio": 1.4165390657780823,
+              "viable_seed_ratio": 1.610847542622493,
+              "viable_fraction_ratio": 1.1371712800152676,
+              "log_total": 0.3482166189960889,
+              "log_fraction": 0.12854384547690945,
+              "log_viable": 0.47676046447299836,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "UTC1",
+              "n": 8,
+              "total_seed_ratio": 1.338363960522887,
+              "viable_seed_ratio": 1.4664817117562243,
+              "viable_fraction_ratio": 1.095727137768476,
+              "log_total": 0.29144794304377636,
+              "log_fraction": 0.09141819563959118,
+              "log_viable": 0.38286613868336733,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            },
+            {
+              "removed": "UTC2",
+              "n": 7,
+              "total_seed_ratio": 1.2576586998984374,
+              "viable_seed_ratio": 1.3654042242970679,
+              "viable_fraction_ratio": 1.085671513588966,
+              "log_total": 0.2292518177314008,
+              "log_fraction": 0.0821987020823699,
+              "log_viable": 0.3114505198137708,
+              "total_sign": 1,
+              "viable_sign": 1,
+              "fraction_sign": 1
+            }
+          ],
+          "pairs": [
+            {
+              "A": "GAB1",
+              "B": "NOR511",
+              "A_hybrid": [
+                165,
+                163
+              ],
+              "B_hybrid": [
+                36,
+                32
+              ],
+              "A_baseline": [
+                247.8611111111111,
+                237.08333333333334
+              ],
+              "B_baseline": [
+                266.75,
+                255
+              ],
+              "A_relative": [
+                0.6656953939258098,
+                0.6875219683655536
+              ],
+              "B_relative": [
+                0.13495782567947517,
+                0.12549019607843137
+              ],
+              "absolute": {
+                "total_seed_ratio": 4.583333333333333,
+                "viable_seed_ratio": 5.09375,
+                "viable_fraction_ratio": 1.1113636363636366,
+                "log_total": 1.5224265354444706,
+                "log_fraction": 0.10558776256256534,
+                "log_viable": 1.6280142980070358,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 4.9326179536030486,
+                "viable_seed_ratio": 5.478690685413005,
+                "viable_fraction_ratio": 1.1107064720897502,
+                "log_total": 1.595869872182292,
+                "log_fraction": 0.10499627421073891,
+                "log_viable": 1.7008661463930308,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "NOR511",
+              "A_hybrid": [
+                383,
+                376
+              ],
+              "B_hybrid": [
+                317.6666666666667,
+                304.3333333333333
+              ],
+              "A_baseline": [
+                172.38095238095235,
+                153.67142857142858
+              ],
+              "B_baseline": [
+                266.75,
+                255
+              ],
+              "A_relative": [
+                2.22182320441989,
+                2.4467788416844845
+              ],
+              "B_relative": [
+                1.190877850671665,
+                1.1934640522875817
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.2056663168940187,
+                "viable_seed_ratio": 1.2354874041621031,
+                "viable_fraction_ratio": 1.0247341132867573,
+                "log_total": 0.18703237419455343,
+                "log_fraction": 0.024433177268482226,
+                "log_viable": 0.21146555146303586,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.8657020139947713,
+                "viable_seed_ratio": 2.050148755628292,
+                "viable_fraction_ratio": 1.0988618440940578,
+                "log_total": 0.6236373972800229,
+                "log_fraction": 0.09427495695879262,
+                "log_viable": 0.7179123542388154,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "PAG1",
+              "B": "NOR511",
+              "A_hybrid": [
+                190.5,
+                179.5
+              ],
+              "B_hybrid": [
+                316.5,
+                288
+              ],
+              "A_baseline": [
+                147.25,
+                135.25
+              ],
+              "B_baseline": [
+                266.75,
+                255
+              ],
+              "A_relative": [
+                1.2937181663837012,
+                1.3271719038817005
+              ],
+              "B_relative": [
+                1.1865042174320526,
+                1.1294117647058823
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6018957345971564,
+                "viable_seed_ratio": 0.6232638888888888,
+                "viable_fraction_ratio": 1.035501421697288,
+                "log_total": -0.5076710470174752,
+                "log_fraction": 0.034885774809863,
+                "log_viable": -0.47278527220761246,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.0903612034213341,
+                "viable_seed_ratio": 1.175100123228589,
+                "viable_fraction_ratio": 1.077716374666818,
+                "log_total": 0.08650902063269132,
+                "log_fraction": 0.07484433459153152,
+                "log_viable": 0.16135335522422278,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "PAG2",
+              "B": "NOR511",
+              "A_hybrid": [
+                98.33333333333333,
+                93
+              ],
+              "B_hybrid": [
+                282,
+                262
+              ],
+              "A_baseline": [
+                129.44722222222222,
+                121.83055555555556
+              ],
+              "B_baseline": [
+                266.75,
+                255
+              ],
+              "A_relative": [
+                0.7596403510654277,
+                0.7633552976584053
+              ],
+              "B_relative": [
+                1.057169634489222,
+                1.0274509803921568
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.3486997635933806,
+                "viable_seed_ratio": 0.3549618320610687,
+                "viable_fraction_ratio": 1.0179583387242852,
+                "log_total": -1.0535440032664034,
+                "log_fraction": 0.017798992658562583,
+                "log_viable": -1.035745010607841,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.7185605093854711,
+                "viable_seed_ratio": 0.7429603087896693,
+                "viable_fraction_ratio": 1.0339564992585877,
+                "log_total": -0.3305053607453442,
+                "log_fraction": 0.03339270485172706,
+                "log_viable": -0.297112655893617,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "NOR511",
+              "A_hybrid": [
+                170.33333333333334,
+                145.66666666666666
+              ],
+              "B_hybrid": [
+                115,
+                105
+              ],
+              "A_baseline": [
+                200.57142857142858,
+                185.42857142857142
+              ],
+              "B_baseline": [
+                266.75,
+                255
+              ],
+              "A_relative": [
+                0.8492402659069326,
+                0.785567539804828
+              ],
+              "B_relative": [
+                0.4311152764761012,
+                0.4117647058823529
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.4811594202898553,
+                "viable_seed_ratio": 1.3873015873015873,
+                "viable_fraction_ratio": 0.9366321871214238,
+                "log_total": 0.3928251731723448,
+                "log_fraction": -0.06546461690238768,
+                "log_viable": 0.3273605562699571,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.9698681820058632,
+                "viable_seed_ratio": 1.9078068823831538,
+                "viable_fraction_ratio": 0.9684946941172916,
+                "log_total": 0.6779666278237644,
+                "log_fraction": -0.03201227460410296,
+                "log_viable": 0.6459543532196613,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "NOR523",
+              "A_hybrid": [
+                107,
+                95.66666666666667
+              ],
+              "B_hybrid": [
+                411,
+                360
+              ],
+              "A_baseline": [
+                200.57142857142858,
+                185.42857142857142
+              ],
+              "B_baseline": [
+                384.83333333333337,
+                342.33333333333337
+              ],
+              "A_relative": [
+                0.5334757834757834,
+                0.5159219311761685
+              ],
+              "B_relative": [
+                1.0679948029449977,
+                1.0516066212268742
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.26034063260340634,
+                "viable_seed_ratio": 0.2657407407407408,
+                "viable_fraction_ratio": 1.0207424714434061,
+                "log_total": -1.3457643800343284,
+                "log_fraction": 0.02053027567568427,
+                "log_viable": -1.3252341043586442,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.4995115912593609,
+                "viable_seed_ratio": 0.49060354010918994,
+                "viable_fraction_ratio": 0.9821664776032281,
+                "log_total": -0.6941244754383312,
+                "log_fraction": -0.01799445586858633,
+                "log_viable": -0.7121189313069175,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "NOR511",
+              "A_hybrid": [
+                296.5,
+                291.5
+              ],
+              "B_hybrid": [
+                424.5,
+                349
+              ],
+              "A_baseline": [
+                144.46428571428572,
+                139.71428571428572
+              ],
+              "B_baseline": [
+                266.75,
+                255
+              ],
+              "A_relative": [
+                2.0524103831891223,
+                2.08640081799591
+              ],
+              "B_relative": [
+                1.591377694470478,
+                1.3686274509803922
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6984687868080094,
+                "viable_seed_ratio": 0.835243553008596,
+                "viable_fraction_ratio": 1.195820871002189,
+                "log_total": -0.3588647873136219,
+                "log_fraction": 0.17883287090174182,
+                "log_viable": -0.1800319164118801,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.2897066424398076,
+                "viable_seed_ratio": 1.5244475890801061,
+                "viable_fraction_ratio": 1.1820111170368375,
+                "log_total": 0.2544147835508526,
+                "log_fraction": 0.16721732421618937,
+                "log_viable": 0.421632107767042,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "NOR511",
+              "A_hybrid": [
+                162.5,
+                156.75
+              ],
+              "B_hybrid": [
+                275,
+                233.75
+              ],
+              "A_baseline": [
+                124.65476190476191,
+                114.52380952380952
+              ],
+              "B_baseline": [
+                266.75,
+                255
+              ],
+              "A_relative": [
+                1.3036004202081939,
+                1.3687110187110187
+              ],
+              "B_relative": [
+                1.0309278350515463,
+                0.9166666666666666
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.5909090909090909,
+                "viable_seed_ratio": 0.6705882352941176,
+                "viable_fraction_ratio": 1.134841628959276,
+                "log_total": -0.5260930958967791,
+                "log_fraction": 0.1264931072410128,
+                "log_viable": -0.3995999886557664,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.2644924076019481,
+                "viable_seed_ratio": 1.4931392931392933,
+                "viable_fraction_ratio": 1.1808210821692187,
+                "log_total": 0.2346707828409351,
+                "log_fraction": 0.16621002884528618,
+                "log_viable": 0.40088081168622136,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "NOR523",
+              "A_hybrid": [
+                199.5,
+                186.5
+              ],
+              "B_hybrid": [
+                306,
+                218.5
+              ],
+              "A_baseline": [
+                124.65476190476191,
+                114.52380952380952
+              ],
+              "B_baseline": [
+                384.83333333333337,
+                342.33333333333337
+              ],
+              "A_relative": [
+                1.6004202081940597,
+                1.6284823284823287
+              ],
+              "B_relative": [
+                0.7951494153313122,
+                0.6382667964946446
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6519607843137255,
+                "viable_seed_ratio": 0.8535469107551488,
+                "viable_fraction_ratio": 1.3091997728875966,
+                "log_total": -0.4277708656224626,
+                "log_fraction": 0.269416090170688,
+                "log_viable": -0.15835477545177457,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 2.012728900174338,
+                "viable_seed_ratio": 2.5514131980951205,
+                "viable_fraction_ratio": 1.267638775333391,
+                "log_total": 0.6994914630598293,
+                "log_fraction": 0.23715593793240622,
+                "log_viable": 0.9366474009922354,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            }
+          ]
+        },
+        "CxT": {
+          "n": 23,
+          "holds": [],
+          "n_A_lines": 7,
+          "n_B_lines": 4,
+          "aggregate_relative_A": [
+            0.9534599741510084,
+            0.2288749869652513
+          ],
+          "aggregate_relative_B": [
+            1.4062345723645004,
+            1.4412266621033687
+          ],
+          "aggregate": {
+            "total_seed_ratio": 0.6780234200527595,
+            "viable_seed_ratio": 0.158805684756917,
+            "viable_fraction_ratio": 0.23421858310522628,
+            "log_total": -0.38857344878765426,
+            "log_fraction": -1.4515004838048269,
+            "log_viable": -1.840073932592481,
+            "total_sign": -1,
+            "viable_sign": -1,
+            "fraction_sign": -1
+          },
+          "profiles": {
+            "absolute_reversals_same_pairs": 5,
+            "standardized_reversals": 4,
+            "standardized_opposing": 5,
+            "reversal_in_both": 3,
+            "total_order_changed_by_normalization": 3,
+            "viable_order_changed_by_normalization": 0
+          },
+          "crossed_parent_reference": {
+            "nonempty_draws": 20000,
+            "intervals_fixed_baseline": {
+              "log_total": {
+                "valid": 20000,
+                "percentile95": [
+                  -0.7720364302560483,
+                  -0.023534214286252443
+                ]
+              },
+              "log_fraction": {
+                "valid": 19977,
+                "percentile95": [
+                  -3.564372973892207,
+                  -0.6473358574935535
+                ]
+              },
+              "log_viable": {
+                "valid": 19977,
+                "percentile95": [
+                  -3.806753605331767,
+                  -1.0562811401648369
+                ]
+              }
+            },
+            "reversal_fraction": 0.0197
+          },
+          "leave_parent_out_fixed_baseline": [
+            {
+              "removed": "GAB1",
+              "n": 19,
+              "total_seed_ratio": 0.694718750976964,
+              "viable_seed_ratio": 0.08663115155056256,
+              "viable_fraction_ratio": 0.12469960171470186,
+              "log_total": -0.36424819017359933,
+              "log_fraction": -2.081847620249107,
+              "log_viable": -2.4460958104227064,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "ICE10",
+              "n": 16,
+              "total_seed_ratio": 0.6152573146372294,
+              "viable_seed_ratio": 0.1486262397544989,
+              "viable_fraction_ratio": 0.24156761117441167,
+              "log_total": -0.4857147008954524,
+              "log_fraction": -1.420605881616844,
+              "log_viable": -1.9063205825122964,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "KCK1",
+              "n": 19,
+              "total_seed_ratio": 0.6773880419839953,
+              "viable_seed_ratio": 0.1611169123908223,
+              "viable_fraction_ratio": 0.2378502459519783,
+              "log_total": -0.3895109915679849,
+              "log_fraction": -1.4361140220409871,
+              "log_viable": -1.8256250136089718,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "LVR",
+              "n": 18,
+              "total_seed_ratio": 0.6163330968894676,
+              "viable_seed_ratio": 0.1702981206413185,
+              "viable_fraction_ratio": 0.27630857648369894,
+              "log_total": -0.483967719893048,
+              "log_fraction": -1.28623700705786,
+              "log_viable": -1.7702047269509078,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "PAG1",
+              "n": 22,
+              "total_seed_ratio": 0.6983144075897246,
+              "viable_seed_ratio": 0.16572260522747476,
+              "viable_fraction_ratio": 0.23731803815916755,
+              "log_total": -0.35908583696475255,
+              "log_fraction": -1.4383541042735646,
+              "log_viable": -1.7974399412383173,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "PAG2",
+              "n": 21,
+              "total_seed_ratio": 0.6669285157699069,
+              "viable_seed_ratio": 0.15005180031840198,
+              "viable_fraction_ratio": 0.22498933059592024,
+              "log_total": -0.4050724115686841,
+              "log_fraction": -1.4917022974757483,
+              "log_viable": -1.8967747090444325,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "SAB",
+              "n": 18,
+              "total_seed_ratio": 0.7110163620241806,
+              "viable_seed_ratio": 0.1413464876893771,
+              "viable_fraction_ratio": 0.19879498593672326,
+              "log_total": -0.34105983675144697,
+              "log_fraction": -1.6154812067239956,
+              "log_viable": -1.9565410434754429,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "SOP12",
+              "n": 17,
+              "total_seed_ratio": 0.7818828032624655,
+              "viable_seed_ratio": 0.17822312357354683,
+              "viable_fraction_ratio": 0.2279409686846894,
+              "log_total": -0.24605041761896085,
+              "log_fraction": -1.4786685928281678,
+              "log_viable": -1.7247190104471284,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "TWN36",
+              "n": 19,
+              "total_seed_ratio": 0.6847062295739336,
+              "viable_seed_ratio": 0.18057609868076263,
+              "viable_fraction_ratio": 0.26372784543398736,
+              "log_total": -0.3787653946433561,
+              "log_fraction": -1.3328375960744705,
+              "log_viable": -1.7116029907178265,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "UTC1",
+              "n": 19,
+              "total_seed_ratio": 0.6315041250350754,
+              "viable_seed_ratio": 0.19509771317525917,
+              "viable_fraction_ratio": 0.3089413124014399,
+              "log_total": -0.45965080509087425,
+              "log_fraction": -1.1746039476263346,
+              "log_viable": -1.6342547527172089,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "UTC2",
+              "n": 19,
+              "total_seed_ratio": 0.6884695242496326,
+              "viable_seed_ratio": 0.17287828467629854,
+              "viable_fraction_ratio": 0.2511052103064688,
+              "log_total": -0.373284225773306,
+              "log_fraction": -1.3818832631076745,
+              "log_viable": -1.7551674888809803,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            }
+          ],
+          "pairs": [
+            {
+              "A": "GAB1",
+              "B": "ICE10",
+              "A_hybrid": [
+                382,
+                342
+              ],
+              "B_hybrid": [
+                247,
+                236
+              ],
+              "A_baseline": [
+                247.8611111111111,
+                237.08333333333334
+              ],
+              "B_baseline": [
+                194.36111111111111,
+                178.5277777777778
+              ],
+              "A_relative": [
+                1.5411856998767233,
+                1.442530755711775
+              ],
+              "B_relative": [
+                1.2708303558668,
+                1.321923136766765
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.5465587044534412,
+                "viable_seed_ratio": 1.4491525423728813,
+                "viable_fraction_ratio": 0.9370174815866537,
+                "log_total": 0.43603227197859795,
+                "log_fraction": -0.0650533399416029,
+                "log_viable": 0.370978932036995,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.212739129783787,
+                "viable_seed_ratio": 1.091236483870007,
+                "viable_fraction_ratio": 0.8998113914775372,
+                "log_total": 0.19288154482434358,
+                "log_fraction": -0.10557010264460316,
+                "log_viable": 0.08731144217974046,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "GAB1",
+              "B": "LVR",
+              "A_hybrid": [
+                122,
+                121
+              ],
+              "B_hybrid": [
+                313,
+                287
+              ],
+              "A_baseline": [
+                247.8611111111111,
+                237.08333333333334
+              ],
+              "B_baseline": [
+                189.91111111111113,
+                156.06666666666666
+              ],
+              "A_relative": [
+                0.4922111397512048,
+                0.5103690685413005
+              ],
+              "B_relative": [
+                1.648139480458694,
+                1.8389577103801795
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.38977635782747605,
+                "viable_seed_ratio": 0.42160278745644597,
+                "viable_fraction_ratio": 1.0816530530644883,
+                "log_total": -0.9421821458068966,
+                "log_fraction": 0.0784904756440165,
+                "log_viable": -0.8636916701628801,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.2986465317936668,
+                "viable_seed_ratio": 0.2775317048676386,
+                "viable_fraction_ratio": 0.9292982684271845,
+                "log_total": -1.2084945728172873,
+                "log_fraction": -0.073325527729323,
+                "log_viable": -1.2818201005466106,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "GAB1",
+              "B": "SAB",
+              "A_hybrid": [
+                64,
+                57.5
+              ],
+              "B_hybrid": [
+                132,
+                112.5
+              ],
+              "A_baseline": [
+                247.8611111111111,
+                237.08333333333334
+              ],
+              "B_baseline": [
+                172.75,
+                150
+              ],
+              "A_relative": [
+                0.25820912249243533,
+                0.24253075571177504
+              ],
+              "B_relative": [
+                0.76410998552822,
+                0.75
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.48484848484848486,
+                "viable_seed_ratio": 0.5111111111111111,
+                "viable_fraction_ratio": 1.0541666666666667,
+                "log_total": -0.723918839226699,
+                "log_fraction": 0.05275056538552896,
+                "log_viable": -0.6711682738411702,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.33792140841339546,
+                "viable_seed_ratio": 0.3233743409490334,
+                "viable_fraction_ratio": 0.9569513292079856,
+                "log_total": -1.084941930022961,
+                "log_fraction": -0.04400274649438436,
+                "log_viable": -1.1289446765173452,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "GAB1",
+              "B": "SOP12",
+              "A_hybrid": [
+                248,
+                166
+              ],
+              "B_hybrid": [
+                215,
+                199.66666666666666
+              ],
+              "A_baseline": [
+                247.8611111111111,
+                237.08333333333334
+              ],
+              "B_baseline": [
+                117.29166666666667,
+                105.25
+              ],
+              "A_relative": [
+                1.0005603496581867,
+                0.7001757469244287
+              ],
+              "B_relative": [
+                1.83303730017762,
+                1.897070467141726
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.1534883720930234,
+                "viable_seed_ratio": 0.8313856427378965,
+                "viable_fraction_ratio": 0.7207577144703539,
+                "log_total": 0.14279071803731946,
+                "log_fraction": -0.3274522391281157,
+                "log_viable": -0.18466152109079642,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.5458483302883325,
+                "viable_seed_ratio": 0.36908262452652485,
+                "viable_fraction_ratio": 0.6761633297138878,
+                "log_total": -0.6054141251808769,
+                "log_fraction": -0.39132062011985963,
+                "log_viable": -0.9967347453007367,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "ICE10",
+              "A_hybrid": [
+                223,
+                0
+              ],
+              "B_hybrid": [
+                141,
+                136.66666666666666
+              ],
+              "A_baseline": [
+                172.38095238095235,
+                153.67142857142858
+              ],
+              "B_baseline": [
+                194.36111111111111,
+                178.5277777777778
+              ],
+              "A_relative": [
+                1.2936464088397792,
+                0
+              ],
+              "B_relative": [
+                0.7254537658996713,
+                0.7655204605570249
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.5815602836879432,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.45841188108195047,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.7832237830283562,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.5784228402753437,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "LVR",
+              "A_hybrid": [
+                168.5,
+                64
+              ],
+              "B_hybrid": [
+                356,
+                310
+              ],
+              "A_baseline": [
+                172.38095238095235,
+                153.67142857142858
+              ],
+              "B_baseline": [
+                189.91111111111113,
+                156.06666666666666
+              ],
+              "A_relative": [
+                0.977486187845304,
+                0.4164729943292739
+              ],
+              "B_relative": [
+                1.87456119822139,
+                1.9863306279367792
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.47331460674157305,
+                "viable_seed_ratio": 0.2064516129032258,
+                "viable_fraction_ratio": 0.4361826361634919,
+                "log_total": -0.747994981059614,
+                "log_fraction": -0.8296942330599061,
+                "log_viable": -1.57768921411952,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.5214480000827696,
+                "viable_seed_ratio": 0.20966952252146887,
+                "viable_fraction_ratio": 0.40209095151997504,
+                "log_total": -0.6511457217223571,
+                "log_fraction": -0.911076968391109,
+                "log_viable": -1.562222690113466,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "SAB",
+              "A_hybrid": [
+                282.3333333333333,
+                95.33333333333333
+              ],
+              "B_hybrid": [
+                355.3333333333333,
+                332.3333333333333
+              ],
+              "A_baseline": [
+                172.38095238095235,
+                153.67142857142858
+              ],
+              "B_baseline": [
+                172.75,
+                150
+              ],
+              "A_relative": [
+                1.6378453038674035,
+                0.6203712311363143
+              ],
+              "B_relative": [
+                2.056922334780511,
+                2.2155555555555555
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.7945590994371482,
+                "viable_seed_ratio": 0.2868605817452357,
+                "viable_fraction_ratio": 0.36103114538420455,
+                "log_total": -0.2299679100737355,
+                "log_fraction": -1.0187910490682504,
+                "log_viable": -1.2487589591419856,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.7962601582826285,
+                "viable_seed_ratio": 0.2800070752370526,
+                "viable_fraction_ratio": 0.3516527510819718,
+                "log_total": -0.22782931452234964,
+                "log_fraction": -1.0451110929060268,
+                "log_viable": -1.2729404074283766,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "KCK1",
+              "B": "SOP12",
+              "A_hybrid": [
+                95.5,
+                1
+              ],
+              "B_hybrid": [
+                223,
+                208.8
+              ],
+              "A_baseline": [
+                172.38095238095235,
+                153.67142857142858
+              ],
+              "B_baseline": [
+                117.29166666666667,
+                105.25
+              ],
+              "A_relative": [
+                0.5540055248618786,
+                0.006507390536394905
+              ],
+              "B_relative": [
+                1.9012433392539965,
+                1.9838479809976248
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.4282511210762332,
+                "viable_seed_ratio": 0.004789272030651341,
+                "viable_fraction_ratio": 0.011183326312410985,
+                "log_total": -0.8480455239734341,
+                "log_fraction": -4.49333133203505,
+                "log_viable": -5.341376856008484,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.2913911719891981,
+                "viable_seed_ratio": 0.0032801860821626617,
+                "viable_fraction_ratio": 0.011256985102775379,
+                "log_total": -1.2330886808439825,
+                "log_fraction": -4.486766444984657,
+                "log_viable": -5.719855125828639,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "PAG1",
+              "B": "ICE10",
+              "A_hybrid": [
+                47,
+                0
+              ],
+              "B_hybrid": [
+                271.5,
+                247
+              ],
+              "A_baseline": [
+                147.25,
+                135.25
+              ],
+              "B_baseline": [
+                194.36111111111111,
+                178.5277777777778
+              ],
+              "A_relative": [
+                0.31918505942275044,
+                0
+              ],
+              "B_relative": [
+                1.3968843790195797,
+                1.383538198226233
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.1731123388581952,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.7538145376639316,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.2284978371987912,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.4762285339058407,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "PAG2",
+              "B": "ICE10",
+              "A_hybrid": [
+                105.5,
+                1.5
+              ],
+              "B_hybrid": [
+                211.5,
+                204
+              ],
+              "A_baseline": [
+                129.44722222222222,
+                121.83055555555556
+              ],
+              "B_baseline": [
+                194.36111111111111,
+                178.5277777777778
+              ],
+              "A_relative": [
+                0.8150039698718912,
+                0.01231218222029686
+              ],
+              "B_relative": [
+                1.088180648849507,
+                1.1426793216119495
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.4988179669030733,
+                "viable_seed_ratio": 0.007352941176470588,
+                "viable_fraction_ratio": 0.014740730415388904,
+                "log_total": -0.6955140455702115,
+                "log_fraction": -4.217140840165841,
+                "log_viable": -4.912654885736052,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.7489601756230132,
+                "viable_seed_ratio": 0.01077483593816012,
+                "viable_fraction_ratio": 0.014386393681342547,
+                "log_total": -0.28906946694122815,
+                "log_fraction": -4.24147240232385,
+                "log_viable": -4.530541869265078,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "PAG2",
+              "B": "SOP12",
+              "A_hybrid": [
+                121.75,
+                73.5
+              ],
+              "B_hybrid": [
+                118,
+                108
+              ],
+              "A_baseline": [
+                129.44722222222222,
+                121.83055555555556
+              ],
+              "B_baseline": [
+                117.29166666666667,
+                105.25
+              ],
+              "A_relative": [
+                0.9405377567005,
+                0.6032969287945461
+              ],
+              "B_relative": [
+                1.006039076376554,
+                1.0261282660332542
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.0317796610169492,
+                "viable_seed_ratio": 0.6805555555555556,
+                "viable_fraction_ratio": 0.6595938854665754,
+                "log_total": 0.03128513749703444,
+                "log_fraction": -0.41613095840246317,
+                "log_viable": -0.3848458209054287,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.9348918732739787,
+                "viable_seed_ratio": 0.5879352014409812,
+                "viable_fraction_ratio": 0.6288804280456948,
+                "log_total": -0.0673243999379238,
+                "log_fraction": -0.46381413884921663,
+                "log_viable": -0.5311385387871403,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "ICE10",
+              "A_hybrid": [
+                200.66666666666666,
+                0
+              ],
+              "B_hybrid": [
+                118,
+                115.33333333333333
+              ],
+              "A_baseline": [
+                200.57142857142858,
+                185.42857142857142
+              ],
+              "B_baseline": [
+                194.36111111111111,
+                178.5277777777778
+              ],
+              "A_relative": [
+                1.000474833808167,
+                0
+              ],
+              "B_relative": [
+                0.6071173360011434,
+                0.6460245837871479
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.7005649717514124,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.5309605321750466,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.6479101723530472,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.49950792293439,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "LVR",
+              "A_hybrid": [
+                222.5,
+                0
+              ],
+              "B_hybrid": [
+                228.14285714285714,
+                182.28571428571428
+              ],
+              "A_baseline": [
+                200.57142857142858,
+                185.42857142857142
+              ],
+              "B_baseline": [
+                189.91111111111113,
+                156.06666666666666
+              ],
+              "A_relative": [
+                1.1093304843304843,
+                0
+              ],
+              "B_relative": [
+                1.2013138978970945,
+                1.1679990236162812
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.9752661239824671,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.0250448975534042,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.9234309919100848,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.07965920665019667,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "SAB",
+              "A_hybrid": [
+                104,
+                7.5
+              ],
+              "B_hybrid": [
+                245,
+                190.5
+              ],
+              "A_baseline": [
+                200.57142857142858,
+                185.42857142857142
+              ],
+              "B_baseline": [
+                172.75,
+                150
+              ],
+              "A_relative": [
+                0.5185185185185185,
+                0.04044684129429892
+              ],
+              "B_relative": [
+                1.4182344428364688,
+                1.27
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.42448979591836733,
+                "viable_seed_ratio": 0.03937007874015748,
+                "viable_fraction_ratio": 0.09274682010902482,
+                "log_total": -0.8568673114033544,
+                "log_fraction": -2.3778818626211367,
+                "log_viable": -3.2347491740244907,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.3656084656084656,
+                "viable_seed_ratio": 0.031847906530944034,
+                "viable_fraction_ratio": 0.08710932466495545,
+                "log_total": -1.0061922842860183,
+                "log_fraction": -2.4405913438509392,
+                "log_viable": -3.446783628136957,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "TWN36",
+              "B": "SOP12",
+              "A_hybrid": [
+                56.666666666666664,
+                0
+              ],
+              "B_hybrid": [
+                157.2,
+                119.6
+              ],
+              "A_baseline": [
+                200.57142857142858,
+                185.42857142857142
+              ],
+              "B_baseline": [
+                117.29166666666667,
+                105.25
+              ],
+              "A_relative": [
+                0.28252611585944915,
+                0
+              ],
+              "B_relative": [
+                1.3402486678507992,
+                1.1363420427553443
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.3604749787955895,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.020332731612954,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.21080126594156842,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.5568394569175523,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "ICE10",
+              "A_hybrid": [
+                175.66666666666666,
+                8
+              ],
+              "B_hybrid": [
+                289,
+                269
+              ],
+              "A_baseline": [
+                144.46428571428572,
+                139.71428571428572
+              ],
+              "B_baseline": [
+                194.36111111111111,
+                178.5277777777778
+              ],
+              "A_relative": [
+                1.2159868149979398,
+                0.057259713701431486
+              ],
+              "B_relative": [
+                1.486922966985851,
+                1.5067683211451686
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6078431372549019,
+                "viable_seed_ratio": 0.02973977695167286,
+                "viable_fraction_ratio": 0.048926729823719865,
+                "log_total": -0.4978384282391796,
+                "log_fraction": -3.017431409682824,
+                "log_viable": -3.5152698379220033,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.8177873649116287,
+                "viable_seed_ratio": 0.038001670792967804,
+                "viable_fraction_ratio": 0.046468889620316305,
+                "log_total": -0.20115292126678092,
+                "log_fraction": -3.06897223071955,
+                "log_viable": -3.270125151986331,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "LVR",
+              "A_hybrid": [
+                402,
+                0.5
+              ],
+              "B_hybrid": [
+                309,
+                275
+              ],
+              "A_baseline": [
+                144.46428571428572,
+                139.71428571428572
+              ],
+              "B_baseline": [
+                189.91111111111113,
+                156.06666666666666
+              ],
+              "A_relative": [
+                2.7826946847960445,
+                0.003578732106339468
+              ],
+              "B_relative": [
+                1.62707699508542,
+                1.7620674925245623
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.3009708737864079,
+                "viable_seed_ratio": 0.0018181818181818182,
+                "viable_fraction_ratio": 0.0013975576662143827,
+                "log_total": 0.26311081172127565,
+                "log_fraction": -6.573029089947792,
+                "log_viable": -6.309918278226516,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.710241551691262,
+                "viable_seed_ratio": 0.00203098469356138,
+                "viable_fraction_ratio": 0.0011875425968647145,
+                "log_total": 0.5366346188375379,
+                "log_fraction": -6.7358691516548586,
+                "log_viable": -6.19923453281732,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "SAB",
+              "A_hybrid": [
+                78,
+                15
+              ],
+              "B_hybrid": [
+                278.25,
+                255
+              ],
+              "A_baseline": [
+                144.46428571428572,
+                139.71428571428572
+              ],
+              "B_baseline": [
+                172.75,
+                150
+              ],
+              "A_relative": [
+                0.5399258343634116,
+                0.10736196319018404
+              ],
+              "B_relative": [
+                1.6107091172214183,
+                1.7
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.2803234501347709,
+                "viable_seed_ratio": 0.058823529411764705,
+                "viable_fraction_ratio": 0.20984162895927602,
+                "log_total": -1.2718111634660625,
+                "log_fraction": -1.5614021805901537,
+                "log_viable": -2.833213344056216,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.33521001935769756,
+                "viable_seed_ratio": 0.0631540959942259,
+                "viable_fraction_ratio": 0.18840157616779088,
+                "log_total": -1.0929980201356715,
+                "log_fraction": -1.669179550803793,
+                "log_viable": -2.7621775709394645,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC1",
+              "B": "SOP12",
+              "A_hybrid": [
+                178,
+                1.6666666666666667
+              ],
+              "B_hybrid": [
+                238.2,
+                223.2
+              ],
+              "A_baseline": [
+                144.46428571428572,
+                139.71428571428572
+              ],
+              "B_baseline": [
+                117.29166666666667,
+                105.25
+              ],
+              "A_relative": [
+                1.2321384425216315,
+                0.011929107021131561
+              ],
+              "B_relative": [
+                2.0308348134991117,
+                2.1206650831353917
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.7472712006717045,
+                "viable_seed_ratio": 0.007467144563918758,
+                "viable_fraction_ratio": 0.009992549635536224,
+                "log_total": -0.29132710662911454,
+                "log_fraction": -4.605915500112051,
+                "log_viable": -4.897242606741165,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.6067152455391815,
+                "viable_seed_ratio": 0.005625172553647388,
+                "viable_fraction_ratio": 0.009271520033501639,
+                "log_total": -0.4996957157206576,
+                "log_fraction": -4.68080793943752,
+                "log_viable": -5.180503655158178,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "ICE10",
+              "A_hybrid": [
+                70.75,
+                0
+              ],
+              "B_hybrid": [
+                214,
+                203
+              ],
+              "A_baseline": [
+                124.65476190476191,
+                114.52380952380952
+              ],
+              "B_baseline": [
+                194.36111111111111,
+                178.5277777777778
+              ],
+              "A_relative": [
+                0.5675675675675675,
+                0
+              ],
+              "B_relative": [
+                1.10104330427326,
+                1.1370779523883614
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.33060747663551404,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.1068234784985045,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.5154816030984255,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.6626536636528663,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "LVR",
+              "A_hybrid": [
+                148,
+                0
+              ],
+              "B_hybrid": [
+                197,
+                147.5
+              ],
+              "A_baseline": [
+                124.65476190476191,
+                114.52380952380952
+              ],
+              "B_baseline": [
+                189.91111111111113,
+                156.06666666666666
+              ],
+              "A_relative": [
+                1.187279151943463,
+                0
+              ],
+              "B_relative": [
+                1.0373274046337466,
+                0.9451089278086288
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.751269035532995,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.2859914549738734,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.144555852510867,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.13501666001562881,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "SAB",
+              "A_hybrid": [
+                69,
+                56
+              ],
+              "B_hybrid": [
+                101,
+                87
+              ],
+              "A_baseline": [
+                124.65476190476191,
+                114.52380952380952
+              ],
+              "B_baseline": [
+                172.75,
+                150
+              ],
+              "A_relative": [
+                0.5535287938114792,
+                0.488981288981289
+              ],
+              "B_relative": [
+                0.5846599131693199,
+                0.58
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.6831683168316832,
+                "viable_seed_ratio": 0.6436781609195402,
+                "viable_fraction_ratio": 0.9421955688822257,
+                "log_total": -0.381014012244,
+                "log_fraction": -0.0595424156754343,
+                "log_viable": -0.4405564279194345,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.9467534567419112,
+                "viable_seed_ratio": 0.8430711878987742,
+                "viable_fraction_ratio": 0.8904865167327283,
+                "log_total": -0.05471656104036943,
+                "log_fraction": -0.11598731759924766,
+                "log_viable": -0.17070387863961717,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "UTC2",
+              "B": "SOP12",
+              "A_hybrid": [
+                138.33333333333334,
+                0
+              ],
+              "B_hybrid": [
+                320.5,
+                301.5
+              ],
+              "A_baseline": [
+                124.65476190476191,
+                114.52380952380952
+              ],
+              "B_baseline": [
+                117.29166666666667,
+                105.25
+              ],
+              "A_relative": [
+                1.1097316397669754,
+                0
+              ],
+              "B_relative": [
+                2.7325044404973355,
+                2.8646080760095014
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.43161726469058764,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.840216044798136,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.40612253847426366,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.9011003460164394,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            }
+          ]
+        },
+        "MxT": {
+          "n": 7,
+          "holds": [],
+          "n_A_lines": 2,
+          "n_B_lines": 4,
+          "aggregate_relative_A": [
+            0.7082379267151538,
+            0.0025810129309757008
+          ],
+          "aggregate_relative_B": [
+            1.012053500032492,
+            0.9212367539847436
+          ],
+          "aggregate": {
+            "total_seed_ratio": 0.6998028530037353,
+            "viable_seed_ratio": 0.0028016825423125102,
+            "viable_fraction_ratio": 0.00400353118065604,
+            "log_total": -0.3569566221724138,
+            "log_fraction": -5.52057851213271,
+            "log_viable": -5.877535134305123,
+            "total_sign": -1,
+            "viable_sign": -1,
+            "fraction_sign": -1
+          },
+          "profiles": {
+            "absolute_reversals_same_pairs": 3,
+            "standardized_reversals": 2,
+            "standardized_opposing": 2,
+            "reversal_in_both": 2,
+            "total_order_changed_by_normalization": 1,
+            "viable_order_changed_by_normalization": 0
+          },
+          "crossed_parent_reference": {
+            "nonempty_draws": 19981,
+            "intervals_fixed_baseline": {
+              "log_total": {
+                "valid": 19981,
+                "percentile95": [
+                  -1.1543488217640232,
+                  0.9093221475037939
+                ]
+              },
+              "log_fraction": {
+                "valid": 17473,
+                "percentile95": [
+                  -6.7386403209072965,
+                  -4.541458697952216
+                ]
+              },
+              "log_viable": {
+                "valid": 17473,
+                "percentile95": [
+                  -7.604616836040722,
+                  -3.554615041266375
+                ]
+              }
+            },
+            "reversal_fraction": 0.2508883439267304
+          },
+          "leave_parent_out_fixed_baseline": [
+            {
+              "removed": "ICE10",
+              "n": 5,
+              "total_seed_ratio": 0.9394622406483144,
+              "viable_seed_ratio": 0.004967894828720813,
+              "viable_fraction_ratio": 0.00528801969230026,
+              "log_total": -0.06244765183750168,
+              "log_fraction": -5.242311452479727,
+              "log_viable": -5.304759104317229,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "LVR",
+              "n": 5,
+              "total_seed_ratio": 0.46804748162228527,
+              "viable_seed_ratio": 0.0007322212719470788,
+              "viable_fraction_ratio": 0.0015644166472366194,
+              "log_total": -0.7591855317529741,
+              "log_fraction": -6.460242273847907,
+              "log_viable": -7.219427805600882,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "NOR511",
+              "n": 3,
+              "total_seed_ratio": 0.9849025225693295,
+              "viable_seed_ratio": 0.006740056203401218,
+              "viable_fraction_ratio": 0.006843373886197727,
+              "log_total": -0.015212604565644678,
+              "log_fraction": -4.984474410743481,
+              "log_viable": -4.999687015309125,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "NOR523",
+              "n": 4,
+              "total_seed_ratio": 0.6070746159246804,
+              "viable_seed_ratio": 0.0015903313663717623,
+              "viable_fraction_ratio": 0.0026196637524522593,
+              "log_total": -0.4991035697365642,
+              "log_fraction": -5.944709308203935,
+              "log_viable": -6.443812877940498,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "SAB",
+              "n": 6,
+              "total_seed_ratio": 0.6816371268949757,
+              "viable_seed_ratio": 0.0031464855552890956,
+              "viable_fraction_ratio": 0.004616071265985919,
+              "log_total": -0.3832578347407143,
+              "log_fraction": -5.378211310990422,
+              "log_viable": -5.761469145731136,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            },
+            {
+              "removed": "SOP12",
+              "n": 5,
+              "total_seed_ratio": 0.801600758347387,
+              "viable_seed_ratio": 0.003435866388491132,
+              "viable_fraction_ratio": 0.00428625640970532,
+              "log_total": -0.22114460260983476,
+              "log_fraction": -5.452341558777281,
+              "log_viable": -5.673486161387116,
+              "total_sign": -1,
+              "viable_sign": -1,
+              "fraction_sign": -1
+            }
+          ],
+          "pairs": [
+            {
+              "A": "NOR511",
+              "B": "ICE10",
+              "A_hybrid": [
+                165.66666666666666,
+                0
+              ],
+              "B_hybrid": [
+                342.6666666666667,
+                326
+              ],
+              "A_baseline": [
+                266.75,
+                255
+              ],
+              "B_baseline": [
+                194.36111111111111,
+                178.5277777777778
+              ],
+              "A_relative": [
+                0.6210559200249921,
+                0
+              ],
+              "B_relative": [
+                1.7630413034157497,
+                1.826046366889684
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.4834630350194552,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.7267804199184817,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.35226396501417556,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.0433744838105579,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR511",
+              "B": "LVR",
+              "A_hybrid": [
+                343,
+                2
+              ],
+              "B_hybrid": [
+                61.666666666666664,
+                0
+              ],
+              "A_baseline": [
+                266.75,
+                255
+              ],
+              "B_baseline": [
+                189.91111111111113,
+                156.06666666666666
+              ],
+              "A_relative": [
+                1.2858481724461106,
+                0.00784313725490196
+              ],
+              "B_relative": [
+                0.32471331617130816,
+                0
+              ],
+              "absolute": {
+                "total_seed_ratio": 5.562162162162163,
+                "viable_seed_ratio": null,
+                "viable_fraction_ratio": null,
+                "log_total": 1.7159869107557248,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              },
+              "standardized": {
+                "total_seed_ratio": 3.95994900242323,
+                "viable_seed_ratio": null,
+                "viable_fraction_ratio": null,
+                "log_total": 1.3762311470075128,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": 1,
+                "fraction_sign": 1
+              }
+            },
+            {
+              "A": "NOR511",
+              "B": "SAB",
+              "A_hybrid": [
+                188,
+                0
+              ],
+              "B_hybrid": [
+                146,
+                106
+              ],
+              "A_baseline": [
+                266.75,
+                255
+              ],
+              "B_baseline": [
+                172.75,
+                150
+              ],
+              "A_relative": [
+                0.7047797563261481,
+                0
+              ],
+              "B_relative": [
+                0.8451519536903039,
+                0.7066666666666667
+              ],
+              "absolute": {
+                "total_seed_ratio": 1.2876712328767124,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": 0.2528353411216128,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.8339089240091924,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.18163108641247067,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR511",
+              "B": "SOP12",
+              "A_hybrid": [
+                169,
+                0
+              ],
+              "B_hybrid": [
+                283,
+                252.5
+              ],
+              "A_baseline": [
+                266.75,
+                255
+              ],
+              "B_baseline": [
+                117.29166666666667,
+                105.25
+              ],
+              "A_relative": [
+                0.633552014995314,
+                0
+              ],
+              "B_relative": [
+                2.4127886323268206,
+                2.3990498812351544
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.5971731448763251,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.5155481827201641,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.26258081893577867,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.3371963626761818,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR523",
+              "B": "ICE10",
+              "A_hybrid": [
+                91,
+                0
+              ],
+              "B_hybrid": [
+                186,
+                176
+              ],
+              "A_baseline": [
+                384.83333333333337,
+                342.33333333333337
+              ],
+              "B_baseline": [
+                194.36111111111111,
+                178.5277777777778
+              ],
+              "A_relative": [
+                0.23646600259852749,
+                0
+              ],
+              "B_relative": [
+                0.956981563527226,
+                0.9858409833514858
+              ],
+              "absolute": {
+                "total_seed_ratio": 0.489247311827957,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -0.7148871671963511,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 0.24709567207017574,
+                "viable_seed_ratio": 0,
+                "viable_fraction_ratio": 0,
+                "log_total": -1.397979681033005,
+                "log_fraction": null,
+                "log_viable": null,
+                "total_sign": -1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR523",
+              "B": "LVR",
+              "A_hybrid": [
+                324,
+                2
+              ],
+              "B_hybrid": [
+                135.5,
+                72.5
+              ],
+              "A_baseline": [
+                384.83333333333337,
+                342.33333333333337
+              ],
+              "B_baseline": [
+                189.91111111111113,
+                156.06666666666666
+              ],
+              "A_relative": [
+                0.8419229103508011,
+                0.005842259006815969
+              ],
+              "B_relative": [
+                0.7134916920196582,
+                0.46454506621102093
+              ],
+              "absolute": {
+                "total_seed_ratio": 2.3911439114391144,
+                "viable_seed_ratio": 0.027586206896551724,
+                "viable_fraction_ratio": 0.011536824180502342,
+                "log_total": 0.8717718754725738,
+                "log_fraction": -4.462211256773258,
+                "log_viable": -3.590439381300684,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 1.1800038035027385,
+                "viable_seed_ratio": 0.012576301917201087,
+                "viable_fraction_ratio": 0.010657848627156482,
+                "log_total": 0.16551766177978403,
+                "log_fraction": -4.541458697952216,
+                "log_viable": -4.375941036172431,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            },
+            {
+              "A": "NOR523",
+              "B": "SOP12",
+              "A_hybrid": [
+                244,
+                1.5
+              ],
+              "B_hybrid": [
+                8,
+                7
+              ],
+              "A_baseline": [
+                384.83333333333337,
+                342.33333333333337
+              ],
+              "B_baseline": [
+                117.29166666666667,
+                105.25
+              ],
+              "A_relative": [
+                0.6340407102641835,
+                0.004381694255111976
+              ],
+              "B_relative": [
+                0.06820603907637655,
+                0.0665083135391924
+              ],
+              "absolute": {
+                "total_seed_ratio": 30.5,
+                "viable_seed_ratio": 0.21428571428571427,
+                "viable_fraction_ratio": 0.00702576112412178,
+                "log_total": 3.417726683613366,
+                "log_fraction": -4.958171724560515,
+                "log_viable": -1.540445040947149,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              },
+              "standardized": {
+                "total_seed_ratio": 9.2959614551754,
+                "viable_seed_ratio": 0.06588190290721936,
+                "viable_fraction_ratio": 0.0070871531928029365,
+                "log_total": 2.2295800537127706,
+                "log_fraction": -4.949471543357877,
+                "log_viable": -2.7198914896451067,
+                "total_sign": 1,
+                "viable_sign": -1,
+                "fraction_sign": -1
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "scope": "Observed fruit seed counts only; maternal-line standardization H/C with equal paternal-line mean of observed conspecific crosses, primary excludes same line (not necessarily different individual genotype). Separate total and visually developed seed counts. Aggregate standardized yield ratio decomposes via ratio-of-means relative yield fraction; that component is not a literal individual viability probability. Exact reciprocal line pairs, shared lines. Crossed parent bootstrap with fixed observed baselines and leave-parent deletion are conditional descriptive sensitivity, not sampling intervals for entire populations or estimates of true isolation. No correction for missing pollination attempts, no lifetime gene flow, no pseudocount. Not an independent replicate of #300."
+}

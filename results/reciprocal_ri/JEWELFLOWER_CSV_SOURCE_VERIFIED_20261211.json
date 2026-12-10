@@ -1,0 +1,666 @@
+{
+  "provenance": {
+    "run": 48586837014,
+    "head": "afad4fc956e420164a3107469ed72e4bd8302590",
+    "artifacts": [
+      {
+        "id": 16425915117,
+        "name": "normalized-mimulus",
+        "digest": "sha256:819cf0022d211fe35ce06ec531c03c7d3e586527765c0de715b6e778606e6940"
+      },
+      {
+        "id": 16423838464,
+        "name": "jewelflower-original",
+        "digest": "sha256:745194aacd2f7919eb79ebfb45802183c94a839b4948bfbc7459bb4ba36a8eac"
+      }
+    ],
+    "job": 149295574797
+  },
+  "data7_Crossing_data.csv": {
+    "sha256": "681ab598aaa94c9efbf252faf527d569235a54dbe485045634d4f2adca6afca7",
+    "n": 415,
+    "header": [
+      "maternal_code",
+      "paternal_code",
+      "maternal_species",
+      "paternal_species",
+      "maternal_family",
+      "paternal_family",
+      "maternal_site",
+      "paternal_site",
+      "geography",
+      "fruitset",
+      "seedset",
+      "n_viable_seeds"
+    ],
+    "sample_rows": [
+      {
+        "maternal_code": "571",
+        "paternal_code": "142",
+        "maternal_species": "Shes",
+        "paternal_species": "Shes",
+        "maternal_family": "11",
+        "paternal_family": "2",
+        "maternal_site": "Knoxville_Devilhead",
+        "paternal_site": "Knoxville_Devilhead",
+        "geography": "allopatric",
+        "fruitset": "0",
+        "seedset": "0",
+        "n_viable_seeds": "0"
+      },
+      {
+        "maternal_code": "235",
+        "paternal_code": "142",
+        "maternal_species": "Sbre",
+        "paternal_species": "Shes",
+        "maternal_family": "20",
+        "paternal_family": "2",
+        "maternal_site": "Bear_Valley_Road",
+        "paternal_site": "Knoxville_Devilhead",
+        "geography": "allopatric",
+        "fruitset": "0",
+        "seedset": "0",
+        "n_viable_seeds": "0"
+      },
+      {
+        "maternal_code": "144",
+        "paternal_code": "142",
+        "maternal_species": "Shes",
+        "paternal_species": "Shes",
+        "maternal_family": "4",
+        "paternal_family": "2",
+        "maternal_site": "Knoxville_Devilhead",
+        "paternal_site": "Knoxville_Devilhead",
+        "geography": "allopatric",
+        "fruitset": "0",
+        "seedset": "0",
+        "n_viable_seeds": "0"
+      },
+      {
+        "maternal_code": "144",
+        "paternal_code": "142",
+        "maternal_species": "Shes",
+        "paternal_species": "Shes",
+        "maternal_family": "4",
+        "paternal_family": "2",
+        "maternal_site": "Knoxville_Devilhead",
+        "paternal_site": "Knoxville_Devilhead",
+        "geography": "allopatric",
+        "fruitset": "0",
+        "seedset": "0",
+        "n_viable_seeds": "0"
+      },
+      {
+        "maternal_code": "679",
+        "paternal_code": "142",
+        "maternal_species": "Sbre",
+        "paternal_species": "Shes",
+        "maternal_family": "19",
+        "paternal_family": "2",
+        "maternal_site": "Bear_Valley_Road",
+        "paternal_site": "Knoxville_Devilhead",
+        "geography": "allopatric",
+        "fruitset": "0",
+        "seedset": "0",
+        "n_viable_seeds": "0"
+      },
+      {
+        "maternal_code": "235",
+        "paternal_code": "142",
+        "maternal_species": "Sbre",
+        "paternal_species": "Shes",
+        "maternal_family": "20",
+        "paternal_family": "2",
+        "maternal_site": "Bear_Valley_Road",
+        "paternal_site": "Knoxville_Devilhead",
+        "geography": "allopatric",
+        "fruitset": "0",
+        "seedset": "0",
+        "n_viable_seeds": "0"
+      },
+      {
+        "maternal_code": "144",
+        "paternal_code": "142",
+        "maternal_species": "Shes",
+        "paternal_species": "Shes",
+        "maternal_family": "4",
+        "paternal_family": "2",
+        "maternal_site": "Knoxville_Devilhead",
+        "paternal_site": "Knoxville_Devilhead",
+        "geography": "allopatric",
+        "fruitset": "0",
+        "seedset": "0",
+        "n_viable_seeds": "0"
+      },
+      {
+        "maternal_code": "159",
+        "paternal_code": "142",
+        "maternal_species": "Shes",
+        "paternal_species": "Shes",
+        "maternal_family": "19",
+        "paternal_family": "2",
+        "maternal_site": "Knoxville_Devilhead",
+        "paternal_site": "Knoxville_Devilhead",
+        "geography": "allopatric",
+        "fruitset": "0",
+        "seedset": "0",
+        "n_viable_seeds": "0"
+      }
+    ],
+    "label_fields": {
+      "maternal_species": {
+        "Shes": 221,
+        "Sbre": 194
+      },
+      "paternal_species": {
+        "Shes": 184,
+        "Sbre": 212,
+        "NA": 19
+      },
+      "paternal_family": {
+        "1": 11,
+        "2": 24,
+        "3": 12,
+        "5": 11,
+        "6": 16,
+        "7": 46,
+        "8": 26,
+        "9": 33,
+        "10": 20,
+        "11": 39,
+        "12": 5,
+        "13": 11,
+        "14": 9,
+        "17": 1,
+        "18": 68,
+        "19": 58,
+        "20": 6,
+        "NA": 19
+      },
+      "maternal_site": {
+        "Knoxville_Devilhead": 36,
+        "Bear_Valley_Road": 99,
+        "HWY_29": 83,
+        "Quarry_View": 34,
+        "Napa_Junction": 82,
+        "Coyote_Hill": 81
+      },
+      "paternal_site": {
+        "Knoxville_Devilhead": 51,
+        "Bear_Valley_Road": 121,
+        "HWY_29": 46,
+        "Napa_Junction": 87,
+        "Coyote_Hill": 66,
+        "Quarry_View": 25,
+        "NA": 19
+      },
+      "geography": {
+        "allopatric": 218,
+        "sympatric": 197
+      },
+      "fruitset": {
+        "0": 263,
+        "1": 152
+      },
+      "seedset": {
+        "0": 295,
+        "1": 120
+      }
+    }
+  },
+  "data8_F1_Viability_data.csv": {
+    "sha256": "d4b8d500ee0b8a03003d2da3be76a362a03b1461ec15867535dbf7554ef456fe",
+    "n": 1954,
+    "header": [
+      "tray",
+      "row",
+      "cell",
+      "cell_code",
+      "maternal_sp",
+      "paternal_sp",
+      "maternal_code",
+      "paternal_code",
+      "cross_numeric",
+      "cross",
+      "Control_SUBSAMPLE",
+      "survival_2_3_15",
+      "survival_2_20_15",
+      "survival_4_9_15"
+    ],
+    "sample_rows": [
+      {
+        "tray": "19",
+        "row": "A",
+        "cell": "1",
+        "cell_code": "19_A1",
+        "maternal_sp": "Sbat",
+        "paternal_sp": "Sbat",
+        "maternal_code": "517",
+        "paternal_code": "497",
+        "cross_numeric": "517_497",
+        "cross": "Sbat_Sbat",
+        "Control_SUBSAMPLE": "YES",
+        "survival_2_3_15": "1",
+        "survival_2_20_15": "1",
+        "survival_4_9_15": "1"
+      },
+      {
+        "tray": "19",
+        "row": "A",
+        "cell": "2",
+        "cell_code": "19_A2",
+        "maternal_sp": "Sbat",
+        "paternal_sp": "Sbat",
+        "maternal_code": "517",
+        "paternal_code": "497",
+        "cross_numeric": "517_497",
+        "cross": "Sbat_Sbat",
+        "Control_SUBSAMPLE": "YES",
+        "survival_2_3_15": "1",
+        "survival_2_20_15": "1",
+        "survival_4_9_15": "1"
+      },
+      {
+        "tray": "19",
+        "row": "A",
+        "cell": "3",
+        "cell_code": "19_A3",
+        "maternal_sp": "Sbat",
+        "paternal_sp": "Sbat",
+        "maternal_code": "517",
+        "paternal_code": "497",
+        "cross_numeric": "517_497",
+        "cross": "Sbat_Sbat",
+        "Control_SUBSAMPLE": "YES",
+        "survival_2_3_15": "1",
+        "survival_2_20_15": "1",
+        "survival_4_9_15": "1"
+      },
+      {
+        "tray": "19",
+        "row": "A",
+        "cell": "4",
+        "cell_code": "19_A4",
+        "maternal_sp": "Sbat",
+        "paternal_sp": "Sbat",
+        "maternal_code": "517",
+        "paternal_code": "497",
+        "cross_numeric": "517_497",
+        "cross": "Sbat_Sbat",
+        "Control_SUBSAMPLE": "YES",
+        "survival_2_3_15": "1",
+        "survival_2_20_15": "1",
+        "survival_4_9_15": "1"
+      },
+      {
+        "tray": "19",
+        "row": "A",
+        "cell": "5",
+        "cell_code": "19_A5",
+        "maternal_sp": "Sbat",
+        "paternal_sp": "Sbat",
+        "maternal_code": "533",
+        "paternal_code": "479",
+        "cross_numeric": "533_479",
+        "cross": "Sbat_Sbat",
+        "Control_SUBSAMPLE": "YES",
+        "survival_2_3_15": "1",
+        "survival_2_20_15": "1",
+        "survival_4_9_15": "1"
+      },
+      {
+        "tray": "19",
+        "row": "A",
+        "cell": "6",
+        "cell_code": "19_A6",
+        "maternal_sp": "Sbat",
+        "paternal_sp": "Sbat",
+        "maternal_code": "533",
+        "paternal_code": "479",
+        "cross_numeric": "533_479",
+        "cross": "Sbat_Sbat",
+        "Control_SUBSAMPLE": "YES",
+        "survival_2_3_15": "1",
+        "survival_2_20_15": "1",
+        "survival_4_9_15": "1"
+      },
+      {
+        "tray": "19",
+        "row": "A",
+        "cell": "7",
+        "cell_code": "19_A7",
+        "maternal_sp": "Sbat",
+        "paternal_sp": "Sbat",
+        "maternal_code": "533",
+        "paternal_code": "479",
+        "cross_numeric": "533_479",
+        "cross": "Sbat_Sbat",
+        "Control_SUBSAMPLE": "YES",
+        "survival_2_3_15": "1",
+        "survival_2_20_15": "1",
+        "survival_4_9_15": "1"
+      },
+      {
+        "tray": "19",
+        "row": "A",
+        "cell": "8",
+        "cell_code": "19_A8",
+        "maternal_sp": "Sbat",
+        "paternal_sp": "Sbat",
+        "maternal_code": "533",
+        "paternal_code": "479",
+        "cross_numeric": "533_479",
+        "cross": "Sbat_Sbat",
+        "Control_SUBSAMPLE": "YES",
+        "survival_2_3_15": "1",
+        "survival_2_20_15": "1",
+        "survival_4_9_15": "0"
+      }
+    ],
+    "label_fields": {
+      "tray": {
+        "19": 209,
+        "20": 220,
+        "21": 210,
+        "22": 218,
+        "23": 219,
+        "24": 219,
+        "25": 212,
+        "26": 69,
+        "27": 215,
+        "28": 163
+      },
+      "row": {
+        "A": 96,
+        "B": 97,
+        "C": 86,
+        "D": 98,
+        "E": 100,
+        "F": 100,
+        "G": 100,
+        "H": 90,
+        "I": 90,
+        "J": 90,
+        "K": 90,
+        "L": 89,
+        "M": 89,
+        "N": 89,
+        "O": 82,
+        "P": 89,
+        "Q": 90,
+        "R": 80,
+        "S": 80,
+        "T": 80,
+        "U": 80,
+        "V": 69
+      },
+      "cell": {
+        "1": 199,
+        "2": 199,
+        "3": 198,
+        "4": 198,
+        "5": 198,
+        "6": 198,
+        "7": 197,
+        "8": 193,
+        "9": 192,
+        "10": 182
+      },
+      "maternal_sp": {
+        "Sbat": 27,
+        "Ccou": 182,
+        "Clem": 52,
+        "Sbar": 218,
+        "Sdre": 130,
+        "Sver": 24,
+        "Camp": 184,
+        "Stor": 40,
+        "Sgla": 30,
+        "Sbra": 29,
+        "Cinf": 80,
+        "Cfla": 119,
+        "Sdiv": 249,
+        "Sbre": 219,
+        "Shes": 371
+      },
+      "paternal_sp": {
+        "Sbat": 24,
+        "Shes": 136,
+        "Sbre": 405,
+        "Ccou": 149,
+        "Camp": 166,
+        "Cinf": 92,
+        "Clem": 73,
+        "Sbra": 45,
+        "Sdre": 235,
+        "Sbar": 152,
+        "Sver": 11,
+        "Smor": 13,
+        "Clas": 14,
+        "Sdiv": 201,
+        "Stor": 68,
+        "Sgla": 51,
+        "Cfla": 100,
+        "Canc": 19
+      },
+      "Control_SUBSAMPLE": {
+        "YES": 248,
+        "NO": 1706
+      },
+      "survival_2_3_15": {
+        "0": 562,
+        "1": 1392
+      },
+      "survival_2_20_15": {
+        "0": 586,
+        "1": 1368
+      },
+      "survival_4_9_15": {
+        "0": 1129,
+        "1": 825
+      }
+    }
+  },
+  "data10_F1_Sterility_backcross_data.csv": {
+    "sha256": "960384abb92d60c142f02deb532406016ee8dddb4330a4fc82eec115e996535d",
+    "n": 167,
+    "header": [
+      "paternal_id",
+      "maternal_id",
+      "fruitset",
+      "n_viable",
+      "n_inviable",
+      "cross_type",
+      "cross_code",
+      "cross",
+      "paternal_species",
+      "paternal_site"
+    ],
+    "sample_rows": [
+      {
+        "paternal_id": "4_n9",
+        "maternal_id": "25_u10",
+        "fruitset": "0",
+        "n_viable": "NA",
+        "n_inviable": "NA",
+        "cross_type": "HYBRID",
+        "cross_code": "227_160",
+        "cross": "S_bre  x  S_hes",
+        "paternal_species": "S_hesperidis",
+        "paternal_site": "Hwy_29"
+      },
+      {
+        "paternal_id": "4_n9",
+        "maternal_id": "25_u10",
+        "fruitset": "0",
+        "n_viable": "NA",
+        "n_inviable": "NA",
+        "cross_type": "HYBRID",
+        "cross_code": "227_160",
+        "cross": "S_bre  x  S_hes",
+        "paternal_species": "S_hesperidis",
+        "paternal_site": "Hwy_29"
+      },
+      {
+        "paternal_id": "4_n9",
+        "maternal_id": "28_i10",
+        "fruitset": "0",
+        "n_viable": "NA",
+        "n_inviable": "NA",
+        "cross_type": "HYBRID",
+        "cross_code": "565_234",
+        "cross": "S_hes  x  S_bre",
+        "paternal_species": "S_hesperidis",
+        "paternal_site": "Hwy_29"
+      },
+      {
+        "paternal_id": "4_n9",
+        "maternal_id": "28_i10",
+        "fruitset": "1",
+        "n_viable": "0",
+        "n_inviable": "0",
+        "cross_type": "HYBRID",
+        "cross_code": "565_234",
+        "cross": "S_hes  x  S_bre",
+        "paternal_species": "S_hesperidis",
+        "paternal_site": "Hwy_29"
+      },
+      {
+        "paternal_id": "4_n9",
+        "maternal_id": "28_i10",
+        "fruitset": "1",
+        "n_viable": "0",
+        "n_inviable": "11",
+        "cross_type": "HYBRID",
+        "cross_code": "565_234",
+        "cross": "S_hes  x  S_bre",
+        "paternal_species": "S_hesperidis",
+        "paternal_site": "Hwy_29"
+      },
+      {
+        "paternal_id": "4_n9",
+        "maternal_id": "28_i10",
+        "fruitset": "1",
+        "n_viable": "2",
+        "n_inviable": "0",
+        "cross_type": "HYBRID",
+        "cross_code": "565_234",
+        "cross": "S_hes  x  S_bre",
+        "paternal_species": "S_hesperidis",
+        "paternal_site": "Hwy_29"
+      },
+      {
+        "paternal_id": "4_n9",
+        "maternal_id": "28_i10",
+        "fruitset": "0",
+        "n_viable": "NA",
+        "n_inviable": "NA",
+        "cross_type": "HYBRID",
+        "cross_code": "565_234",
+        "cross": "S_hes  x  S_bre",
+        "paternal_species": "S_hesperidis",
+        "paternal_site": "Hwy_29"
+      },
+      {
+        "paternal_id": "4_n9",
+        "maternal_id": "25_u10",
+        "fruitset": "0",
+        "n_viable": "NA",
+        "n_inviable": "NA",
+        "cross_type": "HYBRID",
+        "cross_code": "227_160",
+        "cross": "S_bre  x  S_hes",
+        "paternal_species": "S_hesperidis",
+        "paternal_site": "Hwy_29"
+      }
+    ],
+    "label_fields": {
+      "paternal_id": {
+        "4_n9": 10,
+        "4_r9": 2,
+        "5_a10": 12,
+        "5_a2": 5,
+        "5_b10": 22,
+        "5_b3": 9,
+        "5_b4": 29,
+        "5_b8": 6,
+        "5_b9": 6,
+        "7_q2": 5,
+        "7_q4": 13,
+        "7_q8": 16,
+        "7_r3": 10,
+        "7_r7": 4,
+        "7_r8": 18
+      },
+      "maternal_id": {
+        "25_u10": 16,
+        "28_i10": 6,
+        "28_i8": 2,
+        "28_i1": 6,
+        "28_g3": 5,
+        "25_t8": 33,
+        "25_t9": 34,
+        "28_i6": 6,
+        "28_i7": 3,
+        "25_t7": 31,
+        "28_d2": 5,
+        "28_h8": 6,
+        "28_e4": 5,
+        "28_g4": 5,
+        "28_h9": 4
+      },
+      "fruitset": {
+        "0": 119,
+        "1": 48
+      },
+      "n_viable": {
+        "0": 40,
+        "1": 6,
+        "2": 2,
+        "NA": 119
+      },
+      "n_inviable": {
+        "0": 7,
+        "1": 10,
+        "2": 5,
+        "3": 5,
+        "4": 4,
+        "5": 5,
+        "6": 4,
+        "7": 1,
+        "8": 2,
+        "11": 3,
+        "13": 1,
+        "14": 1,
+        "NA": 119
+      },
+      "cross_type": {
+        "HYBRID": 167
+      },
+      "cross_code": {
+        "227_160": 16,
+        "565_234": 6,
+        "541_234": 2,
+        "571_233": 15,
+        "544_233": 10,
+        "678_567": 98,
+        "547_234": 10,
+        "571_234": 10
+      },
+      "cross": {
+        "S_bre  x  S_hes": 114,
+        "S_hes  x  S_bre": 53
+      },
+      "paternal_species": {
+        "S_hesperidis": 78,
+        "S_breweri": 89
+      },
+      "paternal_site": {
+        "Hwy_29": 10,
+        "Knoxville_Devilhead": 2,
+        "BearValleyRd": 89,
+        "HWY29": 66
+      }
+    }
+  }
+}
