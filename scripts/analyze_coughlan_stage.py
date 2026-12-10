@@ -39,8 +39,13 @@ def read():
                 if abs(float(f)-v/n)>1e-5:prop.append({'row':i,'derived':v/n,'source':norm(f)})
             except (ValueError,TypeError):pass
         a.append({'row':i,'m':m,'p':p,'mr':mr,'pr':pr,'s':s,'t':t,'typ':typ,'n':n,'good':v,'dec':dec,'cat':cat})
-    if any(len(v)!=1 for v in ids.values()):raise ValueError('population identity conflict')
-    return a,{'n_nonempty_source_rows':nraw,'n_admitted':len(a),'holds':hold,'hold_reasons':dict(collections.Counter(r['reason'] for r in hold)),'cross_type_labels':dict(labels),'categories':{k:sorted(v) for k,v in cats.items()},'populations_by_species':{s:sorted(k for k,v in ids.items() if s in v) for s in ('M.decorus','M.guttatus')},'proportion_discrepancies':prop}
+    # The same population label may be attached to different source species. Do not guess corrections.
+    ambiguous={k:sorted(v) for k,v in ids.items() if len(v)!=1}
+    rejected=[r for r in a if r['m'] in ambiguous or r['p'] in ambiguous]
+    for r in rejected:hold.append({'row':r['row'],'reason':'ambiguous_population_species','record':r})
+    a=[r for r in a if r['m'] not in ambiguous and r['p'] not in ambiguous]
+    ids={k:v for k,v in ids.items() if k not in ambiguous}
+    return a,{'n_nonempty_source_rows':nraw,'n_admitted':len(a),'ambiguous_population_labels':ambiguous,'ambiguous_label_rows':len(rejected),'holds':hold,'hold_reasons':dict(collections.Counter(r['reason'] for r in hold)),'cross_type_labels':dict(labels),'categories':{k:sorted(v) for k,v in cats.items()},'populations_by_species':{s:sorted(k for k,v in ids.items() if s in v) for s in ('M.decorus','M.guttatus')},'proportion_discrepancies':prop}
 def mv(q):return np.mean([[r['n'],r['good']] for r in q],axis=0)
 def mothermeans(q):return {k:mv(v) for k,v in group(q,lambda r:r['mr']).items() if k and k.upper()!='NA'}
 def prof(a,b,f):
