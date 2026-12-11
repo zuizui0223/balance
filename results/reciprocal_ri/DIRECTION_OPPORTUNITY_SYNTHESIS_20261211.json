@@ -1,0 +1,1306 @@
+{
+  "thresholds": [
+    1,
+    1.1,
+    1.25
+  ],
+  "floors": [
+    0.05,
+    0.1
+  ],
+  "panels": {
+    "Boechera": {
+      "scale": "absolute fruit-bearing probability per attempted pollination",
+      "primary": "absolute",
+      "variants": {
+        "absolute": {
+          "total": 100,
+          "admitted": 100,
+          "held": []
+        }
+      },
+      "n_common": 100,
+      "thresholds": {
+        "1": {
+          "primary_states": {
+            "both_final_zero": 85,
+            "retained": 13,
+            "direction_to_tie": 1,
+            "reversed": 1
+          },
+          "shared_reversals": 1,
+          "shared_both_final_positive": 0,
+          "shared_with_one_final_zero_in_any_variant": 1,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 1,
+              "both": 0
+            },
+            "0.1": {
+              "best": 1,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "ML32|YJ7",
+              "primary_upstream": [
+                0.3333333333333333,
+                0.2
+              ],
+              "primary_final": [
+                0,
+                0.2
+              ],
+              "min_best_final": 0.2,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            }
+          ]
+        },
+        "1.1": {
+          "primary_states": {
+            "both_final_zero": 85,
+            "retained": 13,
+            "direction_to_tie": 1,
+            "reversed": 1
+          },
+          "shared_reversals": 1,
+          "shared_both_final_positive": 0,
+          "shared_with_one_final_zero_in_any_variant": 1,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 1,
+              "both": 0
+            },
+            "0.1": {
+              "best": 1,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "ML32|YJ7",
+              "primary_upstream": [
+                0.3333333333333333,
+                0.2
+              ],
+              "primary_final": [
+                0,
+                0.2
+              ],
+              "min_best_final": 0.2,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            }
+          ]
+        },
+        "1.25": {
+          "primary_states": {
+            "both_final_zero": 85,
+            "retained": 13,
+            "direction_to_tie": 1,
+            "reversed": 1
+          },
+          "shared_reversals": 1,
+          "shared_both_final_positive": 0,
+          "shared_with_one_final_zero_in_any_variant": 1,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 1,
+              "both": 0
+            },
+            "0.1": {
+              "best": 1,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "ML32|YJ7",
+              "primary_upstream": [
+                0.3333333333333333,
+                0.2
+              ],
+              "primary_final": [
+                0,
+                0.2
+              ],
+              "min_best_final": 0.2,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            }
+          ]
+        }
+      }
+    },
+    "Coughlan": {
+      "scale": "same-population H/C visual good seeds per recovered fruit",
+      "primary": "mother",
+      "variants": {
+        "mother": {
+          "total": 64,
+          "admitted": 25,
+          "held": [
+            "35-48|DNC",
+            "35-48|ICS",
+            "Big Meadow|DNC",
+            "CAR|DNC",
+            "CAR|ICS",
+            "CAR|NTL",
+            "CAR|OPB",
+            "CAT|DNC",
+            "CAT|ICS",
+            "CAT|NTL",
+            "CHR|DNC",
+            "CHR|ICS",
+            "CHR|NTL",
+            "CHR|OPB",
+            "HAM|DNC",
+            "HAM|IM",
+            "HJA|DNC",
+            "HJA|IM",
+            "HWY26|DNC",
+            "HWY26|ICS",
+            "HWY26|NTL",
+            "HWY26|OPB",
+            "IMP|DNC",
+            "IMP|IM",
+            "Kink|DNC",
+            "Kink|ICS",
+            "Kink|NTL",
+            "Kink|OPB",
+            "Lumberlost|IM",
+            "Multnomah Falls|IM62",
+            "N Santiam|DNC",
+            "N Santiam|NTL",
+            "Silver Falls|IM62",
+            "Trillium|DNC",
+            "Wildwood|IM62",
+            "Zigzag|DNC",
+            "Zigzag|ICS",
+            "Zigzag|NTL",
+            "Zigzag|OPB"
+          ]
+        },
+        "fruit": {
+          "total": 64,
+          "admitted": 27,
+          "held": [
+            "35-48|DNC",
+            "Big Meadow|DNC",
+            "CAR|DNC",
+            "CAR|ICS",
+            "CAR|NTL",
+            "CAR|OPB",
+            "CAT|DNC",
+            "CAT|ICS",
+            "CAT|NTL",
+            "CHR|DNC",
+            "CHR|ICS",
+            "CHR|NTL",
+            "CHR|OPB",
+            "HAM|DNC",
+            "HAM|IM",
+            "HJA|DNC",
+            "HJA|IM",
+            "HWY26|DNC",
+            "HWY26|ICS",
+            "HWY26|NTL",
+            "HWY26|OPB",
+            "IMP|DNC",
+            "IMP|IM",
+            "Kink|DNC",
+            "Kink|ICS",
+            "Kink|NTL",
+            "Kink|OPB",
+            "Lumberlost|IM",
+            "Multnomah Falls|IM62",
+            "N Santiam|DNC",
+            "Silver Falls|IM62",
+            "Trillium|DNC",
+            "Wildwood|IM62",
+            "Zigzag|DNC",
+            "Zigzag|ICS",
+            "Zigzag|NTL",
+            "Zigzag|OPB"
+          ]
+        }
+      },
+      "n_common": 25,
+      "thresholds": {
+        "1": {
+          "primary_states": {
+            "hold": 39,
+            "retained": 16,
+            "reversed": 9
+          },
+          "shared_reversals": 8,
+          "shared_both_final_positive": 6,
+          "shared_with_one_final_zero_in_any_variant": 2,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 8,
+              "both": 4
+            },
+            "0.1": {
+              "best": 8,
+              "both": 3
+            }
+          },
+          "support5": {
+            "n_common": 10,
+            "shared": [
+              "BR|OPB",
+              "Big Meadow|OPB"
+            ],
+            "both_05": []
+          },
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "BR|OPB",
+              "primary_upstream": [
+                1.188181056160939,
+                0.22184732180514552
+              ],
+              "primary_final": [
+                0.013916175507531109,
+                0.21748492678725237
+              ],
+              "min_best_final": 0.21748492678725237,
+              "min_worst_final": 0.013916175507531109,
+              "min_raw_records": 5,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "Big Meadow|OPB",
+              "primary_upstream": [
+                0.5934768706032829,
+                0.7610185575706453
+              ],
+              "primary_final": [
+                0.5536619069553201,
+                0.0008074935400516796
+              ],
+              "min_best_final": 0.5536619069553201,
+              "min_worst_final": 0.0008074935400516796,
+              "min_raw_records": 6,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "HAM|ICS",
+              "primary_upstream": [
+                0.543848167539267,
+                0.6316989737742303
+              ],
+              "primary_final": [
+                0.5133426966292135,
+                0.49767441860465117
+              ],
+              "min_best_final": 0.5133426966292135,
+              "min_worst_final": 0.49767441860465117,
+              "min_raw_records": 4,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "HJA|OPB",
+              "primary_upstream": [
+                1.4510020661157026,
+                0.6888795163784619
+              ],
+              "primary_final": [
+                0.22327075098814228,
+                0.6425256005359365
+              ],
+              "min_best_final": 0.6425256005359365,
+              "min_worst_final": 0.22327075098814228,
+              "min_raw_records": 4,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "IMP|ICS",
+              "primary_upstream": [
+                9.13888888888889,
+                0.6887115165336374
+              ],
+              "primary_final": [
+                0,
+                1.041860465116279
+              ],
+              "min_best_final": 1.041860465116279,
+              "min_worst_final": 0,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "IMP|NTL",
+              "primary_upstream": [
+                22.666666666666668,
+                1.3036408624955813
+              ],
+              "primary_final": [
+                0,
+                0.8957415565345082
+              ],
+              "min_best_final": 0.8957415565345082,
+              "min_worst_final": 0,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "IMP|OPB",
+              "primary_upstream": [
+                31.148148148148145,
+                1.1651202024462253
+              ],
+              "primary_final": [
+                0.07407407407407407,
+                1.160637381567614
+              ],
+              "min_best_final": 1.160637381567614,
+              "min_worst_final": 0.07407407407407407,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "Trillium|ICS",
+              "primary_upstream": [
+                0.5919134931828867,
+                1.1265678449258838
+              ],
+              "primary_final": [
+                0.5802066340402392,
+                0.20465116279069767
+              ],
+              "min_best_final": 0.5802066340402392,
+              "min_worst_final": 0.20465116279069767,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            }
+          ]
+        },
+        "1.1": {
+          "primary_states": {
+            "hold": 39,
+            "retained": 16,
+            "reversed": 7,
+            "direction_to_tie": 2
+          },
+          "shared_reversals": 7,
+          "shared_both_final_positive": 5,
+          "shared_with_one_final_zero_in_any_variant": 2,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 7,
+              "both": 3
+            },
+            "0.1": {
+              "best": 7,
+              "both": 2
+            }
+          },
+          "support5": {
+            "n_common": 10,
+            "shared": [
+              "BR|OPB",
+              "Big Meadow|OPB"
+            ],
+            "both_05": []
+          },
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "BR|OPB",
+              "primary_upstream": [
+                1.188181056160939,
+                0.22184732180514552
+              ],
+              "primary_final": [
+                0.013916175507531109,
+                0.21748492678725237
+              ],
+              "min_best_final": 0.21748492678725237,
+              "min_worst_final": 0.013916175507531109,
+              "min_raw_records": 5,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "Big Meadow|OPB",
+              "primary_upstream": [
+                0.5934768706032829,
+                0.7610185575706453
+              ],
+              "primary_final": [
+                0.5536619069553201,
+                0.0008074935400516796
+              ],
+              "min_best_final": 0.5536619069553201,
+              "min_worst_final": 0.0008074935400516796,
+              "min_raw_records": 6,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "HJA|OPB",
+              "primary_upstream": [
+                1.4510020661157026,
+                0.6888795163784619
+              ],
+              "primary_final": [
+                0.22327075098814228,
+                0.6425256005359365
+              ],
+              "min_best_final": 0.6425256005359365,
+              "min_worst_final": 0.22327075098814228,
+              "min_raw_records": 4,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "IMP|ICS",
+              "primary_upstream": [
+                9.13888888888889,
+                0.6887115165336374
+              ],
+              "primary_final": [
+                0,
+                1.041860465116279
+              ],
+              "min_best_final": 1.041860465116279,
+              "min_worst_final": 0,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "IMP|NTL",
+              "primary_upstream": [
+                22.666666666666668,
+                1.3036408624955813
+              ],
+              "primary_final": [
+                0,
+                0.8957415565345082
+              ],
+              "min_best_final": 0.8957415565345082,
+              "min_worst_final": 0,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "IMP|OPB",
+              "primary_upstream": [
+                31.148148148148145,
+                1.1651202024462253
+              ],
+              "primary_final": [
+                0.07407407407407407,
+                1.160637381567614
+              ],
+              "min_best_final": 1.160637381567614,
+              "min_worst_final": 0.07407407407407407,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "Trillium|ICS",
+              "primary_upstream": [
+                0.5919134931828867,
+                1.1265678449258838
+              ],
+              "primary_final": [
+                0.5802066340402392,
+                0.20465116279069767
+              ],
+              "min_best_final": 0.5802066340402392,
+              "min_worst_final": 0.20465116279069767,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            }
+          ]
+        },
+        "1.25": {
+          "primary_states": {
+            "hold": 39,
+            "retained": 14,
+            "emergent": 1,
+            "reversed": 7,
+            "tie_to_tie": 3
+          },
+          "shared_reversals": 6,
+          "shared_both_final_positive": 4,
+          "shared_with_one_final_zero_in_any_variant": 2,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 6,
+              "both": 3
+            },
+            "0.1": {
+              "best": 6,
+              "both": 2
+            }
+          },
+          "support5": {
+            "n_common": 10,
+            "shared": [
+              "BR|OPB"
+            ],
+            "both_05": []
+          },
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "BR|OPB",
+              "primary_upstream": [
+                1.188181056160939,
+                0.22184732180514552
+              ],
+              "primary_final": [
+                0.013916175507531109,
+                0.21748492678725237
+              ],
+              "min_best_final": 0.21748492678725237,
+              "min_worst_final": 0.013916175507531109,
+              "min_raw_records": 5,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "HJA|OPB",
+              "primary_upstream": [
+                1.4510020661157026,
+                0.6888795163784619
+              ],
+              "primary_final": [
+                0.22327075098814228,
+                0.6425256005359365
+              ],
+              "min_best_final": 0.6425256005359365,
+              "min_worst_final": 0.22327075098814228,
+              "min_raw_records": 4,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "IMP|ICS",
+              "primary_upstream": [
+                9.13888888888889,
+                0.6887115165336374
+              ],
+              "primary_final": [
+                0,
+                1.041860465116279
+              ],
+              "min_best_final": 1.041860465116279,
+              "min_worst_final": 0,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "IMP|NTL",
+              "primary_upstream": [
+                22.666666666666668,
+                1.3036408624955813
+              ],
+              "primary_final": [
+                0,
+                0.8957415565345082
+              ],
+              "min_best_final": 0.8957415565345082,
+              "min_worst_final": 0,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "IMP|OPB",
+              "primary_upstream": [
+                31.148148148148145,
+                1.1651202024462253
+              ],
+              "primary_final": [
+                0.07407407407407407,
+                1.160637381567614
+              ],
+              "min_best_final": 1.160637381567614,
+              "min_worst_final": 0.07407407407407407,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "Trillium|ICS",
+              "primary_upstream": [
+                0.5919134931828867,
+                1.1265678449258838
+              ],
+              "primary_final": [
+                0.5802066340402392,
+                0.20465116279069767
+              ],
+              "min_best_final": 0.5802066340402392,
+              "min_worst_final": 0.20465116279069767,
+              "min_raw_records": 2,
+              "raw_order_agrees": null
+            }
+          ]
+        }
+      }
+    },
+    "Arabis": {
+      "scale": "expected H/C seed yield x germination index (separate cohorts)",
+      "primary": "all_available_shared_parental_mean",
+      "variants": {
+        "all_available_shared_parental_mean": {
+          "total": 15,
+          "admitted": 15,
+          "held": []
+        },
+        "all_available_own_maternal": {
+          "total": 15,
+          "admitted": 15,
+          "held": []
+        },
+        "matched_complete_shared_parental_mean": {
+          "total": 15,
+          "admitted": 15,
+          "held": []
+        },
+        "matched_complete_own_maternal": {
+          "total": 15,
+          "admitted": 15,
+          "held": []
+        }
+      },
+      "n_common": 15,
+      "thresholds": {
+        "1": {
+          "primary_states": {
+            "retained": 11,
+            "reversed": 4
+          },
+          "shared_reversals": 3,
+          "shared_both_final_positive": 1,
+          "shared_with_one_final_zero_in_any_variant": 2,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 2,
+              "both": 0
+            },
+            "0.1": {
+              "best": 2,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "It6|S1",
+              "primary_upstream": [
+                1.1232622798887861,
+                1.1215686274509804
+              ],
+              "primary_final": [
+                0,
+                0.18877887788778877
+              ],
+              "min_best_final": 0.164367816091954,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "It9|Fr2",
+              "primary_upstream": [
+                0.8104089219330856,
+                0.9594410361281527
+              ],
+              "primary_final": [
+                0.008987424672895435,
+                0
+              ],
+              "min_best_final": 0.008987424672895435,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "It6|E3",
+              "primary_upstream": [
+                0.7034291010194624,
+                0.7970230040595399
+              ],
+              "primary_final": [
+                0.23822584631898414,
+                0.0077380874180537846
+              ],
+              "min_best_final": 0.23822584631898414,
+              "min_worst_final": 0.006641858367162832,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            }
+          ]
+        },
+        "1.1": {
+          "primary_states": {
+            "tie_to_tie": 3,
+            "retained": 8,
+            "emergent": 2,
+            "reversed": 2
+          },
+          "shared_reversals": 2,
+          "shared_both_final_positive": 1,
+          "shared_with_one_final_zero_in_any_variant": 1,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 1,
+              "both": 0
+            },
+            "0.1": {
+              "best": 1,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "It9|Fr2",
+              "primary_upstream": [
+                0.8104089219330856,
+                0.9594410361281527
+              ],
+              "primary_final": [
+                0.008987424672895435,
+                0
+              ],
+              "min_best_final": 0.008987424672895435,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "It6|E3",
+              "primary_upstream": [
+                0.7034291010194624,
+                0.7970230040595399
+              ],
+              "primary_final": [
+                0.23822584631898414,
+                0.0077380874180537846
+              ],
+              "min_best_final": 0.23822584631898414,
+              "min_worst_final": 0.006641858367162832,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            }
+          ]
+        },
+        "1.25": {
+          "primary_states": {
+            "tie_to_tie": 6,
+            "emergent": 5,
+            "retained": 4
+          },
+          "shared_reversals": 0,
+          "shared_both_final_positive": 0,
+          "shared_with_one_final_zero_in_any_variant": 0,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 0,
+              "both": 0
+            },
+            "0.1": {
+              "best": 0,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": null,
+          "pairs": []
+        }
+      }
+    },
+    "Eunanus": {
+      "scale": "H/C visually good seeds per recorded pollination",
+      "primary": "same_mother_batch",
+      "variants": {
+        "same_mother_batch": {
+          "total": 6,
+          "admitted": 5,
+          "held": [
+            "F|S"
+          ]
+        },
+        "all_attempted_crosses": {
+          "total": 6,
+          "admitted": 5,
+          "held": [
+            "F|S"
+          ]
+        }
+      },
+      "n_common": 5,
+      "thresholds": {
+        "1": {
+          "primary_states": {
+            "retained": 1,
+            "reversed": 3,
+            "both_final_zero": 1,
+            "hold": 1
+          },
+          "shared_reversals": 2,
+          "shared_both_final_positive": 0,
+          "shared_with_one_final_zero_in_any_variant": 2,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 0,
+              "both": 0
+            },
+            "0.1": {
+              "best": 0,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "B|J",
+              "primary_upstream": [
+                0.09723643807574206,
+                0.3942505133470226
+              ],
+              "primary_final": [
+                0.0017283097131005876,
+                0
+              ],
+              "min_best_final": 0.0009093182386505715,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "F|J",
+              "primary_upstream": [
+                0.20577760189948552,
+                0.6855036855036855
+              ],
+              "primary_final": [
+                0.0025564550489987213,
+                0
+              ],
+              "min_best_final": 0.0025564550489987213,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            }
+          ]
+        },
+        "1.1": {
+          "primary_states": {
+            "retained": 1,
+            "reversed": 2,
+            "both_final_zero": 1,
+            "hold": 1,
+            "emergent": 1
+          },
+          "shared_reversals": 2,
+          "shared_both_final_positive": 0,
+          "shared_with_one_final_zero_in_any_variant": 2,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 0,
+              "both": 0
+            },
+            "0.1": {
+              "best": 0,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "B|J",
+              "primary_upstream": [
+                0.09723643807574206,
+                0.3942505133470226
+              ],
+              "primary_final": [
+                0.0017283097131005876,
+                0
+              ],
+              "min_best_final": 0.0009093182386505715,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "F|J",
+              "primary_upstream": [
+                0.20577760189948552,
+                0.6855036855036855
+              ],
+              "primary_final": [
+                0.0025564550489987213,
+                0
+              ],
+              "min_best_final": 0.0025564550489987213,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            }
+          ]
+        },
+        "1.25": {
+          "primary_states": {
+            "retained": 1,
+            "reversed": 2,
+            "both_final_zero": 1,
+            "hold": 1,
+            "emergent": 1
+          },
+          "shared_reversals": 2,
+          "shared_both_final_positive": 0,
+          "shared_with_one_final_zero_in_any_variant": 2,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 0,
+              "both": 0
+            },
+            "0.1": {
+              "best": 0,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": null,
+          "pairs": [
+            {
+              "id": "B|J",
+              "primary_upstream": [
+                0.09723643807574206,
+                0.3942505133470226
+              ],
+              "primary_final": [
+                0.0017283097131005876,
+                0
+              ],
+              "min_best_final": 0.0009093182386505715,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            },
+            {
+              "id": "F|J",
+              "primary_upstream": [
+                0.20577760189948552,
+                0.6855036855036855
+              ],
+              "primary_final": [
+                0.0025564550489987213,
+                0
+              ],
+              "min_best_final": 0.0025564550489987213,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": null
+            }
+          ]
+        }
+      }
+    },
+    "Mimulus": {
+      "scale": "H/C visually viable seeds per observed fruit",
+      "primary": "exclude_self",
+      "variants": {
+        "exclude_self": {
+          "total": 39,
+          "admitted": 39,
+          "held": []
+        },
+        "include_self": {
+          "total": 39,
+          "admitted": 39,
+          "held": []
+        }
+      },
+      "n_common": 39,
+      "thresholds": {
+        "1": {
+          "primary_states": {
+            "retained": 33,
+            "reversed": 6
+          },
+          "shared_reversals": 5,
+          "shared_both_final_positive": 2,
+          "shared_with_one_final_zero_in_any_variant": 3,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 5,
+              "both": 0
+            },
+            "0.1": {
+              "best": 4,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": 4,
+          "pairs": [
+            {
+              "id": "KCK1|ICE10",
+              "primary_upstream": [
+                1.2994496600841698,
+                0.7493356953055801
+              ],
+              "primary_final": [
+                0,
+                0.7846889952153109
+              ],
+              "min_best_final": 0.7655204605570249,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            },
+            {
+              "id": "TWN36|ICE10",
+              "primary_upstream": [
+                0.9717514124293785,
+                0.6271036315323294
+              ],
+              "primary_final": [
+                0,
+                0.6622009569377989
+              ],
+              "min_best_final": 0.6460245837871479,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            },
+            {
+              "id": "UTC1|LVR",
+              "primary_upstream": [
+                2.759725400457666,
+                1.7741626794258372
+              ],
+              "primary_final": [
+                0.0035387791212031852,
+                1.8581081081081081
+              ],
+              "min_best_final": 1.7620674925245623,
+              "min_worst_final": 0.0035387791212031852,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            },
+            {
+              "id": "UTC2|LVR",
+              "primary_upstream": [
+                1.2294911734164071,
+                1.1311004784688994
+              ],
+              "primary_final": [
+                0,
+                0.9966216216216216
+              ],
+              "min_best_final": 0.9451089278086288,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": false
+            },
+            {
+              "id": "NOR523|SOP12",
+              "primary_upstream": [
+                0.5714285714285714,
+                0.06639004149377593
+              ],
+              "primary_final": [
+                0.0038461538461538464,
+                0.06583072100313479
+              ],
+              "min_best_final": 0.06583072100313479,
+              "min_worst_final": 0.0038461538461538464,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            }
+          ]
+        },
+        "1.1": {
+          "primary_states": {
+            "retained": 30,
+            "tie_to_tie": 1,
+            "reversed": 4,
+            "emergent": 4
+          },
+          "shared_reversals": 4,
+          "shared_both_final_positive": 2,
+          "shared_with_one_final_zero_in_any_variant": 2,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 4,
+              "both": 0
+            },
+            "0.1": {
+              "best": 3,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": 4,
+          "pairs": [
+            {
+              "id": "KCK1|ICE10",
+              "primary_upstream": [
+                1.2994496600841698,
+                0.7493356953055801
+              ],
+              "primary_final": [
+                0,
+                0.7846889952153109
+              ],
+              "min_best_final": 0.7655204605570249,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            },
+            {
+              "id": "TWN36|ICE10",
+              "primary_upstream": [
+                0.9717514124293785,
+                0.6271036315323294
+              ],
+              "primary_final": [
+                0,
+                0.6622009569377989
+              ],
+              "min_best_final": 0.6460245837871479,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            },
+            {
+              "id": "UTC1|LVR",
+              "primary_upstream": [
+                2.759725400457666,
+                1.7741626794258372
+              ],
+              "primary_final": [
+                0.0035387791212031852,
+                1.8581081081081081
+              ],
+              "min_best_final": 1.7620674925245623,
+              "min_worst_final": 0.0035387791212031852,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            },
+            {
+              "id": "NOR523|SOP12",
+              "primary_upstream": [
+                0.5714285714285714,
+                0.06639004149377593
+              ],
+              "primary_final": [
+                0.0038461538461538464,
+                0.06583072100313479
+              ],
+              "min_best_final": 0.06583072100313479,
+              "min_worst_final": 0.0038461538461538464,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            }
+          ]
+        },
+        "1.25": {
+          "primary_states": {
+            "retained": 26,
+            "emergent": 7,
+            "tie_to_tie": 2,
+            "reversed": 4
+          },
+          "shared_reversals": 4,
+          "shared_both_final_positive": 2,
+          "shared_with_one_final_zero_in_any_variant": 2,
+          "opportunity_floors": {
+            "0.05": {
+              "best": 4,
+              "both": 0
+            },
+            "0.1": {
+              "best": 3,
+              "both": 0
+            }
+          },
+          "support5": null,
+          "raw_order_agrees": 4,
+          "pairs": [
+            {
+              "id": "KCK1|ICE10",
+              "primary_upstream": [
+                1.2994496600841698,
+                0.7493356953055801
+              ],
+              "primary_final": [
+                0,
+                0.7846889952153109
+              ],
+              "min_best_final": 0.7655204605570249,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            },
+            {
+              "id": "TWN36|ICE10",
+              "primary_upstream": [
+                0.9717514124293785,
+                0.6271036315323294
+              ],
+              "primary_final": [
+                0,
+                0.6622009569377989
+              ],
+              "min_best_final": 0.6460245837871479,
+              "min_worst_final": 0,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            },
+            {
+              "id": "UTC1|LVR",
+              "primary_upstream": [
+                2.759725400457666,
+                1.7741626794258372
+              ],
+              "primary_final": [
+                0.0035387791212031852,
+                1.8581081081081081
+              ],
+              "min_best_final": 1.7620674925245623,
+              "min_worst_final": 0.0035387791212031852,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            },
+            {
+              "id": "NOR523|SOP12",
+              "primary_upstream": [
+                0.5714285714285714,
+                0.06639004149377593
+              ],
+              "primary_final": [
+                0.0038461538461538464,
+                0.06583072100313479
+              ],
+              "min_best_final": 0.06583072100313479,
+              "min_worst_final": 0.0038461538461538464,
+              "min_raw_records": null,
+              "raw_order_agrees": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-11",
+  "scope": "Pinned verified derived receipts; not independent raw experiment reruns.",
+  "inputs": [
+    {
+      "name": "Boechera",
+      "ref": "41dbf1889a873d25c850370f723d48ab749e8de1",
+      "path": "results/reciprocal_ri/BOECHERA_STAGE_VERIFIED_20261211.json",
+      "sha": "b9891318f4b618537cbe7c0c93b4bdaa102fa911"
+    },
+    {
+      "name": "Coughlan",
+      "ref": "41dbf1889a873d25c850370f723d48ab749e8de1",
+      "path": "results/reciprocal_ri/COUGHLAN_STAGE_VERIFIED_20261211.json",
+      "sha": "8f26bdf08ca4c7789a7b579c2ffbdbed13e59b45"
+    },
+    {
+      "name": "Arabis",
+      "ref": "68dd5bb199af6dd0b0f4a71baf3a7e3d2baaf61a",
+      "path": "results/reciprocal_ri/ARABIS_STAGE_VERIFIED_20261211.json",
+      "sha": "f7b1f81dbbfad6f4cdde2f5ea8dd4650804ab901"
+    },
+    {
+      "name": "Eunanus",
+      "ref": "68dd5bb199af6dd0b0f4a71baf3a7e3d2baaf61a",
+      "path": "results/reciprocal_ri/EUNANUS_STAGE_VERIFIED_20261211.json",
+      "sha": "5e0260622d8d93a741ae82f41a207a869d8d1e21"
+    },
+    {
+      "name": "Mimulus",
+      "ref": "debd6867d88be3e035fcde3df7c909c0098cb100",
+      "path": "results/reciprocal_ri/NORMALIZED_MIMULUS_VERIFIED_20261211.json",
+      "sha": "4580c8e2ef51c6d48a37fc883e8149a3a13786ed"
+    }
+  ]
+}
